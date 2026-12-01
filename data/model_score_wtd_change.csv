@@ -47,7 +47,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,AVGO,BROADCOM INC.,Information Technology,Information Technology,-22.0,-11.0,11.0
 2026-11-30,AVY,AVERY DENNISON ,Materials,Materials,33.0,-9.0,-42.0
 2026-11-30,AWK,"AMERICAN WATER WORKS COMPANY, INC.",Utilities,Utilities,24.0,-40.0,-64.0
-2026-11-30,AXON,"AXON ENTERPRISE, INC.",Industrials,Industrials,-22.0,-22.0,-0.0
+2026-11-30,AXON,"AXON ENTERPRISE, INC.",Industrials,Industrials,-22.0,-22.0,0.0
 2026-11-30,AXP,AMERICAN EXPRESS COMPANY,Financials,Financials,34.0,-5.0,-39.0
 2026-11-30,AZO,"AUTOZONE, INC.",Consumer Discretionary,Consumer Discretionary,23.0,-20.0,-43.0
 2026-11-30,BA,THE BOEING COMPANY,Industrials,Industrials,19.0,45.0,26.0
@@ -87,7 +87,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,CBOE,"CBOE GLOBAL MARKETS, INC.",Financials,Financials,21.0,-20.0,-41.0
 2026-11-30,CBRE,"CBRE GROUP, INC.",Real Estate,Real Estate,44.0,-29.0,-73.0
 2026-11-30,CCI,CROWN CASTLE INC.,Real Estate,Real Estate,21.0,-6.0,-27.0
-2026-11-30,CCJ,CAMECO ,,MR Discretion,0.0,-0.0,-0.0
+2026-11-30,CCJ,CAMECO ,,MR Discretion,-0.0,-0.0,0.0
 2026-11-30,CCL,CARNIVAL CORP,Consumer Discretionary,Consumer Discretionary,-6.0,-11.0,-5.0
 2026-11-30,CDNS,"CADENCE DESIGN SYSTEMS, INC.",Information Technology,Information Technology,0.0,27.0,27.0
 2026-11-30,CDW,CDW ,Information Technology,Information Technology,13.0,-41.0,-54.0
@@ -135,7 +135,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,CSX,CSX ,Industrials,Industrials,43.0,46.0,3.0
 2026-11-30,CTAS,CINTAS ,Industrials,Industrials,92.0,39.0,-53.0
 2026-11-30,CTSH,COGNIZANT TECHNOLOGY SOLUTIONS ,Information Technology,Information Technology,27.0,-31.0,-58.0
-2026-11-30,CTVA,"CORTEVA, INC.",Materials,Materials,0.0,0.0,-0.0
+2026-11-30,CTVA,"CORTEVA, INC.",Materials,Materials,0.0,0.0,0.0
 2026-11-30,CVNA,CARVANA CO.,Consumer Discretionary,Consumer Discretionary,22.0,-54.0,-76.0
 2026-11-30,CVS,CVS HEALTH ,Health Care,Health Care,-18.0,37.0,55.0
 2026-11-30,CVX,CHEVRON ,Energy,Energy,0.0,14.0,14.0
@@ -143,7 +143,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,DAL,"DELTA AIR LINES, INC.",Industrials,Industrials,31.0,16.0,-15.0
 2026-11-30,DASH,"DOORDASH, INC.",Consumer Discretionary,Consumer Discretionary,0.0,-22.0,-22.0
 2026-11-30,DBA,INVESCO DB MS AGRI,,Commodities,0.0,3.0,3.0
-2026-11-30,DBB,INVESCO DB MS BMTL,,Commodities,0.0,0.0,-0.0
+2026-11-30,DBB,INVESCO DB MS BMTL,,Commodities,0.0,0.0,0.0
 2026-11-30,DBC,INVESCO DB CM IDX,,Commodities,0.0,41.0,41.0
 2026-11-30,DD,"DUPONT DE NEMOURS, INC.",Materials,Materials,16.0,-20.0,-36.0
 2026-11-30,DDOG,"DATADOG, INC.",Information Technology,Information Technology,0.0,0.0,0.0
@@ -241,7 +241,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,FERG,FERGUSON ENTERPRISES INC.,Industrials,Industrials,25.0,-11.0,-36.0
 2026-11-30,FFIV,"F5, INC.",Information Technology,Information Technology,28.0,45.0,17.0
 2026-11-30,FICO,FAIR ISAAC ,Information Technology,Information Technology,34.0,7.0,-27.0
-2026-11-30,FIS,FIDELITY NATIONAL INFORMATION SERVICES,Financials,Financials,26.0,26.0,-0.0
+2026-11-30,FIS,FIDELITY NATIONAL INFORMATION SERVICES,Financials,Financials,26.0,26.0,0.0
 2026-11-30,FISV,"FISERV, INC.",Financials,Financials,50.0,-31.0,-81.0
 2026-11-30,FITB,FIFTH THIRD BANCORP,Financials,Financials,64.0,54.0,-10.0
 2026-11-30,FIX,"COMFORT SYSTEMS USA, INC.",Industrials,Industrials,-10.0,-4.0,6.0
@@ -261,8 +261,8 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,FXY,INVESCO:JAPANESE YEN,,Currencies,10.0,40.0,30.0
 2026-11-30,GD,GENERAL DYNAMICS ,Industrials,Industrials,29.0,40.0,11.0
 2026-11-30,GDDY,GODADDY INC.,Information Technology,Information Technology,21.0,8.0,-13.0
-2026-11-30,GDX,VANECK:GOLD MINERS,,Commodities,-33.0,-33.0,-0.0
-2026-11-30,GDXJ,VANECK:JR GOLD MINERS,,Commodities,-42.0,-42.0,-0.0
+2026-11-30,GDX,VANECK:GOLD MINERS,,Commodities,-33.0,-33.0,0.0
+2026-11-30,GDXJ,VANECK:JR GOLD MINERS,,Commodities,-42.0,-42.0,0.0
 2026-11-30,GE,GENERAL ELECTRIC COMPANY,Industrials,Industrials,13.0,-36.0,-49.0
 2026-11-30,GEHC,GE HEALTHCARE TECHNOLOGIES INC.,Health Care,Health Care,42.0,-46.0,-88.0
 2026-11-30,GEN,GEN DIGITAL INC.,Information Technology,Information Technology,49.0,-37.0,-86.0
@@ -274,7 +274,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,GL,GLOBE LIFE INC.,Financials,Financials,31.0,36.0,5.0
 2026-11-30,GLATF,GLOBAL ATOMIC ,,MR Discretion,-44.0,-23.0,21.0
 2026-11-30,GLD,SPDR GOLD,Gold,Commodities,-10.0,-44.0,-34.0
-2026-11-30,GLW,CORNING INC.,Information Technology,Information Technology,0.0,-0.0,-0.0
+2026-11-30,GLW,CORNING INC.,Information Technology,Information Technology,-0.0,-0.0,0.0
 2026-11-30,GM,GENERAL MOTORS COMPANY,Consumer Discretionary,Consumer Discretionary,77.0,34.0,-43.0
 2026-11-30,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,-10.0,-3.0,7.0
 2026-11-30,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,-10.0,-20.0,-10.0
@@ -294,7 +294,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,HII,"HUNTINGTON INGALLS INDUSTRIES, INC.",Industrials,Industrials,-9.0,29.0,38.0
 2026-11-30,HLT,HILTON WORLDWIDE HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,91.0,39.0,-52.0
 2026-11-30,HON,HONEYWELL INTERNATIONAL INC.,Industrials,Industrials,16.0,-11.0,-27.0
-2026-11-30,HOOD,"ROBINHOOD MARKETS, INC.",Financials,Financials,-15.0,-15.0,-0.0
+2026-11-30,HOOD,"ROBINHOOD MARKETS, INC.",Financials,Financials,-15.0,-15.0,0.0
 2026-11-30,HOS,"HORNBECK OFFSHORE SERVICES, INC",,MR Discretion,48.0,48.0,0.0
 2026-11-30,HPE,HEWLETT PACKARD ENTERPRISE COMPANY,Information Technology,Information Technology,0.0,0.0,0.0
 2026-11-30,HPQ,HP INC.,Information Technology,Information Technology,-25.0,-27.0,-2.0
@@ -412,7 +412,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,NDSN,NORDSON ,Industrials,Industrials,-27.0,-11.0,16.0
 2026-11-30,NDX,NASDAQ 100 INDEX,,Indices,-11.0,36.0,47.0
 2026-11-30,NEE,"NEXTERA ENERGY, INC.",Utilities,Utilities,-7.0,-37.0,-30.0
-2026-11-30,NEM,NEWMONT ,Materials,Materials,0.0,-0.0,-0.0
+2026-11-30,NEM,NEWMONT ,Materials,Materials,-0.0,-0.0,0.0
 2026-11-30,NFLX,"NETFLIX, INC.",Communication Services,Communication Services,14.0,-38.0,-52.0
 2026-11-30,NI,NISOURCE INC.,Utilities,Utilities,-17.0,-27.0,-10.0
 2026-11-30,NKE,"NIKE, INC.",Consumer Discretionary,Consumer Discretionary,42.0,-28.0,-70.0
@@ -434,7 +434,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,ODFL,"OLD DOMINION FREIGHT LINE, INC.",Industrials,Industrials,0.0,12.0,12.0
 2026-11-30,OEF,ISHARES:S&P 100,,Sector & Style ETFs,-29.0,20.0,49.0
 2026-11-30,OKE,"ONEOK, INC.",Energy,Energy,24.0,-14.0,-38.0
-2026-11-30,OKTA,"OKTA, INC.",Information Technology,Information Technology,-35.0,24.0,59.0
+2026-11-30,OKTA,"OKTA, INC.",Information Technology,Information Technology,-67.0,17.0,84.0
 2026-11-30,OMC,OMNICOM GROUP INC.,Communication Services,Communication Services,-10.0,-53.0,-43.0
 2026-11-30,ON,ON SEMICONDUCTOR ,Information Technology,Information Technology,-2.0,20.0,22.0
 2026-11-30,ORCL,ORACLE ,Information Technology,Information Technology,-9.0,-21.0,-12.0
@@ -458,7 +458,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,PHM,"PULTEGROUP, INC.",Consumer Discretionary,Consumer Discretionary,33.0,-20.0,-53.0
 2026-11-30,PKG,PACKAGING  OF AMERICA,Materials,Materials,1.0,34.0,33.0
 2026-11-30,PLD,"PROLOGIS, INC.",Real Estate,Real Estate,42.0,-5.0,-47.0
-2026-11-30,PLTR,PALANTIR TECHNOLOGIES INC.,Information Technology,Information Technology,-11.0,-11.0,-0.0
+2026-11-30,PLTR,PALANTIR TECHNOLOGIES INC.,Information Technology,Information Technology,-11.0,-11.0,0.0
 2026-11-30,PM,PHILIP MORRIS INTERNATIONAL INC.,Consumer Staples,Consumer Staples,30.0,65.0,35.0
 2026-11-30,PNC,"THE PNC FINANCIAL SERVICES GROUP, INC.",Financials,Financials,-9.0,3.0,12.0
 2026-11-30,PNR,PENTAIR PUBLIC LIMITED COMPANY,Industrials,Industrials,20.0,-50.0,-70.0
@@ -506,7 +506,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,SDY,SPDR S&P DIVIDEND,,Sector & Style ETFs,58.0,-3.0,-61.0
 2026-11-30,SHW,THE SHERWIN-WILLIAMS COMPANY,Materials,Materials,32.0,-36.0,-68.0
 2026-11-30,SHY,ISHARES:1-3 TRS BD ETF,Bonds,Bonds,9.0,-3.0,-12.0
-2026-11-30,SILJ,ETFMG PRIME JR SILVR MNR,,Commodities,-21.0,-21.0,-0.0
+2026-11-30,SILJ,ETFMG PRIME JR SILVR MNR,,Commodities,-21.0,-21.0,0.0
 2026-11-30,SJM,THE J. M. SMUCKER COMPANY,Consumer Staples,Consumer Staples,-35.0,-37.0,-2.0
 2026-11-30,SKYD,PARAMOUNT SKYDANCE ,Communication Services,Communication Services,23.0,40.0,17.0
 2026-11-30,SLB,SCHLUMBERGER N.V.,Energy,Energy,-10.0,36.0,46.0
@@ -515,7 +515,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,SMCI,"SUPER MICRO COMPUTER, INC.",Information Technology,Information Technology,0.0,0.0,0.0
 2026-11-30,SMH,VANECK:SEMICONDUCTOR,,Sector & Style ETFs,0.0,0.0,0.0
 2026-11-30,SNA,SNAP-ON INC.,Industrials,Industrials,39.0,15.0,-24.0
-2026-11-30,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,0.0,-0.0,-0.0
+2026-11-30,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,-0.0,-0.0,0.0
 2026-11-30,SNPS,"SYNOPSYS, INC.",Information Technology,Information Technology,16.0,55.0,39.0
 2026-11-30,SO,THE SOUTHERN COMPANY,Utilities,Utilities,26.0,-10.0,-36.0
 2026-11-30,SOLV,SOLVENTUM ,Health Care,Health Care,30.0,-13.0,-43.0
@@ -561,7 +561,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,TMO,THERMO FISHER SCIENTIFIC INC.,Health Care,Health Care,12.0,26.0,14.0
 2026-11-30,TMUS,"T-MOBILE US, INC.",Communication Services,Communication Services,35.0,-67.0,-102.0
 2026-11-30,TNX,10 Y TSY YLD NDX,Yields,Yields,0.0,46.0,46.0
-2026-11-30,TPL,TEXAS PACIFIC LAND ,Energy,Energy,0.0,-0.0,-0.0
+2026-11-30,TPL,TEXAS PACIFIC LAND ,Energy,Energy,-0.0,-0.0,0.0
 2026-11-30,TPR,"TAPESTRY, INC.",Consumer Discretionary,Consumer Discretionary,33.0,-41.0,-74.0
 2026-11-30,TRGP,TARGA RESOURCES CORP.,Energy,Energy,2.0,10.0,8.0
 2026-11-30,TRMB,TRIMBLE INC.,Information Technology,Information Technology,14.0,10.0,-4.0
@@ -623,7 +623,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score_wtd_change,current_model_s
 2026-11-30,WELL,WELLTOWER INC.,Real Estate,Real Estate,77.0,3.0,-74.0
 2026-11-30,WFC,WELLS FARGO & COMPANY,Financials,Financials,39.0,-15.0,-54.0
 2026-11-30,WM,"WASTE MANAGEMENT, INC.",Industrials,Industrials,21.0,-19.0,-40.0
-2026-11-30,WMB,"THE WILLIAMS COMPANIES, INC.",Energy,Energy,-22.0,-22.0,-0.0
+2026-11-30,WMB,"THE WILLIAMS COMPANIES, INC.",Energy,Energy,-22.0,-22.0,0.0
 2026-11-30,WMT,WALMART INC.,Consumer Staples,Consumer Staples,14.0,-36.0,-50.0
 2026-11-30,WRB,W. R. BERKLEY ,Financials,Financials,19.0,-17.0,-36.0
 2026-11-30,WSM,"WILLIAMS-SONOMA, INC.",Consumer Discretionary,Consumer Discretionary,0.0,0.0,0.0
