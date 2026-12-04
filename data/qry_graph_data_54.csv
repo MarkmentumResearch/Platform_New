@@ -1,11 +1,11 @@
 Ticker,Ticker_name,Category,Date,volume
-NVDA,NVIDIA ,Information Technology,2026-12-02,722.31
-RIG,TRANSOCEAN LTD,MR Discretion,2026-12-02,439.08
-SNDK,SANDISK CORPORATION,Information Technology,2026-12-02,401.35
-INTC,INTEL ,Information Technology,2026-12-02,322.29
-F,FORD MOTOR COMPANY,Consumer Discretionary,2026-12-02,233.77
-AMZN,"AMAZON.COM, INC.",Consumer Discretionary,2026-12-02,159.41
-STLA,STELLANTIS NV,MR Discretion,2026-12-02,152.21
-T,AT&T INC.,Communication Services,2026-12-02,151.57
-GOOGL,ALPHABET INC.,Communication Services,2026-12-02,148.16
-QQQ,INVESCO QQQ TRUST 1,Sector & Style ETFs,2026-12-02,138.05
+NVDA,NVIDIA ,Information Technology,2026-12-03,987.82
+SNDK,SANDISK CORPORATION,Information Technology,2026-12-03,553.84
+RIG,TRANSOCEAN LTD,MR Discretion,2026-12-03,506.96
+INTC,INTEL ,Information Technology,2026-12-03,423.48
+F,FORD MOTOR COMPANY,Consumer Discretionary,2026-12-03,300.08
+STLA,STELLANTIS NV,MR Discretion,2026-12-03,205.93
+AMZN,"AMAZON.COM, INC.",Consumer Discretionary,2026-12-03,194.15
+T,AT&T INC.,Communication Services,2026-12-03,190.91
+QQQ,INVESCO QQQ TRUST 1,Sector & Style ETFs,2026-12-03,177.72
+GOOGL,ALPHABET INC.,Communication Services,2026-12-03,175.9
