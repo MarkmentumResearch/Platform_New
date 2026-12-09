@@ -1194,7 +1194,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ABNB,"AIRBNB, INC.",Consumer Discretionary,Consumer Discretionary,182.18,35.0
 2026-12-04,ABNB,"AIRBNB, INC.",Consumer Discretionary,Consumer Discretionary,180.46,27.0
 2026-12-07,ABNB,"AIRBNB, INC.",Consumer Discretionary,Consumer Discretionary,184.18,23.0
-2026-12-08,ABNB,"AIRBNB, INC.",Consumer Discretionary,Consumer Discretionary,185.76,66.0
+2026-12-08,ABNB,"AIRBNB, INC.",Consumer Discretionary,Consumer Discretionary,185.76,53.0
 2025-10-01,ABT,ABBOTT LABORATORIES,Health Care,Health Care,133.4700012207031,-2.0
 2025-10-02,ABT,ABBOTT LABORATORIES,Health Care,Health Care,132.9900054931641,2.0
 2025-10-03,ABT,ABBOTT LABORATORIES,Health Care,Health Care,134.5899963378906,-16.0
@@ -2091,7 +2091,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ACN,ACCENTURE PUBLIC LIMITED COMPANY,Information Technology,Information Technology,249.7,-24.0
 2026-12-04,ACN,ACCENTURE PUBLIC LIMITED COMPANY,Information Technology,Information Technology,256.63,15.0
 2026-12-07,ACN,ACCENTURE PUBLIC LIMITED COMPANY,Information Technology,Information Technology,247.95,49.0
-2026-12-08,ACN,ACCENTURE PUBLIC LIMITED COMPANY,Information Technology,Information Technology,251.95,49.0
+2026-12-08,ACN,ACCENTURE PUBLIC LIMITED COMPANY,Information Technology,Information Technology,251.95,15.0
 2025-10-01,ADBE,ADOBE INC.,Information Technology,Information Technology,343.7200012207031,-52.0
 2025-10-02,ADBE,ADOBE INC.,Information Technology,Information Technology,351.4800109863281,-62.0
 2025-10-03,ADBE,ADOBE INC.,Information Technology,Information Technology,346.739990234375,-52.0
@@ -3287,7 +3287,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ADP,"AUTOMATIC DATA PROCESSING, INC.",Industrials,Industrials,315.21,20.0
 2026-12-04,ADP,"AUTOMATIC DATA PROCESSING, INC.",Industrials,Industrials,320.06,6.0
 2026-12-07,ADP,"AUTOMATIC DATA PROCESSING, INC.",Industrials,Industrials,320.56,-3.0
-2026-12-08,ADP,"AUTOMATIC DATA PROCESSING, INC.",Industrials,Industrials,321.71,7.0
+2026-12-08,ADP,"AUTOMATIC DATA PROCESSING, INC.",Industrials,Industrials,321.71,-24.0
 2025-10-01,ADSK,"AUTODESK, INC.",Information Technology,Information Technology,315.7300109863281,-60.0
 2025-10-02,ADSK,"AUTODESK, INC.",Information Technology,Information Technology,320.9100036621094,-60.0
 2025-10-03,ADSK,"AUTODESK, INC.",Information Technology,Information Technology,318.8999938964844,-2.0
@@ -3885,7 +3885,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,AEE,AMEREN ,Utilities,Utilities,114.24,12.0
 2026-12-04,AEE,AMEREN ,Utilities,Utilities,113.76,-18.0
 2026-12-07,AEE,AMEREN ,Utilities,Utilities,113.31,-18.0
-2026-12-08,AEE,AMEREN ,Utilities,Utilities,111.82,14.0
+2026-12-08,AEE,AMEREN ,Utilities,Utilities,111.82,-17.0
 2025-10-01,AEP,"AMERICAN ELECTRIC POWER COMPANY, INC.",Utilities,Utilities,112.75,50.0
 2025-10-02,AEP,"AMERICAN ELECTRIC POWER COMPANY, INC.",Utilities,Utilities,113.4599990844727,64.0
 2025-10-03,AEP,"AMERICAN ELECTRIC POWER COMPANY, INC.",Utilities,Utilities,114.0599975585938,40.0
@@ -4479,7 +4479,6 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-27,AES,THE AES ,Utilities,Utilities,15.03,24.0
 2026-11-30,AES,THE AES ,Utilities,Utilities,15.03,-1.0
 2026-12-01,AES,THE AES ,Utilities,Utilities,15.04,-12.0
-2026-12-08,AES,THE AES ,Utilities,Utilities,15.04,-0.0
 2025-10-01,AFL,AFLAC INC.,Financials,Financials,110.75,-18.0
 2025-10-02,AFL,AFLAC INC.,Financials,Financials,110.5999984741211,-14.0
 2025-10-03,AFL,AFLAC INC.,Financials,Financials,112.3199996948242,-43.0
@@ -5077,7 +5076,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,AIG,"AMERICAN INTERNATIONAL GROUP, INC.",Financials,Financials,79.56,-43.0
 2026-12-04,AIG,"AMERICAN INTERNATIONAL GROUP, INC.",Financials,Financials,80.25,-16.0
 2026-12-07,AIG,"AMERICAN INTERNATIONAL GROUP, INC.",Financials,Financials,79.05,34.0
-2026-12-08,AIG,"AMERICAN INTERNATIONAL GROUP, INC.",Financials,Financials,79.28,49.0
+2026-12-08,AIG,"AMERICAN INTERNATIONAL GROUP, INC.",Financials,Financials,79.28,34.0
 2025-10-01,AIZ,"ASSURANT, INC.",Financials,Financials,217.4799957275391,3.0
 2025-10-02,AIZ,"ASSURANT, INC.",Financials,Financials,218.3600006103516,6.0
 2025-10-03,AIZ,"ASSURANT, INC.",Financials,Financials,220.0,-7.0
@@ -6871,7 +6870,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ALL,THE ALLSTATE ,Financials,Financials,262.86,-14.0
 2026-12-04,ALL,THE ALLSTATE ,Financials,Financials,267.39,-26.0
 2026-12-07,ALL,THE ALLSTATE ,Financials,Financials,267.9,19.0
-2026-12-08,ALL,THE ALLSTATE ,Financials,Financials,266.73,11.0
+2026-12-08,ALL,THE ALLSTATE ,Financials,Financials,266.73,-20.0
 2025-10-01,ALLE,ALLEGION PUBLIC LIMITED COMPANY,Industrials,Industrials,176.7299957275391,21.0
 2025-10-02,ALLE,ALLEGION PUBLIC LIMITED COMPANY,Industrials,Industrials,177.7400054931641,-22.0
 2025-10-03,ALLE,ALLEGION PUBLIC LIMITED COMPANY,Industrials,Industrials,177.2899932861328,-14.0
@@ -7170,7 +7169,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ALLE,ALLEGION PUBLIC LIMITED COMPANY,Industrials,Industrials,192.74,-5.0
 2026-12-04,ALLE,ALLEGION PUBLIC LIMITED COMPANY,Industrials,Industrials,192.37,-14.0
 2026-12-07,ALLE,ALLEGION PUBLIC LIMITED COMPANY,Industrials,Industrials,190.48,35.0
-2026-12-08,ALLE,ALLEGION PUBLIC LIMITED COMPANY,Industrials,Industrials,188.11,60.0
+2026-12-08,ALLE,ALLEGION PUBLIC LIMITED COMPANY,Industrials,Industrials,188.11,45.0
 2025-10-01,AMAT,"APPLIED MATERIALS, INC.",Information Technology,Information Technology,217.7400054931641,7.0
 2025-10-02,AMAT,"APPLIED MATERIALS, INC.",Information Technology,Information Technology,223.5899963378906,-20.0
 2025-10-03,AMAT,"APPLIED MATERIALS, INC.",Information Technology,Information Technology,217.5299987792969,7.0
@@ -7768,7 +7767,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,AMCR,AMCOR PLC,Materials,Materials,44.69,23.0
 2026-12-04,AMCR,AMCOR PLC,Materials,Materials,45.38,14.0
 2026-12-07,AMCR,AMCOR PLC,Materials,Materials,44.72,38.0
-2026-12-08,AMCR,AMCOR PLC,Materials,Materials,43.95,51.0
+2026-12-08,AMCR,AMCOR PLC,Materials,Materials,43.95,38.0
 2025-10-01,AMD,"ADVANCED MICRO DEVICES, INC.",Information Technology,Information Technology,164.0099945068359,37.0
 2025-10-02,AMD,"ADVANCED MICRO DEVICES, INC.",Information Technology,Information Technology,169.7299957275391,37.0
 2025-10-03,AMD,"ADVANCED MICRO DEVICES, INC.",Information Technology,Information Technology,164.6699981689453,29.0
@@ -8964,7 +8963,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,AMP,"AMERIPRISE FINANCIAL, INC.",Financials,Financials,499.05,-23.0
 2026-12-04,AMP,"AMERIPRISE FINANCIAL, INC.",Financials,Financials,497.53,-5.0
 2026-12-07,AMP,"AMERIPRISE FINANCIAL, INC.",Financials,Financials,492.94,26.0
-2026-12-08,AMP,"AMERIPRISE FINANCIAL, INC.",Financials,Financials,494.81,14.0
+2026-12-08,AMP,"AMERIPRISE FINANCIAL, INC.",Financials,Financials,494.81,-17.0
 2025-10-01,AMT,AMERICAN TOWER ,Real Estate,Real Estate,193.3200073242188,-4.0
 2025-10-02,AMT,AMERICAN TOWER ,Real Estate,Real Estate,191.1699981689453,-22.0
 2025-10-03,AMT,AMERICAN TOWER ,Real Estate,Real Estate,190.2100067138672,-15.0
@@ -9263,7 +9262,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,AMT,AMERICAN TOWER ,Real Estate,Real Estate,181.78,20.0
 2026-12-04,AMT,AMERICAN TOWER ,Real Estate,Real Estate,187.78,31.0
 2026-12-07,AMT,AMERICAN TOWER ,Real Estate,Real Estate,188.84,38.0
-2026-12-08,AMT,AMERICAN TOWER ,Real Estate,Real Estate,186.76,34.0
+2026-12-08,AMT,AMERICAN TOWER ,Real Estate,Real Estate,186.76,22.0
 2025-10-01,AMZN,"AMAZON.COM, INC.",Consumer Discretionary,Consumer Discretionary,220.6300048828125,47.0
 2025-10-02,AMZN,"AMAZON.COM, INC.",Consumer Discretionary,Consumer Discretionary,222.4100036621094,13.0
 2025-10-03,AMZN,"AMAZON.COM, INC.",Consumer Discretionary,Consumer Discretionary,219.5099945068359,33.0
@@ -9861,7 +9860,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ANET,"ARISTA NETWORKS, INC.",Information Technology,Information Technology,201.15,-31.0
 2026-12-04,ANET,"ARISTA NETWORKS, INC.",Information Technology,Information Technology,196.05,-36.0
 2026-12-07,ANET,"ARISTA NETWORKS, INC.",Information Technology,Information Technology,191.2,-31.0
-2026-12-08,ANET,"ARISTA NETWORKS, INC.",Information Technology,Information Technology,193.62,17.0
+2026-12-08,ANET,"ARISTA NETWORKS, INC.",Information Technology,Information Technology,193.62,-15.0
 2025-10-01,AON,AON PLC,Financials,Financials,360.1300048828125,7.0
 2025-10-02,AON,AON PLC,Financials,Financials,360.7300109863281,7.0
 2025-10-03,AON,AON PLC,Financials,Financials,363.8099975585938,3.0
@@ -12851,7 +12850,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ARES,ARES MANAGEMENT CORP,Financials,Financials,140.14,-20.0
 2026-12-04,ARES,ARES MANAGEMENT CORP,Financials,Financials,137.75,23.0
 2026-12-07,ARES,ARES MANAGEMENT CORP,Financials,Financials,131.99,16.0
-2026-12-08,ARES,ARES MANAGEMENT CORP,Financials,Financials,133.01,62.0
+2026-12-08,ARES,ARES MANAGEMENT CORP,Financials,Financials,133.01,29.0
 2025-10-01,ASC,ARDMORE SHIPPING ,,MR Discretion,12.02000045776367,-2.0
 2025-10-02,ASC,ARDMORE SHIPPING ,,MR Discretion,11.89999961853027,11.0
 2025-10-03,ASC,ARDMORE SHIPPING ,,MR Discretion,12.07999992370605,-16.0
@@ -13150,7 +13149,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ASC,ARDMORE SHIPPING ,,MR Discretion,17.99,34.0
 2026-12-04,ASC,ARDMORE SHIPPING ,,MR Discretion,18.18,34.0
 2026-12-07,ASC,ARDMORE SHIPPING ,,MR Discretion,18.77,4.0
-2026-12-08,ASC,ARDMORE SHIPPING ,,MR Discretion,19.46,30.0
+2026-12-08,ASC,ARDMORE SHIPPING ,,MR Discretion,19.46,2.0
 2025-10-01,ATO,ATMOS ENERGY ,Utilities,Utilities,169.3800048828125,69.0
 2025-10-02,ATO,ATMOS ENERGY ,Utilities,Utilities,168.8500061035156,37.0
 2025-10-03,ATO,ATMOS ENERGY ,Utilities,Utilities,170.1900024414062,46.0
@@ -13449,7 +13448,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ATO,ATMOS ENERGY ,Utilities,Utilities,173.21,-25.0
 2026-12-04,ATO,ATMOS ENERGY ,Utilities,Utilities,172.64,2.0
 2026-12-07,ATO,ATMOS ENERGY ,Utilities,Utilities,172.23,-5.0
-2026-12-08,ATO,ATMOS ENERGY ,Utilities,Utilities,170.59,34.0
+2026-12-08,ATO,ATMOS ENERGY ,Utilities,Utilities,170.59,2.0
 2025-10-01,AVGO,BROADCOM INC.,Information Technology,Information Technology,333.3900146484375,-19.0
 2025-10-02,AVGO,BROADCOM INC.,Information Technology,Information Technology,338.1799926757812,-19.0
 2025-10-03,AVGO,BROADCOM INC.,Information Technology,Information Technology,338.3699951171875,34.0
@@ -15841,7 +15840,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,BAC,BANK OF AMERICA ,Financials,Financials,47.49,-10.0
 2026-12-04,BAC,BANK OF AMERICA ,Financials,Financials,46.8,14.0
 2026-12-07,BAC,BANK OF AMERICA ,Financials,Financials,46.54,1.0
-2026-12-08,BAC,BANK OF AMERICA ,Financials,Financials,46.54,1.0
+2026-12-08,BAC,BANK OF AMERICA ,Financials,Financials,46.54,-30.0
 2025-10-01,BALL,BALL ,Materials,Materials,50.47000122070312,-10.0
 2025-10-02,BALL,BALL ,Materials,Materials,50.47999954223633,-10.0
 2025-10-03,BALL,BALL ,Materials,Materials,50.25,-10.0
@@ -16439,7 +16438,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,BAX,BAXTER INTERNATIONAL INC.,Health Care,Health Care,25.99,35.0
 2026-12-04,BAX,BAXTER INTERNATIONAL INC.,Health Care,Health Care,26.57,48.0
 2026-12-07,BAX,BAXTER INTERNATIONAL INC.,Health Care,Health Care,26.98,33.0
-2026-12-08,BAX,BAXTER INTERNATIONAL INC.,Health Care,Health Care,26.24,72.0
+2026-12-08,BAX,BAXTER INTERNATIONAL INC.,Health Care,Health Care,26.24,59.0
 2025-10-01,BBY,"BEST BUY CO., INC.",Consumer Discretionary,Consumer Discretionary,77.3499984741211,-10.0
 2025-10-02,BBY,"BEST BUY CO., INC.",Consumer Discretionary,Consumer Discretionary,76.62000274658203,-1.0
 2025-10-03,BBY,"BEST BUY CO., INC.",Consumer Discretionary,Consumer Discretionary,76.86000061035156,-1.0
@@ -17635,7 +17634,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,BF.B,BROWN-FORMAN ,Consumer Staples,Consumer Staples,29.61,-1.0
 2026-12-04,BF.B,BROWN-FORMAN ,Consumer Staples,Consumer Staples,30.45,-27.0
 2026-12-07,BF.B,BROWN-FORMAN ,Consumer Staples,Consumer Staples,29.73,33.0
-2026-12-08,BF.B,BROWN-FORMAN ,Consumer Staples,Consumer Staples,29.23,34.0
+2026-12-08,BF.B,BROWN-FORMAN ,Consumer Staples,Consumer Staples,29.23,22.0
 2025-10-01,BG,BUNGE LIMITED,Consumer Staples,Consumer Staples,82.48999786376953,77.0
 2025-10-02,BG,BUNGE LIMITED,Consumer Staples,Consumer Staples,83.0199966430664,68.0
 2025-10-03,BG,BUNGE LIMITED,Consumer Staples,Consumer Staples,83.97000122070312,77.0
@@ -18532,7 +18531,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,BKNG,BOOKING HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,147.92,-6.0
 2026-12-04,BKNG,BOOKING HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,150.5,5.0
 2026-12-07,BKNG,BOOKING HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,148.69,40.0
-2026-12-08,BKNG,BOOKING HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,151.32,26.0
+2026-12-08,BKNG,BOOKING HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,151.32,9.0
 2025-10-01,BKR,BAKER HUGHES COMPANY,Energy,Energy,48.36000061035156,6.0
 2025-10-02,BKR,BAKER HUGHES COMPANY,Energy,Energy,48.40000152587891,20.0
 2025-10-03,BKR,BAKER HUGHES COMPANY,Energy,Energy,48.5,16.0
@@ -19728,7 +19727,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,BMY,BRISTOL-MYERS SQUIBB COMPANY,Health Care,Health Care,63.13,-10.0
 2026-12-04,BMY,BRISTOL-MYERS SQUIBB COMPANY,Health Care,Health Care,64.88,6.0
 2026-12-07,BMY,BRISTOL-MYERS SQUIBB COMPANY,Health Care,Health Care,64.69,6.0
-2026-12-08,BMY,BRISTOL-MYERS SQUIBB COMPANY,Health Care,Health Care,62.08,40.0
+2026-12-08,BMY,BRISTOL-MYERS SQUIBB COMPANY,Health Care,Health Care,62.08,26.0
 2025-10-01,BNY,THE BANK OF NEW YORK MELLON ,Financials,Financials,106.8300018310547,-7.0
 2025-10-02,BNY,THE BANK OF NEW YORK MELLON ,Financials,Financials,106.379997253418,2.0
 2025-10-03,BNY,THE BANK OF NEW YORK MELLON ,Financials,Financials,106.5999984741211,-7.0
@@ -20027,7 +20026,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,BNY,THE BANK OF NEW YORK MELLON ,Financials,Financials,147.99,23.0
 2026-12-04,BNY,THE BANK OF NEW YORK MELLON ,Financials,Financials,146.14,64.0
 2026-12-07,BNY,THE BANK OF NEW YORK MELLON ,Financials,Financials,143.59,32.0
-2026-12-08,BNY,THE BANK OF NEW YORK MELLON ,Financials,Financials,147.08,39.0
+2026-12-08,BNY,THE BANK OF NEW YORK MELLON ,Financials,Financials,147.08,23.0
 2025-10-01,BR,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",Industrials,Industrials,234.6000061035156,-15.0
 2025-10-02,BR,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",Industrials,Industrials,233.6900024414062,-56.0
 2025-10-03,BR,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",Industrials,Industrials,234.6900024414062,-63.0
@@ -24512,7 +24511,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,CARR,CARRIER GLOBAL ,Industrials,Industrials,56.44,-10.0
 2026-12-04,CARR,CARRIER GLOBAL ,Industrials,Industrials,56.04,-20.0
 2026-12-07,CARR,CARRIER GLOBAL ,Industrials,Industrials,53.84,-64.0
-2026-12-08,CARR,CARRIER GLOBAL ,Industrials,Industrials,53.56,24.0
+2026-12-08,CARR,CARRIER GLOBAL ,Industrials,Industrials,53.56,-7.0
 2025-10-01,CASY,"CASEY'S GENERAL STORES, INC.",Consumer Staples,Consumer Staples,559.1599731445312,-28.0
 2025-10-02,CASY,"CASEY'S GENERAL STORES, INC.",Consumer Staples,Consumer Staples,561.4000244140625,-28.0
 2025-10-03,CASY,"CASEY'S GENERAL STORES, INC.",Consumer Staples,Consumer Staples,567.47998046875,-28.0
@@ -24811,7 +24810,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,CASY,"CASEY'S GENERAL STORES, INC.",Consumer Staples,Consumer Staples,710.59,-21.0
 2026-12-04,CASY,"CASEY'S GENERAL STORES, INC.",Consumer Staples,Consumer Staples,722.52,-27.0
 2026-12-07,CASY,"CASEY'S GENERAL STORES, INC.",Consumer Staples,Consumer Staples,718.55,12.0
-2026-12-08,CASY,"CASEY'S GENERAL STORES, INC.",Consumer Staples,Consumer Staples,720.5,2.0
+2026-12-08,CASY,"CASEY'S GENERAL STORES, INC.",Consumer Staples,Consumer Staples,720.5,-15.0
 2025-10-01,CAT,CATERPILLAR INC.,Industrials,Industrials,480.8200073242188,21.0
 2025-10-02,CAT,CATERPILLAR INC.,Industrials,Industrials,490.5700073242188,19.0
 2025-10-03,CAT,CATERPILLAR INC.,Industrials,Industrials,497.8500061035156,4.0
@@ -25708,7 +25707,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,CBOE,"CBOE GLOBAL MARKETS, INC.",Financials,Financials,369.73,-1.0
 2026-12-04,CBOE,"CBOE GLOBAL MARKETS, INC.",Financials,Financials,371.25,-1.0
 2026-12-07,CBOE,"CBOE GLOBAL MARKETS, INC.",Financials,Financials,383.52,-16.0
-2026-12-08,CBOE,"CBOE GLOBAL MARKETS, INC.",Financials,Financials,388.74,-16.0
+2026-12-08,CBOE,"CBOE GLOBAL MARKETS, INC.",Financials,Financials,388.74,-32.0
 2025-10-01,CBRE,"CBRE GROUP, INC.",Real Estate,Real Estate,156.5599975585938,33.0
 2025-10-02,CBRE,"CBRE GROUP, INC.",Real Estate,Real Estate,155.6300048828125,2.0
 2025-10-03,CBRE,"CBRE GROUP, INC.",Real Estate,Real Estate,156.1399993896484,-28.0
@@ -26599,7 +26598,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-24,CCJ,CAMECO ,,MR Discretion,59.79,0.0
 2026-11-25,CCJ,CAMECO ,,MR Discretion,61.55,0.0
 2026-11-27,CCJ,CAMECO ,,MR Discretion,63.97,0.0
-2026-11-30,CCJ,CAMECO ,,MR Discretion,65.64,-0.0
+2026-11-30,CCJ,CAMECO ,,MR Discretion,65.64,0.0
 2026-12-01,CCJ,CAMECO ,,MR Discretion,66.53,-39.0
 2026-12-02,CCJ,CAMECO ,,MR Discretion,67.22,-39.0
 2026-12-03,CCJ,CAMECO ,,MR Discretion,68.07,-39.0
@@ -27502,7 +27501,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,CDW,CDW ,Information Technology,Information Technology,181.21,-33.0
 2026-12-04,CDW,CDW ,Information Technology,Information Technology,183.99,-43.0
 2026-12-07,CDW,CDW ,Information Technology,Information Technology,184.04,-29.0
-2026-12-08,CDW,CDW ,Information Technology,Information Technology,184.17,1.0
+2026-12-08,CDW,CDW ,Information Technology,Information Technology,184.17,-25.0
 2025-10-01,CEG,CONSTELLATION ENERGY,Utilities,Utilities,350.8999938964844,36.0
 2025-10-02,CEG,CONSTELLATION ENERGY,Utilities,Utilities,357.4599914550781,40.0
 2025-10-03,CEG,CONSTELLATION ENERGY,Utilities,Utilities,360.0,40.0
@@ -28698,7 +28697,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,CHD,"CHURCH & DWIGHT CO., INC.",Consumer Staples,Consumer Staples,113.48,12.0
 2026-12-04,CHD,"CHURCH & DWIGHT CO., INC.",Consumer Staples,Consumer Staples,114.27,6.0
 2026-12-07,CHD,"CHURCH & DWIGHT CO., INC.",Consumer Staples,Consumer Staples,113.58,35.0
-2026-12-08,CHD,"CHURCH & DWIGHT CO., INC.",Consumer Staples,Consumer Staples,112.83,60.0
+2026-12-08,CHD,"CHURCH & DWIGHT CO., INC.",Consumer Staples,Consumer Staples,112.83,45.0
 2025-10-01,CHRW,"C.H. ROBINSON WORLDWIDE, INC.",Industrials,Industrials,132.6600036621094,26.0
 2025-10-02,CHRW,"C.H. ROBINSON WORLDWIDE, INC.",Industrials,Industrials,134.7700042724609,-23.0
 2025-10-03,CHRW,"C.H. ROBINSON WORLDWIDE, INC.",Industrials,Industrials,135.3999938964844,-33.0
@@ -28997,7 +28996,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,CHRW,"C.H. ROBINSON WORLDWIDE, INC.",Industrials,Industrials,147.75,-40.0
 2026-12-04,CHRW,"C.H. ROBINSON WORLDWIDE, INC.",Industrials,Industrials,147.1,-43.0
 2026-12-07,CHRW,"C.H. ROBINSON WORLDWIDE, INC.",Industrials,Industrials,146.985,-64.0
-2026-12-08,CHRW,"C.H. ROBINSON WORLDWIDE, INC.",Industrials,Industrials,145.0,-42.0
+2026-12-08,CHRW,"C.H. ROBINSON WORLDWIDE, INC.",Industrials,Industrials,145.0,-59.0
 2025-10-01,CHTR,"CHARTER COMMUNICATIONS, INC.",Communication Services,Communication Services,275.1000061035156,-40.0
 2025-10-02,CHTR,"CHARTER COMMUNICATIONS, INC.",Communication Services,Communication Services,269.6099853515625,-61.0
 2025-10-03,CHTR,"CHARTER COMMUNICATIONS, INC.",Communication Services,Communication Services,280.010009765625,-30.0
@@ -33781,7 +33780,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,CNR,"CORE NATURAL RESOURCES, INC.",,MR Discretion,77.65,-2.0
 2026-12-04,CNR,"CORE NATURAL RESOURCES, INC.",,MR Discretion,74.34,-2.0
 2026-12-07,CNR,"CORE NATURAL RESOURCES, INC.",,MR Discretion,72.93,22.0
-2026-12-08,CNR,"CORE NATURAL RESOURCES, INC.",,MR Discretion,70.7,37.0
+2026-12-08,CNR,"CORE NATURAL RESOURCES, INC.",,MR Discretion,70.7,21.0
 2025-10-01,COF,CAPITAL ONE FINANCIAL ,Financials,Financials,213.4799957275391,40.0
 2025-10-02,COF,CAPITAL ONE FINANCIAL ,Financials,Financials,213.7799987792969,-22.0
 2025-10-03,COF,CAPITAL ONE FINANCIAL ,Financials,Financials,214.3999938964844,-5.0
@@ -36472,7 +36471,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,COST,COSTCO WHOLESALE ,Consumer Staples,Consumer Staples,1095.26,-10.0
 2026-12-04,COST,COSTCO WHOLESALE ,Consumer Staples,Consumer Staples,1105.04,-32.0
 2026-12-07,COST,COSTCO WHOLESALE ,Consumer Staples,Consumer Staples,1096.73,-10.0
-2026-12-08,COST,COSTCO WHOLESALE ,Consumer Staples,Consumer Staples,1085.86,31.0
+2026-12-08,COST,COSTCO WHOLESALE ,Consumer Staples,Consumer Staples,1085.86,-1.0
 2025-10-01,CPAY,"FLEETCOR TECHNOLOGIES, INC.",Financials,Financials,286.4100036621094,-21.0
 2025-10-02,CPAY,"FLEETCOR TECHNOLOGIES, INC.",Financials,Financials,286.9800109863281,-21.0
 2025-10-03,CPAY,"FLEETCOR TECHNOLOGIES, INC.",Financials,Financials,288.3299865722656,-21.0
@@ -37369,7 +37368,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,CPRT,"COPART, INC.",Industrials,Industrials,27.77,13.0
 2026-12-04,CPRT,"COPART, INC.",Industrials,Industrials,28.38,-14.0
 2026-12-07,CPRT,"COPART, INC.",Industrials,Industrials,28.61,18.0
-2026-12-08,CPRT,"COPART, INC.",Industrials,Industrials,29.68,8.0
+2026-12-08,CPRT,"COPART, INC.",Industrials,Industrials,29.68,-22.0
 2025-10-01,CPT,CAMDEN PROPERTY TRUST,Real Estate,Real Estate,105.5899963378906,3.0
 2025-10-02,CPT,CAMDEN PROPERTY TRUST,Real Estate,Real Estate,104.4199981689453,-18.0
 2025-10-03,CPT,CAMDEN PROPERTY TRUST,Real Estate,Real Estate,104.1999969482422,8.0
@@ -40359,7 +40358,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,CTAS,CINTAS ,Industrials,Industrials,218.39,7.0
 2026-12-04,CTAS,CINTAS ,Industrials,Industrials,222.38,-8.0
 2026-12-07,CTAS,CINTAS ,Industrials,Industrials,220.14,60.0
-2026-12-08,CTAS,CINTAS ,Industrials,Industrials,221.75,60.0
+2026-12-08,CTAS,CINTAS ,Industrials,Industrials,221.75,45.0
 2025-10-01,CTSH,COGNIZANT TECHNOLOGY SOLUTIONS ,Information Technology,Information Technology,66.52999877929688,47.0
 2025-10-02,CTSH,COGNIZANT TECHNOLOGY SOLUTIONS ,Information Technology,Information Technology,67.0,47.0
 2025-10-03,CTSH,COGNIZANT TECHNOLOGY SOLUTIONS ,Information Technology,Information Technology,67.66000366210938,12.0
@@ -46937,7 +46936,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,DIA,SPDR DOW JONES INDUS AVG,,Sector & Style ETFs,511.73,-9.0
 2026-12-04,DIA,SPDR DOW JONES INDUS AVG,,Sector & Style ETFs,507.56,-4.0
 2026-12-07,DIA,SPDR DOW JONES INDUS AVG,,Sector & Style ETFs,504.42,8.0
-2026-12-08,DIA,SPDR DOW JONES INDUS AVG,,Sector & Style ETFs,507.52,23.0
+2026-12-08,DIA,SPDR DOW JONES INDUS AVG,,Sector & Style ETFs,507.52,8.0
 2025-10-01,DIS,THE WALT DISNEY COMPANY,Communication Services,Communication Services,112.9499969482422,36.0
 2025-10-02,DIS,THE WALT DISNEY COMPANY,Communication Services,Communication Services,112.1399993896484,-12.0
 2025-10-03,DIS,THE WALT DISNEY COMPANY,Communication Services,Communication Services,112.4700012207031,36.0
@@ -47236,7 +47235,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,DIS,THE WALT DISNEY COMPANY,Communication Services,Communication Services,129.95,-37.0
 2026-12-04,DIS,THE WALT DISNEY COMPANY,Communication Services,Communication Services,130.03,-41.0
 2026-12-07,DIS,THE WALT DISNEY COMPANY,Communication Services,Communication Services,132.94,-26.0
-2026-12-08,DIS,THE WALT DISNEY COMPANY,Communication Services,Communication Services,133.07,-10.0
+2026-12-08,DIS,THE WALT DISNEY COMPANY,Communication Services,Communication Services,133.07,-26.0
 2025-10-01,DJI,DOW JONES INDUSTRIAL AVG INDEX,,Indices,46441.1,5.0
 2025-10-02,DJI,DOW JONES INDUSTRIAL AVG INDEX,,Indices,46519.72,-12.0
 2025-10-03,DJI,DOW JONES INDUSTRIAL AVG INDEX,,Indices,46758.28,-1.0
@@ -48432,7 +48431,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,DOC,"HEALTHDOC PROPERTIES, INC.",Real Estate,Real Estate,20.55,10.0
 2026-12-04,DOC,"HEALTHDOC PROPERTIES, INC.",Real Estate,Real Estate,20.7,23.0
 2026-12-07,DOC,"HEALTHDOC PROPERTIES, INC.",Real Estate,Real Estate,20.33,62.0
-2026-12-08,DOC,"HEALTHDOC PROPERTIES, INC.",Real Estate,Real Estate,20.13,77.0
+2026-12-08,DOC,"HEALTHDOC PROPERTIES, INC.",Real Estate,Real Estate,20.13,62.0
 2025-10-01,DOV,DOVER ,Industrials,Industrials,166.3999938964844,36.0
 2025-10-02,DOV,DOVER ,Industrials,Industrials,166.75,36.0
 2025-10-03,DOV,DOVER ,Industrials,Industrials,166.6100006103516,-3.0
@@ -48731,7 +48730,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,DOV,DOVER ,Industrials,Industrials,211.75,-28.0
 2026-12-04,DOV,DOVER ,Industrials,Industrials,211.12,-11.0
 2026-12-07,DOV,DOVER ,Industrials,Industrials,206.97,-1.0
-2026-12-08,DOV,DOVER ,Industrials,Industrials,206.36,23.0
+2026-12-08,DOV,DOVER ,Industrials,Industrials,206.36,8.0
 2025-10-01,DOW,DOW INC.,Materials,Materials,23.04999923706055,-10.0
 2025-10-02,DOW,DOW INC.,Materials,Materials,23.69000053405762,-22.0
 2025-10-03,DOW,DOW INC.,Materials,Materials,23.81999969482422,-13.0
@@ -49329,7 +49328,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,DPZ,"DOMINO'S PIZZA, INC.",Consumer Discretionary,Consumer Discretionary,356.46,-30.0
 2026-12-04,DPZ,"DOMINO'S PIZZA, INC.",Consumer Discretionary,Consumer Discretionary,357.7,-47.0
 2026-12-07,DPZ,"DOMINO'S PIZZA, INC.",Consumer Discretionary,Consumer Discretionary,363.24,-56.0
-2026-12-08,DPZ,"DOMINO'S PIZZA, INC.",Consumer Discretionary,Consumer Discretionary,363.31,-39.0
+2026-12-08,DPZ,"DOMINO'S PIZZA, INC.",Consumer Discretionary,Consumer Discretionary,363.31,-56.0
 2025-10-01,DRI,"DARDEN RESTAURANTS, INC.",Consumer Discretionary,Consumer Discretionary,192.3999938964844,38.0
 2025-10-02,DRI,"DARDEN RESTAURANTS, INC.",Consumer Discretionary,Consumer Discretionary,193.4900054931641,30.0
 2025-10-03,DRI,"DARDEN RESTAURANTS, INC.",Consumer Discretionary,Consumer Discretionary,193.1799926757812,30.0
@@ -49628,7 +49627,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,DRI,"DARDEN RESTAURANTS, INC.",Consumer Discretionary,Consumer Discretionary,243.98,4.0
 2026-12-04,DRI,"DARDEN RESTAURANTS, INC.",Consumer Discretionary,Consumer Discretionary,243.13,-13.0
 2026-12-07,DRI,"DARDEN RESTAURANTS, INC.",Consumer Discretionary,Consumer Discretionary,238.34,35.0
-2026-12-08,DRI,"DARDEN RESTAURANTS, INC.",Consumer Discretionary,Consumer Discretionary,239.6,60.0
+2026-12-08,DRI,"DARDEN RESTAURANTS, INC.",Consumer Discretionary,Consumer Discretionary,239.6,45.0
 2025-10-01,DTE,DTE ENERGY COMPANY,Utilities,Utilities,140.1600036621094,54.0
 2025-10-02,DTE,DTE ENERGY COMPANY,Utilities,Utilities,139.2799987792969,22.0
 2025-10-03,DTE,DTE ENERGY COMPANY,Utilities,Utilities,140.0099945068359,29.0
@@ -49927,7 +49926,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,DTE,DTE ENERGY COMPANY,Utilities,Utilities,138.73,-38.0
 2026-12-04,DTE,DTE ENERGY COMPANY,Utilities,Utilities,138.06,-5.0
 2026-12-07,DTE,DTE ENERGY COMPANY,Utilities,Utilities,138.06,-5.0
-2026-12-08,DTE,DTE ENERGY COMPANY,Utilities,Utilities,136.62,26.0
+2026-12-08,DTE,DTE ENERGY COMPANY,Utilities,Utilities,136.62,-5.0
 2025-10-01,DUK,DUKE ENERGY ,Utilities,Utilities,122.3899993896484,37.0
 2025-10-02,DUK,DUKE ENERGY ,Utilities,Utilities,121.5699996948242,7.0
 2025-10-03,DUK,DUKE ENERGY ,Utilities,Utilities,123.5400009155273,-3.0
@@ -51721,7 +51720,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EBAY,EBAY INC.,Consumer Discretionary,Consumer Discretionary,107.39,-10.0
 2026-12-04,EBAY,EBAY INC.,Consumer Discretionary,Consumer Discretionary,108.01,-18.0
 2026-12-07,EBAY,EBAY INC.,Consumer Discretionary,Consumer Discretionary,109.52,49.0
-2026-12-08,EBAY,EBAY INC.,Consumer Discretionary,Consumer Discretionary,108.15,65.0
+2026-12-08,EBAY,EBAY INC.,Consumer Discretionary,Consumer Discretionary,108.15,49.0
 2025-10-01,EC,ECOPETROL SA,,MR Discretion,9.210000038146973,-3.0
 2025-10-02,EC,ECOPETROL SA,,MR Discretion,9.06999969482422,-3.0
 2025-10-03,EC,ECOPETROL SA,,MR Discretion,9.119999885559082,-3.0
@@ -52917,7 +52916,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ECL,ECOLAB INC.,Materials,Materials,312.3,8.0
 2026-12-04,ECL,ECOLAB INC.,Materials,Materials,313.33,22.0
 2026-12-07,ECL,ECOLAB INC.,Materials,Materials,309.36,22.0
-2026-12-08,ECL,ECOLAB INC.,Materials,Materials,309.57,51.0
+2026-12-08,ECL,ECOLAB INC.,Materials,Materials,309.57,38.0
 2025-10-01,ED,"CONSOLIDATED EDISON, INC.",Utilities,Utilities,98.16999816894533,35.0
 2025-10-02,ED,"CONSOLIDATED EDISON, INC.",Utilities,Utilities,97.63999938964844,40.0
 2025-10-03,ED,"CONSOLIDATED EDISON, INC.",Utilities,Utilities,98.80999755859376,35.0
@@ -53216,7 +53215,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ED,"CONSOLIDATED EDISON, INC.",Utilities,Utilities,120.39,29.0
 2026-12-04,ED,"CONSOLIDATED EDISON, INC.",Utilities,Utilities,121.69,22.0
 2026-12-07,ED,"CONSOLIDATED EDISON, INC.",Utilities,Utilities,121.15,53.0
-2026-12-08,ED,"CONSOLIDATED EDISON, INC.",Utilities,Utilities,119.95,30.0
+2026-12-08,ED,"CONSOLIDATED EDISON, INC.",Utilities,Utilities,119.95,18.0
 2025-10-01,EDEN,ISHARES:MSCI DENMARK,,Foreign,112.0299987792969,-23.0
 2025-10-02,EDEN,ISHARES:MSCI DENMARK,,Foreign,111.5,3.0
 2025-10-03,EDEN,ISHARES:MSCI DENMARK,,Foreign,113.120002746582,-23.0
@@ -53515,7 +53514,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EDEN,ISHARES:MSCI DENMARK,,Foreign,117.92,41.0
 2026-12-04,EDEN,ISHARES:MSCI DENMARK,,Foreign,117.31,31.0
 2026-12-07,EDEN,ISHARES:MSCI DENMARK,,Foreign,116.5999,35.0
-2026-12-08,EDEN,ISHARES:MSCI DENMARK,,Foreign,115.82,45.0
+2026-12-08,EDEN,ISHARES:MSCI DENMARK,,Foreign,116.0026,45.0
 2025-10-01,EDV,VANGUARD EXT DUR T;ETF,Bonds,Bonds,67.81999969482422,-10.0
 2025-10-02,EDV,VANGUARD EXT DUR T;ETF,Bonds,Bonds,68.13999938964844,-36.0
 2025-10-03,EDV,VANGUARD EXT DUR T;ETF,Bonds,Bonds,67.94999694824219,-25.0
@@ -54113,7 +54112,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EFNL,ISHARES:MSCI FINLAND,,Foreign,48.61,5.0
 2026-12-04,EFNL,ISHARES:MSCI FINLAND,,Foreign,48.17,27.0
 2026-12-07,EFNL,ISHARES:MSCI FINLAND,,Foreign,48.63,15.0
-2026-12-08,EFNL,ISHARES:MSCI FINLAND,,Foreign,48.54,24.0
+2026-12-08,EFNL,ISHARES:MSCI FINLAND,,Foreign,48.5,24.0
 2025-10-01,EFX,EQUIFAX INC.,Industrials,Industrials,253.8399963378906,-64.0
 2025-10-02,EFX,EQUIFAX INC.,Industrials,Industrials,232.3500061035156,-13.0
 2025-10-03,EFX,EQUIFAX INC.,Industrials,Industrials,236.6699981689453,-34.0
@@ -55602,7 +55601,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-24,EIS,ISHARES:MSCI ISRAEL,,Foreign,103.76,0.0
 2026-11-25,EIS,ISHARES:MSCI ISRAEL,,Foreign,103.99,0.0
 2026-11-27,EIS,ISHARES:MSCI ISRAEL,,Foreign,108.26,0.0
-2026-11-30,EIS,ISHARES:MSCI ISRAEL,,Foreign,109.91,-0.0
+2026-11-30,EIS,ISHARES:MSCI ISRAEL,,Foreign,109.91,0.0
 2026-12-01,EIS,ISHARES:MSCI ISRAEL,,Foreign,112.97,-29.0
 2026-12-02,EIS,ISHARES:MSCI ISRAEL,,Foreign,111.71,-29.0
 2026-12-03,EIS,ISHARES:MSCI ISRAEL,,Foreign,115.0,-18.0
@@ -57103,7 +57102,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EMR,EMERSON ELECTRIC CO.,Industrials,Industrials,169.5,6.0
 2026-12-04,EMR,EMERSON ELECTRIC CO.,Industrials,Industrials,166.98,-22.0
 2026-12-07,EMR,EMERSON ELECTRIC CO.,Industrials,Industrials,163.09,16.0
-2026-12-08,EMR,EMERSON ELECTRIC CO.,Industrials,Industrials,161.98,42.0
+2026-12-08,EMR,EMERSON ELECTRIC CO.,Industrials,Industrials,161.98,27.0
 2025-10-01,ENZL,ISHARES:MSCI NEW ZLND,,Foreign,46.70999908447266,3.0
 2025-10-02,ENZL,ISHARES:MSCI NEW ZLND,,Foreign,46.68000030517578,-6.0
 2025-10-03,ENZL,ISHARES:MSCI NEW ZLND,,Foreign,47.18999862670898,-44.0
@@ -58000,7 +57999,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EPAM,"EPAM SYSTEMS, INC.",Information Technology,Information Technology,166.57,-67.0
 2026-12-04,EPAM,"EPAM SYSTEMS, INC.",Information Technology,Information Technology,165.52,-65.0
 2026-12-07,EPAM,"EPAM SYSTEMS, INC.",Information Technology,Information Technology,165.04,-10.0
-2026-12-08,EPAM,"EPAM SYSTEMS, INC.",Information Technology,Information Technology,163.25,20.0
+2026-12-08,EPAM,"EPAM SYSTEMS, INC.",Information Technology,Information Technology,163.25,-10.0
 2025-10-01,EPHE,ISHARES:MSCI PHILIPPINES,,Foreign,25.20000076293945,37.0
 2025-10-02,EPHE,ISHARES:MSCI PHILIPPINES,,Foreign,25.21999931335449,4.0
 2025-10-03,EPHE,ISHARES:MSCI PHILIPPINES,,Foreign,25.59000015258789,-1.0
@@ -58897,7 +58896,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EPU,ISHARES:MSCI PERU,,Foreign,77.23,-3.0
 2026-12-04,EPU,ISHARES:MSCI PERU,,Foreign,77.6,-22.0
 2026-12-07,EPU,ISHARES:MSCI PERU,,Foreign,76.71,-12.0
-2026-12-08,EPU,ISHARES:MSCI PERU,,Foreign,77.0,36.0
+2026-12-08,EPU,ISHARES:MSCI PERU,,Foreign,77.0,4.0
 2025-10-01,EQIX,"EQUINIX, INC.",Real Estate,Real Estate,773.9500122070312,3.0
 2025-10-02,EQIX,"EQUINIX, INC.",Real Estate,Real Estate,772.5999755859375,5.0
 2025-10-03,EQIX,"EQUINIX, INC.",Real Estate,Real Estate,778.739990234375,5.0
@@ -61289,7 +61288,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ETR,ENTERGY ,Utilities,Utilities,110.13,5.0
 2026-12-04,ETR,ENTERGY ,Utilities,Utilities,109.97,-48.0
 2026-12-07,ETR,ENTERGY ,Utilities,Utilities,107.33,-32.0
-2026-12-08,ETR,ENTERGY ,Utilities,Utilities,106.31,2.0
+2026-12-08,ETR,ENTERGY ,Utilities,Utilities,106.31,-32.0
 2025-10-01,EVRG,"EVERGY, INC.",Utilities,Utilities,76.2300033569336,47.0
 2025-10-02,EVRG,"EVERGY, INC.",Utilities,Utilities,76.08999633789062,20.0
 2025-10-03,EVRG,"EVERGY, INC.",Utilities,Utilities,76.62000274658203,52.0
@@ -61588,7 +61587,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EVRG,"EVERGY, INC.",Utilities,Utilities,88.26,19.0
 2026-12-04,EVRG,"EVERGY, INC.",Utilities,Utilities,88.15,-5.0
 2026-12-07,EVRG,"EVERGY, INC.",Utilities,Utilities,87.11,26.0
-2026-12-08,EVRG,"EVERGY, INC.",Utilities,Utilities,86.37,7.0
+2026-12-08,EVRG,"EVERGY, INC.",Utilities,Utilities,86.37,-8.0
 2025-10-01,EW,EDWARDS LIFESCIENCES ,Health Care,Health Care,76.30999755859375,28.0
 2025-10-02,EW,EDWARDS LIFESCIENCES ,Health Care,Health Care,76.6500015258789,28.0
 2025-10-03,EW,EDWARDS LIFESCIENCES ,Health Care,Health Care,77.06999969482422,53.0
@@ -61887,7 +61886,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EW,EDWARDS LIFESCIENCES ,Health Care,Health Care,104.96,29.0
 2026-12-04,EW,EDWARDS LIFESCIENCES ,Health Care,Health Care,107.67,36.0
 2026-12-07,EW,EDWARDS LIFESCIENCES ,Health Care,Health Care,107.88,6.0
-2026-12-08,EW,EDWARDS LIFESCIENCES ,Health Care,Health Care,107.05,46.0
+2026-12-08,EW,EDWARDS LIFESCIENCES ,Health Care,Health Care,107.05,33.0
 2025-10-01,EWA,ISHARES:MSCI AUSTRALIA,,Foreign,27.14999961853027,-3.0
 2025-10-02,EWA,ISHARES:MSCI AUSTRALIA,,Foreign,27.18000030517578,-10.0
 2025-10-03,EWA,ISHARES:MSCI AUSTRALIA,,Foreign,27.43000030517578,-3.0
@@ -62186,7 +62185,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EWA,ISHARES:MSCI AUSTRALIA,,Foreign,28.68,13.0
 2026-12-04,EWA,ISHARES:MSCI AUSTRALIA,,Foreign,28.67,41.0
 2026-12-07,EWA,ISHARES:MSCI AUSTRALIA,,Foreign,28.65,59.0
-2026-12-08,EWA,ISHARES:MSCI AUSTRALIA,,Foreign,28.44,81.0
+2026-12-08,EWA,ISHARES:MSCI AUSTRALIA,,Foreign,28.44,65.0
 2025-10-01,EWC,ISHARES:MSCI CANADA,,Foreign,50.56999969482422,16.0
 2025-10-02,EWC,ISHARES:MSCI CANADA,,Foreign,50.59000015258789,-26.0
 2025-10-03,EWC,ISHARES:MSCI CANADA,,Foreign,51.2400016784668,14.0
@@ -62485,7 +62484,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EWC,ISHARES:MSCI CANADA,,Foreign,58.62,49.0
 2026-12-04,EWC,ISHARES:MSCI CANADA,,Foreign,58.85,38.0
 2026-12-07,EWC,ISHARES:MSCI CANADA,,Foreign,58.46,43.0
-2026-12-08,EWC,ISHARES:MSCI CANADA,,Foreign,58.73,43.0
+2026-12-08,EWC,ISHARES:MSCI CANADA,,Foreign,58.73,27.0
 2025-10-01,EWD,ISHARES:MSCI SWEDEN,,Foreign,47.61000061035156,45.0
 2025-10-02,EWD,ISHARES:MSCI SWEDEN,,Foreign,47.93999862670898,45.0
 2025-10-03,EWD,ISHARES:MSCI SWEDEN,,Foreign,48.20000076293945,45.0
@@ -63083,7 +63082,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EWG,ISHARES:MSCI GERMANY,,Foreign,40.55,18.0
 2026-12-04,EWG,ISHARES:MSCI GERMANY,,Foreign,40.54,8.0
 2026-12-07,EWG,ISHARES:MSCI GERMANY,,Foreign,40.84,-15.0
-2026-12-08,EWG,ISHARES:MSCI GERMANY,,Foreign,40.87,8.0
+2026-12-08,EWG,ISHARES:MSCI GERMANY,,Foreign,40.87,-23.0
 2025-10-01,EWH,ISHARES:MSCI HONG KONG,,Foreign,21.67000007629395,-9.0
 2025-10-02,EWH,ISHARES:MSCI HONG KONG,,Foreign,21.60000038146973,-9.0
 2025-10-03,EWH,ISHARES:MSCI HONG KONG,,Foreign,21.55999946594238,-9.0
@@ -63382,7 +63381,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EWH,ISHARES:MSCI HONG KONG,,Foreign,22.54,-12.0
 2026-12-04,EWH,ISHARES:MSCI HONG KONG,,Foreign,22.6,-25.0
 2026-12-07,EWH,ISHARES:MSCI HONG KONG,,Foreign,22.56,9.0
-2026-12-08,EWH,ISHARES:MSCI HONG KONG,,Foreign,22.67,40.0
+2026-12-08,EWH,ISHARES:MSCI HONG KONG,,Foreign,22.67,22.0
 2025-10-01,EWI,ISHARES:MSCI ITALY,,Foreign,52.40999984741211,-12.0
 2025-10-02,EWI,ISHARES:MSCI ITALY,,Foreign,52.33000183105469,-4.0
 2025-10-03,EWI,ISHARES:MSCI ITALY,,Foreign,52.61000061035156,-17.0
@@ -63980,7 +63979,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EWJ,ISHARES:MSCI JAPAN,,Foreign,91.87,-9.0
 2026-12-04,EWJ,ISHARES:MSCI JAPAN,,Foreign,90.76,-13.0
 2026-12-07,EWJ,ISHARES:MSCI JAPAN,,Foreign,89.51,-22.0
-2026-12-08,EWJ,ISHARES:MSCI JAPAN,,Foreign,89.65,1.0
+2026-12-08,EWJ,ISHARES:MSCI JAPAN,,Foreign,89.65,-14.0
 2025-10-01,EWK,ISHARES:MSCI BELGIUM,,Foreign,23.64999961853027,42.0
 2025-10-02,EWK,ISHARES:MSCI BELGIUM,,Foreign,23.76000022888184,29.0
 2025-10-03,EWK,ISHARES:MSCI BELGIUM,,Foreign,23.80999946594238,58.0
@@ -65774,7 +65773,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EWP,ISHARES:MSCI SPAIN,,Foreign,57.26,-4.0
 2026-12-04,EWP,ISHARES:MSCI SPAIN,,Foreign,56.94,56.0
 2026-12-07,EWP,ISHARES:MSCI SPAIN,,Foreign,57.61,-1.0
-2026-12-08,EWP,ISHARES:MSCI SPAIN,,Foreign,57.52,23.0
+2026-12-08,EWP,ISHARES:MSCI SPAIN,,Foreign,57.52,8.0
 2025-10-01,EWQ,ISHARES:MSCI FRANCE,,Foreign,44.4900016784668,36.0
 2025-10-02,EWQ,ISHARES:MSCI FRANCE,,Foreign,44.77000045776367,-14.0
 2025-10-03,EWQ,ISHARES:MSCI FRANCE,,Foreign,44.90999984741211,8.0
@@ -66073,7 +66072,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EWQ,ISHARES:MSCI FRANCE,,Foreign,43.08,42.0
 2026-12-04,EWQ,ISHARES:MSCI FRANCE,,Foreign,42.99,33.0
 2026-12-07,EWQ,ISHARES:MSCI FRANCE,,Foreign,43.32,33.0
-2026-12-08,EWQ,ISHARES:MSCI FRANCE,,Foreign,43.15,49.0
+2026-12-08,EWQ,ISHARES:MSCI FRANCE,,Foreign,43.15,36.0
 2025-10-01,EWS,ISHARES:MSCI SINGAPORE,,Foreign,28.57999992370605,-1.0
 2025-10-02,EWS,ISHARES:MSCI SINGAPORE,,Foreign,28.92000007629395,26.0
 2025-10-03,EWS,ISHARES:MSCI SINGAPORE,,Foreign,29.07999992370605,26.0
@@ -66372,7 +66371,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EWS,ISHARES:MSCI SINGAPORE,,Foreign,28.49,28.0
 2026-12-04,EWS,ISHARES:MSCI SINGAPORE,,Foreign,28.34,47.0
 2026-12-07,EWS,ISHARES:MSCI SINGAPORE,,Foreign,27.97,41.0
-2026-12-08,EWS,ISHARES:MSCI SINGAPORE,,Foreign,28.02,33.0
+2026-12-08,EWS,ISHARES:MSCI SINGAPORE,,Foreign,28.02,18.0
 2025-10-01,EWT,ISHARES:MSCI TAIWAN,,Foreign,64.13999938964844,-17.0
 2025-10-02,EWT,ISHARES:MSCI TAIWAN,,Foreign,64.0,-17.0
 2025-10-03,EWT,ISHARES:MSCI TAIWAN,,Foreign,64.63999938964844,4.0
@@ -66970,7 +66969,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EWU,ISHARES:MSCI UK,,Foreign,47.39,30.0
 2026-12-04,EWU,ISHARES:MSCI UK,,Foreign,47.65,-1.0
 2026-12-07,EWU,ISHARES:MSCI UK,,Foreign,47.75,11.0
-2026-12-08,EWU,ISHARES:MSCI UK,,Foreign,47.82,8.0
+2026-12-08,EWU,ISHARES:MSCI UK,,Foreign,47.82,-6.0
 2025-10-01,EWW,ISHARES:MSCI MEXICO,,Foreign,66.77999877929688,-6.0
 2025-10-02,EWW,ISHARES:MSCI MEXICO,,Foreign,66.9000015258789,-6.0
 2025-10-03,EWW,ISHARES:MSCI MEXICO,,Foreign,66.80999755859375,3.0
@@ -68166,7 +68165,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EXC,EXELON ,Utilities,Utilities,46.26,-5.0
 2026-12-04,EXC,EXELON ,Utilities,Utilities,45.96,-5.0
 2026-12-07,EXC,EXELON ,Utilities,Utilities,45.96,2.0
-2026-12-08,EXC,EXELON ,Utilities,Utilities,45.35,26.0
+2026-12-08,EXC,EXELON ,Utilities,Utilities,45.35,-5.0
 2025-10-01,EXE,EXPAND ENERGY ,Energy,Energy,109.1800003051758,-14.0
 2025-10-02,EXE,EXPAND ENERGY ,Energy,Energy,107.8600006103516,3.0
 2025-10-03,EXE,EXPAND ENERGY ,Energy,Energy,107.4400024414062,-14.0
@@ -68465,7 +68464,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EXE,EXPAND ENERGY ,Energy,Energy,86.09,-43.0
 2026-12-04,EXE,EXPAND ENERGY ,Energy,Energy,84.7,-43.0
 2026-12-07,EXE,EXPAND ENERGY ,Energy,Energy,83.54,35.0
-2026-12-08,EXE,EXPAND ENERGY ,Energy,Energy,83.82,35.0
+2026-12-08,EXE,EXPAND ENERGY ,Energy,Energy,83.82,3.0
 2025-10-01,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON,Industrials,Industrials,121.5299987792969,-20.0
 2025-10-02,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON,Industrials,Industrials,123.0599975585938,-24.0
 2025-10-03,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON,Industrials,Industrials,123.5199966430664,-30.0
@@ -68764,7 +68763,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON,Industrials,Industrials,207.94,23.0
 2026-12-04,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON,Industrials,Industrials,206.97,-12.0
 2026-12-07,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON,Industrials,Industrials,207.56,8.0
-2026-12-08,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON,Industrials,Industrials,205.71,20.0
+2026-12-08,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON,Industrials,Industrials,205.71,8.0
 2025-10-01,EXPE,"EXPEDIA GROUP, INC.",Consumer Discretionary,Consumer Discretionary,217.9499969482422,-8.0
 2025-10-02,EXPE,"EXPEDIA GROUP, INC.",Consumer Discretionary,Consumer Discretionary,217.6900024414062,-7.0
 2025-10-03,EXPE,"EXPEDIA GROUP, INC.",Consumer Discretionary,Consumer Discretionary,219.2299957275391,-8.0
@@ -70857,7 +70856,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,FDS,FACTSET RESEARCH SYSTEMS INC.,Financials,Financials,324.19,-56.0
 2026-12-04,FDS,FACTSET RESEARCH SYSTEMS INC.,Financials,Financials,332.06,-41.0
 2026-12-07,FDS,FACTSET RESEARCH SYSTEMS INC.,Financials,Financials,327.52,6.0
-2026-12-08,FDS,FACTSET RESEARCH SYSTEMS INC.,Financials,Financials,338.01,6.0
+2026-12-08,FDS,FACTSET RESEARCH SYSTEMS INC.,Financials,Financials,338.01,-10.0
 2025-10-01,FDX,FEDEX ,Industrials,Industrials,193.0298156738281,-39.0
 2025-10-02,FDX,FEDEX ,Industrials,Industrials,195.2618865966797,-37.0
 2025-10-03,FDX,FEDEX ,Industrials,Industrials,197.107177734375,-27.0
@@ -71455,7 +71454,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,FE,FIRSTENERGY CORP.,Utilities,Utilities,47.19,-5.0
 2026-12-04,FE,FIRSTENERGY CORP.,Utilities,Utilities,47.35,-5.0
 2026-12-07,FE,FIRSTENERGY CORP.,Utilities,Utilities,47.03,-5.0
-2026-12-08,FE,FIRSTENERGY CORP.,Utilities,Utilities,46.7,5.0
+2026-12-08,FE,FIRSTENERGY CORP.,Utilities,Utilities,46.7,-26.0
 2025-10-01,FERG,FERGUSON ENTERPRISES INC.,Industrials,Industrials,225.4900054931641,46.0
 2025-10-02,FERG,FERGUSON ENTERPRISES INC.,Industrials,Industrials,231.5800018310547,32.0
 2025-10-03,FERG,FERGUSON ENTERPRISES INC.,Industrials,Industrials,231.6300048828125,24.0
@@ -72651,7 +72650,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,FIS,FIDELITY NATIONAL INFORMATION SERVICES,Financials,Financials,26.13,-72.0
 2026-12-04,FIS,FIDELITY NATIONAL INFORMATION SERVICES,Financials,Financials,26.39,-74.0
 2026-12-07,FIS,FIDELITY NATIONAL INFORMATION SERVICES,Financials,Financials,25.78,-40.0
-2026-12-08,FIS,FIDELITY NATIONAL INFORMATION SERVICES,Financials,Financials,25.19,0.0
+2026-12-08,FIS,FIDELITY NATIONAL INFORMATION SERVICES,Financials,Financials,25.19,-30.0
 2025-10-01,FISV,"FISERV, INC.",Financials,Financials,126.0899963378906,-56.0
 2025-10-02,FISV,"FISERV, INC.",Financials,Financials,125.7600021362305,-56.0
 2025-10-03,FISV,"FISERV, INC.",Financials,Financials,127.5599975585938,1.0
@@ -74744,7 +74743,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,FRT,FEDERAL REALTY INVESTMENT TRUST,Real Estate,Real Estate,112.38,31.0
 2026-12-04,FRT,FEDERAL REALTY INVESTMENT TRUST,Real Estate,Real Estate,113.18,-10.0
 2026-12-07,FRT,FEDERAL REALTY INVESTMENT TRUST,Real Estate,Real Estate,112.15,39.0
-2026-12-08,FRT,FEDERAL REALTY INVESTMENT TRUST,Real Estate,Real Estate,112.09,46.0
+2026-12-08,FRT,FEDERAL REALTY INVESTMENT TRUST,Real Estate,Real Estate,112.09,31.0
 2025-10-01,FSLR,"FIRST SOLAR, INC.",Information Technology,Information Technology,224.8200073242188,14.0
 2025-10-02,FSLR,"FIRST SOLAR, INC.",Information Technology,Information Technology,232.1300048828125,14.0
 2025-10-03,FSLR,"FIRST SOLAR, INC.",Information Technology,Information Technology,230.1300048828125,14.0
@@ -79528,7 +79527,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,GEHC,GE HEALTHCARE TECHNOLOGIES INC.,Health Care,Health Care,82.72,-32.0
 2026-12-04,GEHC,GE HEALTHCARE TECHNOLOGIES INC.,Health Care,Health Care,84.09,6.0
 2026-12-07,GEHC,GE HEALTHCARE TECHNOLOGIES INC.,Health Care,Health Care,84.25,6.0
-2026-12-08,GEHC,GE HEALTHCARE TECHNOLOGIES INC.,Health Care,Health Care,82.74,26.0
+2026-12-08,GEHC,GE HEALTHCARE TECHNOLOGIES INC.,Health Care,Health Care,82.74,-5.0
 2025-10-01,GEN,GEN DIGITAL INC.,Information Technology,Information Technology,28.1200008392334,-17.0
 2025-10-02,GEN,GEN DIGITAL INC.,Information Technology,Information Technology,28.07999992370605,-17.0
 2025-10-03,GEN,GEN DIGITAL INC.,Information Technology,Information Technology,27.81999969482422,-17.0
@@ -80120,7 +80119,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-24,GEOS,GEOSPACE TECHNOLOGIES ,,MR Discretion,2.24,-15.0
 2026-11-25,GEOS,GEOSPACE TECHNOLOGIES ,,MR Discretion,2.23,0.0
 2026-11-27,GEOS,GEOSPACE TECHNOLOGIES ,,MR Discretion,2.19,0.0
-2026-11-30,GEOS,GEOSPACE TECHNOLOGIES ,,MR Discretion,2.45,-0.0
+2026-11-30,GEOS,GEOSPACE TECHNOLOGIES ,,MR Discretion,2.45,0.0
 2026-12-01,GEOS,GEOSPACE TECHNOLOGIES ,,MR Discretion,2.7,-22.0
 2026-12-02,GEOS,GEOSPACE TECHNOLOGIES ,,MR Discretion,2.67,-22.0
 2026-12-03,GEOS,GEOSPACE TECHNOLOGIES ,,MR Discretion,2.59,-22.0
@@ -82512,7 +82511,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-24,GLW,CORNING INC.,Information Technology,Information Technology,101.87,18.0
 2026-11-25,GLW,CORNING INC.,Information Technology,Information Technology,100.24,0.0
 2026-11-27,GLW,CORNING INC.,Information Technology,Information Technology,105.08,0.0
-2026-11-30,GLW,CORNING INC.,Information Technology,Information Technology,108.6,-0.0
+2026-11-30,GLW,CORNING INC.,Information Technology,Information Technology,108.6,0.0
 2026-12-01,GLW,CORNING INC.,Information Technology,Information Technology,118.17,-12.0
 2026-12-02,GLW,CORNING INC.,Information Technology,Information Technology,115.73,5.0
 2026-12-03,GLW,CORNING INC.,Information Technology,Information Technology,119.63,-12.0
@@ -82817,7 +82816,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,GM,GENERAL MOTORS COMPANY,Consumer Discretionary,Consumer Discretionary,81.58,-10.0
 2026-12-04,GM,GENERAL MOTORS COMPANY,Consumer Discretionary,Consumer Discretionary,84.39,11.0
 2026-12-07,GM,GENERAL MOTORS COMPANY,Consumer Discretionary,Consumer Discretionary,84.35,2.0
-2026-12-08,GM,GENERAL MOTORS COMPANY,Consumer Discretionary,Consumer Discretionary,83.71,27.0
+2026-12-08,GM,GENERAL MOTORS COMPANY,Consumer Discretionary,Consumer Discretionary,83.71,-6.0
 2025-10-01,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,17.82999992370605,-24.0
 2025-10-02,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,17.29999923706055,11.0
 2025-10-03,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,17.21999931335449,20.0
@@ -83115,7 +83114,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-02,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,23.52,44.0
 2026-12-03,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,23.37,20.0
 2026-12-04,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,23.88,1.0
-2026-12-07,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,24.32,-0.0
+2026-12-07,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,24.32,0.0
 2026-12-08,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,24.79,48.0
 2025-10-01,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,167.8899993896484,7.0
 2025-10-02,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,169.9900054931641,7.0
@@ -83411,7 +83410,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-27,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,219.17,-10.0
 2026-11-30,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,219.48,-20.0
 2026-12-01,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,230.54,-20.0
-2026-12-02,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,229.94,-0.0
+2026-12-02,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,229.94,0.0
 2026-12-03,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,234.77,-53.0
 2026-12-04,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,227.56,-77.0
 2026-12-07,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,214.94,-51.0
@@ -84312,7 +84311,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,GPN,GLOBAL PAYMENTS INC.,Financials,Financials,95.59,-6.0
 2026-12-04,GPN,GLOBAL PAYMENTS INC.,Financials,Financials,94.57,11.0
 2026-12-07,GPN,GLOBAL PAYMENTS INC.,Financials,Financials,93.75,11.0
-2026-12-08,GPN,GLOBAL PAYMENTS INC.,Financials,Financials,93.29,26.0
+2026-12-08,GPN,GLOBAL PAYMENTS INC.,Financials,Financials,93.29,11.0
 2025-10-01,GREK,GLBL X MSCI GREECE,,Foreign,65.55999755859375,1.0
 2025-10-02,GREK,GLBL X MSCI GREECE,,Foreign,65.25,18.0
 2025-10-03,GREK,GLBL X MSCI GREECE,,Foreign,66.16999816894531,-40.0
@@ -85508,7 +85507,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,GWW,"W.W. GRAINGER, INC.",Industrials,Industrials,1448.99,38.0
 2026-12-04,GWW,"W.W. GRAINGER, INC.",Industrials,Industrials,1480.64,-1.0
 2026-12-07,GWW,"W.W. GRAINGER, INC.",Industrials,Industrials,1467.9,-1.0
-2026-12-08,GWW,"W.W. GRAINGER, INC.",Industrials,Industrials,1460.38,32.0
+2026-12-08,GWW,"W.W. GRAINGER, INC.",Industrials,Industrials,1460.38,17.0
 2025-10-01,HAL,HALLIBURTON COMPANY,Energy,Energy,24.89999961853027,-19.0
 2025-10-02,HAL,HALLIBURTON COMPANY,Energy,Energy,24.3799991607666,2.0
 2025-10-03,HAL,HALLIBURTON COMPANY,Energy,Energy,24.30999946594238,4.0
@@ -86106,7 +86105,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,HAS,"HASBRO, INC.",Consumer Discretionary,Consumer Discretionary,111.86,8.0
 2026-12-04,HAS,"HASBRO, INC.",Consumer Discretionary,Consumer Discretionary,112.62,8.0
 2026-12-07,HAS,"HASBRO, INC.",Consumer Discretionary,Consumer Discretionary,114.04,66.0
-2026-12-08,HAS,"HASBRO, INC.",Consumer Discretionary,Consumer Discretionary,117.08,66.0
+2026-12-08,HAS,"HASBRO, INC.",Consumer Discretionary,Consumer Discretionary,117.08,53.0
 2025-10-01,HBAN,HUNTINGTON BANCSHARES INC.,Financials,Financials,17.04000091552734,-38.0
 2025-10-02,HBAN,HUNTINGTON BANCSHARES INC.,Financials,Financials,17.04000091552734,4.0
 2025-10-03,HBAN,HUNTINGTON BANCSHARES INC.,Financials,Financials,17.20999908447266,-38.0
@@ -87900,7 +87899,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,HLT,HILTON WORLDWIDE HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,368.93,57.0
 2026-12-04,HLT,HILTON WORLDWIDE HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,369.84,26.0
 2026-12-07,HLT,HILTON WORLDWIDE HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,370.13,26.0
-2026-12-08,HLT,HILTON WORLDWIDE HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,375.16,45.0
+2026-12-08,HLT,HILTON WORLDWIDE HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,375.16,12.0
 2025-10-01,HON,HONEYWELL INTERNATIONAL INC.,Industrials,Industrials,207.7568206787109,26.0
 2025-10-02,HON,HONEYWELL INTERNATIONAL INC.,Industrials,Industrials,208.5772552490234,4.0
 2025-10-03,HON,HONEYWELL INTERNATIONAL INC.,Industrials,Industrials,206.6398620605469,36.0
@@ -88199,7 +88198,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,HON,HONEYWELL INTERNATIONAL INC.,Industrials,Industrials,237.32,-11.0
 2026-12-04,HON,HONEYWELL INTERNATIONAL INC.,Industrials,Industrials,232.74,-20.0
 2026-12-07,HON,HONEYWELL INTERNATIONAL INC.,Industrials,Industrials,230.245,11.0
-2026-12-08,HON,HONEYWELL INTERNATIONAL INC.,Industrials,Industrials,231.7,11.0
+2026-12-08,HON,HONEYWELL INTERNATIONAL INC.,Industrials,Industrials,231.7,-20.0
 2025-10-01,HOOD,"ROBINHOOD MARKETS, INC.",Financials,Financials,139.1399993896484,-16.0
 2025-10-02,HOOD,"ROBINHOOD MARKETS, INC.",Financials,Financials,145.6999969482422,10.0
 2025-10-03,HOOD,"ROBINHOOD MARKETS, INC.",Financials,Financials,148.6699981689453,10.0
@@ -89692,7 +89691,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-01,HRL,HORMEL FOODS ,Consumer Staples,Consumer Staples,22.2,7.0
 2026-12-02,HRL,HORMEL FOODS ,Consumer Staples,Consumer Staples,22.07,13.0
 2026-12-03,HRL,HORMEL FOODS ,Consumer Staples,Consumer Staples,19.51,2.0
-2026-12-04,HRL,HORMEL FOODS ,Consumer Staples,Consumer Staples,20.3,-0.0
+2026-12-04,HRL,HORMEL FOODS ,Consumer Staples,Consumer Staples,20.3,0.0
 2026-12-07,HRL,HORMEL FOODS ,Consumer Staples,Consumer Staples,19.84,38.0
 2026-12-08,HRL,HORMEL FOODS ,Consumer Staples,Consumer Staples,19.4,48.0
 2025-10-01,HSIC,"HENRY SCHEIN, INC.",Health Care,Health Care,65.5999984741211,-18.0
@@ -92086,7 +92085,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,HYG,ISHARES:IBOXX $HY CORP,Bonds,Bonds,76.33,36.0
 2026-12-04,HYG,ISHARES:IBOXX $HY CORP,Bonds,Bonds,76.35,75.0
 2026-12-07,HYG,ISHARES:IBOXX $HY CORP,Bonds,Bonds,76.16,36.0
-2026-12-08,HYG,ISHARES:IBOXX $HY CORP,Bonds,Bonds,76.21,24.0
+2026-12-08,HYG,ISHARES:IBOXX $HY CORP,Bonds,Bonds,76.21,9.0
 2025-10-01,IBKR,"INTERACTIVE BROKERS GROUP, INC.",Financials,Financials,68.77999877929688,44.0
 2025-10-02,IBKR,"INTERACTIVE BROKERS GROUP, INC.",Financials,Financials,70.94999694824219,0.0
 2025-10-03,IBKR,"INTERACTIVE BROKERS GROUP, INC.",Financials,Financials,70.36000061035156,-53.0
@@ -93581,7 +93580,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,IDXX,"IDEXX LABORATORIES, INC.",Health Care,Health Care,712.045,19.0
 2026-12-04,IDXX,"IDEXX LABORATORIES, INC.",Health Care,Health Care,721.02,2.0
 2026-12-07,IDXX,"IDEXX LABORATORIES, INC.",Health Care,Health Care,718.38,10.0
-2026-12-08,IDXX,"IDEXX LABORATORIES, INC.",Health Care,Health Care,722.32,42.0
+2026-12-08,IDXX,"IDEXX LABORATORIES, INC.",Health Care,Health Care,722.32,30.0
 2025-10-01,IEF,ISHARES:7-10 TRS BD ETF,Bonds,Bonds,96.48999786376952,34.0
 2025-10-02,IEF,ISHARES:7-10 TRS BD ETF,Bonds,Bonds,96.58999633789062,34.0
 2025-10-03,IEF,ISHARES:7-10 TRS BD ETF,Bonds,Bonds,96.4000015258789,44.0
@@ -93880,7 +93879,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,IEF,ISHARES:7-10 TRS BD ETF,Bonds,Bonds,90.39,8.0
 2026-12-04,IEF,ISHARES:7-10 TRS BD ETF,Bonds,Bonds,90.88,-5.0
 2026-12-07,IEF,ISHARES:7-10 TRS BD ETF,Bonds,Bonds,90.97,-11.0
-2026-12-08,IEF,ISHARES:7-10 TRS BD ETF,Bonds,Bonds,90.87,27.0
+2026-12-08,IEF,ISHARES:7-10 TRS BD ETF,Bonds,Bonds,90.87,-5.0
 2025-10-01,IEX,IDEX ,Industrials,Industrials,164.1000061035156,-24.0
 2025-10-02,IEX,IDEX ,Industrials,Industrials,165.1799926757812,-24.0
 2025-10-03,IEX,IDEX ,Industrials,Industrials,167.0,-30.0
@@ -95076,7 +95075,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,INDA,ISHARES:MSCI INDIA,,Foreign,52.52,-41.0
 2026-12-04,INDA,ISHARES:MSCI INDIA,,Foreign,52.59,-27.0
 2026-12-07,INDA,ISHARES:MSCI INDIA,,Foreign,52.98,-7.0
-2026-12-08,INDA,ISHARES:MSCI INDIA,,Foreign,53.23,-7.0
+2026-12-08,INDA,ISHARES:MSCI INDIA,,Foreign,53.23,-23.0
 2025-10-01,INTC,INTEL ,Information Technology,Information Technology,35.93999862670898,3.0
 2025-10-02,INTC,INTEL ,Information Technology,Information Technology,37.29999923706055,3.0
 2025-10-03,INTC,INTEL ,Information Technology,Information Technology,36.83000183105469,18.0
@@ -96870,7 +96869,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,IR,INGERSOLL RAND INC.,Industrials,Industrials,88.47,-3.0
 2026-12-04,IR,INGERSOLL RAND INC.,Industrials,Industrials,87.87,-13.0
 2026-12-07,IR,INGERSOLL RAND INC.,Industrials,Industrials,88.21,-10.0
-2026-12-08,IR,INGERSOLL RAND INC.,Industrials,Industrials,87.48,39.0
+2026-12-08,IR,INGERSOLL RAND INC.,Industrials,Industrials,87.48,6.0
 2025-10-01,IRM,IRON MOUNTAIN INC.,Real Estate,Real Estate,102.2600021362305,-17.0
 2025-10-02,IRM,IRON MOUNTAIN INC.,Real Estate,Real Estate,103.3000030517578,-21.0
 2025-10-03,IRM,IRON MOUNTAIN INC.,Real Estate,Real Estate,104.8000030517578,-10.0
@@ -99561,7 +99560,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,J,JACOBS SOLUTIONS INC.,Industrials,Industrials,154.18,-34.0
 2026-12-04,J,JACOBS SOLUTIONS INC.,Industrials,Industrials,155.44,-55.0
 2026-12-07,J,JACOBS SOLUTIONS INC.,Industrials,Industrials,151.86,-15.0
-2026-12-08,J,JACOBS SOLUTIONS INC.,Industrials,Industrials,152.7,17.0
+2026-12-08,J,JACOBS SOLUTIONS INC.,Industrials,Industrials,152.7,-15.0
 2025-10-01,JBHT,"J. B. HUNT TRANSPORT SERVICES, INC.",Industrials,Industrials,132.6799926757812,16.0
 2025-10-02,JBHT,"J. B. HUNT TRANSPORT SERVICES, INC.",Industrials,Industrials,134.1999969482422,44.0
 2025-10-03,JBHT,"J. B. HUNT TRANSPORT SERVICES, INC.",Industrials,Industrials,137.9499969482422,30.0
@@ -101447,7 +101446,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,JNK,SPDR BBG HIGH YIELD BD,,Bonds,91.54,36.0
 2026-12-04,JNK,SPDR BBG HIGH YIELD BD,,Bonds,91.53,57.0
 2026-12-07,JNK,SPDR BBG HIGH YIELD BD,,Bonds,91.3,9.0
-2026-12-08,JNK,SPDR BBG HIGH YIELD BD,,Bonds,91.32,24.0
+2026-12-08,JNK,SPDR BBG HIGH YIELD BD,,Bonds,91.32,9.0
 2025-10-01,JPM,JPMORGAN CHASE & CO.,Financials,Financials,310.7099914550781,-18.0
 2025-10-02,JPM,JPMORGAN CHASE & CO.,Financials,Financials,307.5499877929688,13.0
 2025-10-03,JPM,JPMORGAN CHASE & CO.,Financials,Financials,310.0299987792969,-56.0
@@ -102942,7 +102941,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,KHC,THE KRAFT HEINZ COMPANY,Consumer Staples,Consumer Staples,25.45,-14.0
 2026-12-04,KHC,THE KRAFT HEINZ COMPANY,Consumer Staples,Consumer Staples,25.54,9.0
 2026-12-07,KHC,THE KRAFT HEINZ COMPANY,Consumer Staples,Consumer Staples,25.68,40.0
-2026-12-08,KHC,THE KRAFT HEINZ COMPANY,Consumer Staples,Consumer Staples,25.34,26.0
+2026-12-08,KHC,THE KRAFT HEINZ COMPANY,Consumer Staples,Consumer Staples,25.34,9.0
 2025-10-01,KIM,KIMCO REALTY .,Real Estate,Real Estate,21.52000045776367,39.0
 2025-10-02,KIM,KIMCO REALTY .,Real Estate,Real Estate,21.36000061035156,-15.0
 2025-10-03,KIM,KIMCO REALTY .,Real Estate,Real Estate,21.46999931335449,8.0
@@ -105035,7 +105034,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,KR,THE KROGER CO.,Consumer Staples,Consumer Staples,67.75,-22.0
 2026-12-04,KR,THE KROGER CO.,Consumer Staples,Consumer Staples,70.3,-37.0
 2026-12-07,KR,THE KROGER CO.,Consumer Staples,Consumer Staples,70.32,-30.0
-2026-12-08,KR,THE KROGER CO.,Consumer Staples,Consumer Staples,69.51,17.0
+2026-12-08,KR,THE KROGER CO.,Consumer Staples,Consumer Staples,69.51,-15.0
 2025-10-01,L,LOEWS ,Financials,Financials,100.1500015258789,29.0
 2025-10-02,L,LOEWS ,Financials,Financials,101.6699981689453,-45.0
 2025-10-03,L,LOEWS ,Financials,Financials,101.6800003051758,-12.0
@@ -111613,7 +111612,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,MAR,"MARRIOTT INTERNATIONAL, INC.",Consumer Discretionary,Consumer Discretionary,424.05,26.0
 2026-12-04,MAR,"MARRIOTT INTERNATIONAL, INC.",Consumer Discretionary,Consumer Discretionary,423.03,45.0
 2026-12-07,MAR,"MARRIOTT INTERNATIONAL, INC.",Consumer Discretionary,Consumer Discretionary,425.82,26.0
-2026-12-08,MAR,"MARRIOTT INTERNATIONAL, INC.",Consumer Discretionary,Consumer Discretionary,432.09,45.0
+2026-12-08,MAR,"MARRIOTT INTERNATIONAL, INC.",Consumer Discretionary,Consumer Discretionary,432.09,12.0
 2025-10-01,MAS,MASCO ,Industrials,Industrials,70.22000122070312,-5.0
 2025-10-02,MAS,MASCO ,Industrials,Industrials,71.0,-5.0
 2025-10-03,MAS,MASCO ,Industrials,Industrials,70.37999725341797,11.0
@@ -112211,7 +112210,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,MCD,MCDONALD'S ,Consumer Discretionary,Consumer Discretionary,281.0,-27.0
 2026-12-04,MCD,MCDONALD'S ,Consumer Discretionary,Consumer Discretionary,284.64,-19.0
 2026-12-07,MCD,MCDONALD'S ,Consumer Discretionary,Consumer Discretionary,284.07,-19.0
-2026-12-08,MCD,MCDONALD'S ,Consumer Discretionary,Consumer Discretionary,283.35,6.0
+2026-12-08,MCD,MCDONALD'S ,Consumer Discretionary,Consumer Discretionary,283.35,-10.0
 2025-10-01,MCHI,ISHARES:MSCI CHINA,,Foreign,66.25,12.0
 2025-10-02,MCHI,ISHARES:MSCI CHINA,,Foreign,66.98999786376953,4.0
 2025-10-03,MCHI,ISHARES:MSCI CHINA,,Foreign,66.55000305175781,4.0
@@ -114304,7 +114303,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,MDY,SPDR S&P MIDCAP 400 ETF,,Sector & Style ETFs,675.52,-44.0
 2026-12-04,MDY,SPDR S&P MIDCAP 400 ETF,,Sector & Style ETFs,672.49,-28.0
 2026-12-07,MDY,SPDR S&P MIDCAP 400 ETF,,Sector & Style ETFs,662.06,-28.0
-2026-12-08,MDY,SPDR S&P MIDCAP 400 ETF,,Sector & Style ETFs,662.09,3.0
+2026-12-08,MDY,SPDR S&P MIDCAP 400 ETF,,Sector & Style ETFs,662.09,-28.0
 2025-10-01,MET,"METLIFE, INC.",Financials,Financials,81.93000030517578,-20.0
 2025-10-02,MET,"METLIFE, INC.",Financials,Financials,81.33000183105469,-31.0
 2025-10-03,MET,"METLIFE, INC.",Financials,Financials,82.37000274658203,-45.0
@@ -115799,7 +115798,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,MLM,"MARTIN MARIETTA MATERIALS, INC.",Materials,Materials,561.14,-27.0
 2026-12-04,MLM,"MARTIN MARIETTA MATERIALS, INC.",Materials,Materials,555.99,-46.0
 2026-12-07,MLM,"MARTIN MARIETTA MATERIALS, INC.",Materials,Materials,538.68,3.0
-2026-12-08,MLM,"MARTIN MARIETTA MATERIALS, INC.",Materials,Materials,534.84,45.0
+2026-12-08,MLM,"MARTIN MARIETTA MATERIALS, INC.",Materials,Materials,534.84,12.0
 2025-10-01,MMM,3M COMPANY,Industrials,Industrials,156.0,36.0
 2025-10-02,MMM,3M COMPANY,Industrials,Industrials,158.8000030517578,-14.0
 2025-10-03,MMM,3M COMPANY,Industrials,Industrials,158.6600036621094,-25.0
@@ -116397,7 +116396,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,MNST,MONSTER BEVERAGE ,Consumer Staples,Consumer Staples,43.76,17.0
 2026-12-04,MNST,MONSTER BEVERAGE ,Consumer Staples,Consumer Staples,45.15,11.0
 2026-12-07,MNST,MONSTER BEVERAGE ,Consumer Staples,Consumer Staples,45.19,34.0
-2026-12-08,MNST,MONSTER BEVERAGE ,Consumer Staples,Consumer Staples,43.91,61.0
+2026-12-08,MNST,MONSTER BEVERAGE ,Consumer Staples,Consumer Staples,43.91,46.0
 2025-10-01,MO,"ALTRIA GROUP, INC.",Consumer Staples,Consumer Staples,66.29000091552734,33.0
 2025-10-02,MO,"ALTRIA GROUP, INC.",Consumer Staples,Consumer Staples,65.75,50.0
 2025-10-03,MO,"ALTRIA GROUP, INC.",Consumer Staples,Consumer Staples,65.7300033569336,3.0
@@ -116696,7 +116695,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,MO,"ALTRIA GROUP, INC.",Consumer Staples,Consumer Staples,77.13,11.0
 2026-12-04,MO,"ALTRIA GROUP, INC.",Consumer Staples,Consumer Staples,79.28,2.0
 2026-12-07,MO,"ALTRIA GROUP, INC.",Consumer Staples,Consumer Staples,79.22,29.0
-2026-12-08,MO,"ALTRIA GROUP, INC.",Consumer Staples,Consumer Staples,78.95,24.0
+2026-12-08,MO,"ALTRIA GROUP, INC.",Consumer Staples,Consumer Staples,78.95,-8.0
 2025-10-01,MOS,THE MOSAIC COMPANY,Materials,Materials,33.81999969482422,-45.0
 2025-10-02,MOS,THE MOSAIC COMPANY,Materials,Materials,34.7599983215332,-95.0
 2025-10-03,MOS,THE MOSAIC COMPANY,Materials,Materials,34.52999877929688,-28.0
@@ -118789,7 +118788,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,MRSH,"MARSH & MCLENNAN COMPANIES, INC.",Financials,Financials,213.47,20.0
 2026-12-04,MRSH,"MARSH & MCLENNAN COMPANIES, INC.",Financials,Financials,215.28,-3.0
 2026-12-07,MRSH,"MARSH & MCLENNAN COMPANIES, INC.",Financials,Financials,215.99,-7.0
-2026-12-08,MRSH,"MARSH & MCLENNAN COMPANIES, INC.",Financials,Financials,215.69,7.0
+2026-12-08,MRSH,"MARSH & MCLENNAN COMPANIES, INC.",Financials,Financials,215.69,-24.0
 2025-10-01,MRVL,"MARVELL TECHNOLOGY, INC.",Information Technology,Information Technology,83.88999938964844,-29.0
 2025-10-02,MRVL,"MARVELL TECHNOLOGY, INC.",Information Technology,Information Technology,86.19999694824219,-12.0
 2025-10-03,MRVL,"MARVELL TECHNOLOGY, INC.",Information Technology,Information Technology,86.22000122070312,-12.0
@@ -119686,7 +119685,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,MSCI,MSCI INC.,Financials,Financials,656.21,-11.0
 2026-12-04,MSCI,MSCI INC.,Financials,Financials,660.72,-20.0
 2026-12-07,MSCI,MSCI INC.,Financials,Financials,659.6,-20.0
-2026-12-08,MSCI,MSCI INC.,Financials,Financials,665.2,-6.0
+2026-12-08,MSCI,MSCI INC.,Financials,Financials,665.2,-37.0
 2025-10-01,MSFT,MICROSOFT ,Information Technology,Information Technology,519.7100219726562,30.0
 2025-10-02,MSFT,MICROSOFT ,Information Technology,Information Technology,515.739990234375,43.0
 2025-10-03,MSFT,MICROSOFT ,Information Technology,Information Technology,517.3499755859375,15.0
@@ -120284,7 +120283,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,MSI,"MOTOROLA SOLUTIONS, INC.",Information Technology,Information Technology,565.67,-20.0
 2026-12-04,MSI,"MOTOROLA SOLUTIONS, INC.",Information Technology,Information Technology,566.97,-17.0
 2026-12-07,MSI,"MOTOROLA SOLUTIONS, INC.",Information Technology,Information Technology,554.73,-20.0
-2026-12-08,MSI,"MOTOROLA SOLUTIONS, INC.",Information Technology,Information Technology,553.33,39.0
+2026-12-08,MSI,"MOTOROLA SOLUTIONS, INC.",Information Technology,Information Technology,553.33,6.0
 2025-10-01,MTB,M&T BANK ,Financials,Financials,195.2899932861328,-5.0
 2025-10-02,MTB,M&T BANK ,Financials,Financials,195.6300048828125,11.0
 2025-10-03,MTB,M&T BANK ,Financials,Financials,194.5599975585938,-5.0
@@ -121181,7 +121180,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,MTUM,ISHARES:MSCI USA MOM FCT,,Sector & Style ETFs,67.9,-28.0
 2026-12-04,MTUM,ISHARES:MSCI USA MOM FCT,,Sector & Style ETFs,67.13,-31.0
 2026-12-07,MTUM,ISHARES:MSCI USA MOM FCT,,Sector & Style ETFs,65.56,-22.0
-2026-12-08,MTUM,ISHARES:MSCI USA MOM FCT,,Sector & Style ETFs,65.92,-1.0
+2026-12-08,MTUM,ISHARES:MSCI USA MOM FCT,,Sector & Style ETFs,65.92,-32.0
 2025-10-01,MU,"MICRON TECHNOLOGY, INC.",Information Technology,Information Technology,182.1499938964844,10.0
 2025-10-02,MU,"MICRON TECHNOLOGY, INC.",Information Technology,Information Technology,183.75,26.0
 2025-10-03,MU,"MICRON TECHNOLOGY, INC.",Information Technology,Information Technology,187.8300018310547,-7.0
@@ -121779,7 +121778,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,MUB,ISHARES:NATL MUNI BOND,,Bonds,103.39,14.0
 2026-12-04,MUB,ISHARES:NATL MUNI BOND,,Bonds,103.55,-1.0
 2026-12-07,MUB,ISHARES:NATL MUNI BOND,,Bonds,103.28,25.0
-2026-12-08,MUB,ISHARES:NATL MUNI BOND,,Bonds,103.03,56.0
+2026-12-08,MUB,ISHARES:NATL MUNI BOND,,Bonds,103.03,7.0
 2025-10-01,NCLH,NORWEGIAN CRUISE LINE HOLDINGS LTD.,Consumer Discretionary,Consumer Discretionary,24.19000053405762,4.0
 2025-10-02,NCLH,NORWEGIAN CRUISE LINE HOLDINGS LTD.,Consumer Discretionary,Consumer Discretionary,24.56999969482422,-17.0
 2025-10-03,NCLH,NORWEGIAN CRUISE LINE HOLDINGS LTD.,Consumer Discretionary,Consumer Discretionary,24.31999969482422,-17.0
@@ -123274,7 +123273,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,NEE,"NEXTERA ENERGY, INC.",Utilities,Utilities,87.44,-31.0
 2026-12-04,NEE,"NEXTERA ENERGY, INC.",Utilities,Utilities,87.44,-1.0
 2026-12-07,NEE,"NEXTERA ENERGY, INC.",Utilities,Utilities,87.03,-1.0
-2026-12-08,NEE,"NEXTERA ENERGY, INC.",Utilities,Utilities,85.39,13.0
+2026-12-08,NEE,"NEXTERA ENERGY, INC.",Utilities,Utilities,85.39,-18.0
 2025-10-01,NEM,NEWMONT ,Materials,Materials,85.94999694824219,35.0
 2025-10-02,NEM,NEWMONT ,Materials,Materials,86.43000030517578,32.0
 2025-10-03,NEM,NEWMONT ,Materials,Materials,86.86000061035156,29.0
@@ -123567,7 +123566,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-24,NEM,NEWMONT ,Materials,Materials,99.69,0.0
 2026-11-25,NEM,NEWMONT ,Materials,Materials,101.44,0.0
 2026-11-27,NEM,NEWMONT ,Materials,Materials,106.87,0.0
-2026-11-30,NEM,NEWMONT ,Materials,Materials,105.56,-0.0
+2026-11-30,NEM,NEWMONT ,Materials,Materials,105.56,0.0
 2026-12-01,NEM,NEWMONT ,Materials,Materials,106.07,-1.0
 2026-12-02,NEM,NEWMONT ,Materials,Materials,108.26,22.0
 2026-12-03,NEM,NEWMONT ,Materials,Materials,110.84,22.0
@@ -124171,7 +124170,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,NI,NISOURCE INC.,Utilities,Utilities,44.81,-5.0
 2026-12-04,NI,NISOURCE INC.,Utilities,Utilities,44.69,-5.0
 2026-12-07,NI,NISOURCE INC.,Utilities,Utilities,44.66,-42.0
-2026-12-08,NI,NISOURCE INC.,Utilities,Utilities,44.7,-26.0
+2026-12-08,NI,NISOURCE INC.,Utilities,Utilities,44.7,-42.0
 2025-10-01,NKE,"NIKE, INC.",Consumer Discretionary,Consumer Discretionary,74.19999694824219,-34.0
 2025-10-02,NKE,"NIKE, INC.",Consumer Discretionary,Consumer Discretionary,74.56999969482422,-25.0
 2025-10-03,NKE,"NIKE, INC.",Consumer Discretionary,Consumer Discretionary,71.93000030517578,-32.0
@@ -126563,7 +126562,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,NSC,NORFOLK SOUTHERN ,Industrials,Industrials,338.2,-5.0
 2026-12-04,NSC,NORFOLK SOUTHERN ,Industrials,Industrials,338.91,-22.0
 2026-12-07,NSC,NORFOLK SOUTHERN ,Industrials,Industrials,334.78,24.0
-2026-12-08,NSC,NORFOLK SOUTHERN ,Industrials,Industrials,329.53,49.0
+2026-12-08,NSC,NORFOLK SOUTHERN ,Industrials,Industrials,329.53,34.0
 2025-10-01,NTAP,"NETAPP, INC.",Information Technology,Information Technology,118.5,-25.0
 2025-10-02,NTAP,"NETAPP, INC.",Information Technology,Information Technology,120.0699996948242,-25.0
 2025-10-03,NTAP,"NETAPP, INC.",Information Technology,Information Technology,118.7200012207031,22.0
@@ -127460,7 +127459,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,NUE,NUCOR ,Materials,Materials,262.9,-2.0
 2026-12-04,NUE,NUCOR ,Materials,Materials,274.16,49.0
 2026-12-07,NUE,NUCOR ,Materials,Materials,266.56,22.0
-2026-12-08,NUE,NUCOR ,Materials,Materials,263.76,51.0
+2026-12-08,NUE,NUCOR ,Materials,Materials,263.76,38.0
 2025-10-01,NVDA,NVIDIA ,Information Technology,Information Technology,187.2400054931641,-2.0
 2025-10-02,NVDA,NVIDIA ,Information Technology,Information Technology,188.8899993896484,-2.0
 2025-10-03,NVDA,NVIDIA ,Information Technology,Information Technology,187.6199951171875,-2.0
@@ -128357,7 +128356,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,NWSA,NEWS CORP.,Communication Services,Communication Services,25.83,-60.0
 2026-12-04,NWSA,NEWS CORP.,Communication Services,Communication Services,26.2,-38.0
 2026-12-07,NWSA,NEWS CORP.,Communication Services,Communication Services,26.53,12.0
-2026-12-08,NWSA,NEWS CORP.,Communication Services,Communication Services,27.06,12.0
+2026-12-08,NWSA,NEWS CORP.,Communication Services,Communication Services,27.06,-5.0
 2025-10-01,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,224.9100036621094,-10.0
 2025-10-02,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,227.7100067138672,-10.0
 2025-10-03,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,228.8899993896484,-10.0
@@ -128651,7 +128650,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-25,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,242.96,2.0
 2026-11-27,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,253.19,3.0
 2026-11-30,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,257.75,3.0
-2026-12-01,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,270.27,-0.0
+2026-12-01,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,270.27,0.0
 2026-12-02,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,263.51,4.0
 2026-12-03,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,286.82,-15.0
 2026-12-04,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,268.6,8.0
@@ -130151,6 +130150,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,OKTA,"OKTA, INC.",Information Technology,Information Technology,232.17,10.0
 2026-12-04,OKTA,"OKTA, INC.",Information Technology,Information Technology,228.41,6.0
 2026-12-07,OKTA,"OKTA, INC.",Information Technology,Information Technology,208.74,3.0
+2026-12-08,OKTA,"OKTA, INC.",Information Technology,Information Technology,223.47,11.0
 2025-10-01,OMC,OMNICOM GROUP INC.,Communication Services,Communication Services,77.44999694824219,11.0
 2025-10-02,OMC,OMNICOM GROUP INC.,Communication Services,Communication Services,76.8499984741211,11.0
 2025-10-03,OMC,OMNICOM GROUP INC.,Communication Services,Communication Services,77.61000061035156,30.0
@@ -131645,7 +131645,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,OTIS,OTIS WORLDWIDE ,Industrials,Industrials,78.42,-10.0
 2026-12-04,OTIS,OTIS WORLDWIDE ,Industrials,Industrials,79.24,-23.0
 2026-12-07,OTIS,OTIS WORLDWIDE ,Industrials,Industrials,77.75,-18.0
-2026-12-08,OTIS,OTIS WORLDWIDE ,Industrials,Industrials,73.54,23.0
+2026-12-08,OTIS,OTIS WORLDWIDE ,Industrials,Industrials,73.54,8.0
 2025-10-01,OXY,OCCIDENTAL PETROLEUM ,Energy,Energy,47.72000122070312,-38.0
 2025-10-02,OXY,OCCIDENTAL PETROLEUM ,Energy,Energy,44.22999954223633,-34.0
 2025-10-03,OXY,OCCIDENTAL PETROLEUM ,Energy,Energy,44.84999847412109,-49.0
@@ -133140,7 +133140,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,PBR,BRAZILIAN PETROLEUM  - PETROBRAS,,MR Discretion,16.48,22.0
 2026-12-04,PBR,BRAZILIAN PETROLEUM  - PETROBRAS,,MR Discretion,16.49,14.0
 2026-12-07,PBR,BRAZILIAN PETROLEUM  - PETROBRAS,,MR Discretion,16.64,34.0
-2026-12-08,PBR,BRAZILIAN PETROLEUM  - PETROBRAS,,MR Discretion,16.35,56.0
+2026-12-08,PBR,BRAZILIAN PETROLEUM  - PETROBRAS,,MR Discretion,16.35,40.0
 2025-10-01,PCAR,PACCAR INC,Industrials,Industrials,97.70999908447266,-18.0
 2025-10-02,PCAR,PACCAR INC,Industrials,Industrials,99.08000183105467,-39.0
 2025-10-03,PCAR,PACCAR INC,Industrials,Industrials,98.08999633789062,-39.0
@@ -133738,7 +133738,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,PCG,PG&E ,Utilities,Utilities,14.64,-2.0
 2026-12-04,PCG,PG&E ,Utilities,Utilities,14.57,-2.0
 2026-12-07,PCG,PG&E ,Utilities,Utilities,14.36,-46.0
-2026-12-08,PCG,PG&E ,Utilities,Utilities,14.3,-37.0
+2026-12-08,PCG,PG&E ,Utilities,Utilities,14.3,-53.0
 2025-10-01,PEG,PUBLIC SERVICE ENTERPRISE GROUP INC.,Utilities,Utilities,82.55000305175781,29.0
 2025-10-02,PEG,PUBLIC SERVICE ENTERPRISE GROUP INC.,Utilities,Utilities,81.58000183105469,33.0
 2025-10-03,PEG,PUBLIC SERVICE ENTERPRISE GROUP INC.,Utilities,Utilities,82.0,-15.0
@@ -134336,7 +134336,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,PEP,"PEPSICO, INC.",Consumer Staples,Consumer Staples,139.51,-1.0
 2026-12-04,PEP,"PEPSICO, INC.",Consumer Staples,Consumer Staples,138.17,34.0
 2026-12-07,PEP,"PEPSICO, INC.",Consumer Staples,Consumer Staples,137.65,49.0
-2026-12-08,PEP,"PEPSICO, INC.",Consumer Staples,Consumer Staples,137.1,40.0
+2026-12-08,PEP,"PEPSICO, INC.",Consumer Staples,Consumer Staples,137.1,26.0
 2025-10-01,PFE,PFIZER INC.,Health Care,Health Care,27.20999908447266,-17.0
 2025-10-02,PFE,PFIZER INC.,Health Care,Health Care,27.07999992370605,0.0
 2025-10-03,PFE,PFIZER INC.,Health Care,Health Care,27.3700008392334,-27.0
@@ -135532,7 +135532,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,PG,THE PROCTER & GAMBLE COMPANY,Consumer Staples,Consumer Staples,175.15,-2.0
 2026-12-04,PG,THE PROCTER & GAMBLE COMPANY,Consumer Staples,Consumer Staples,175.88,-6.0
 2026-12-07,PG,THE PROCTER & GAMBLE COMPANY,Consumer Staples,Consumer Staples,176.77,-8.0
-2026-12-08,PG,THE PROCTER & GAMBLE COMPANY,Consumer Staples,Consumer Staples,177.08,21.0
+2026-12-08,PG,THE PROCTER & GAMBLE COMPANY,Consumer Staples,Consumer Staples,177.08,-6.0
 2025-10-01,PGR,THE PROGRESSIVE ,Financials,Financials,246.4600067138672,-27.0
 2025-10-02,PGR,THE PROGRESSIVE ,Financials,Financials,243.5,-48.0
 2025-10-03,PGR,THE PROGRESSIVE ,Financials,Financials,245.6999969482422,-36.0
@@ -136429,7 +136429,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,PHM,"PULTEGROUP, INC.",Consumer Discretionary,Consumer Discretionary,126.98,27.0
 2026-12-04,PHM,"PULTEGROUP, INC.",Consumer Discretionary,Consumer Discretionary,128.16,57.0
 2026-12-07,PHM,"PULTEGROUP, INC.",Consumer Discretionary,Consumer Discretionary,128.21,45.0
-2026-12-08,PHM,"PULTEGROUP, INC.",Consumer Discretionary,Consumer Discretionary,123.12,36.0
+2026-12-08,PHM,"PULTEGROUP, INC.",Consumer Discretionary,Consumer Discretionary,123.12,40.0
 2025-10-01,PKG,PACKAGING  OF AMERICA,Materials,Materials,214.8500061035156,2.0
 2025-10-02,PKG,PACKAGING  OF AMERICA,Materials,Materials,215.6399993896484,-15.0
 2025-10-03,PKG,PACKAGING  OF AMERICA,Materials,Materials,214.5399932861328,2.0
@@ -137625,7 +137625,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,PM,PHILIP MORRIS INTERNATIONAL INC.,Consumer Staples,Consumer Staples,188.05,-5.0
 2026-12-04,PM,PHILIP MORRIS INTERNATIONAL INC.,Consumer Staples,Consumer Staples,190.62,21.0
 2026-12-07,PM,PHILIP MORRIS INTERNATIONAL INC.,Consumer Staples,Consumer Staples,188.94,40.0
-2026-12-08,PM,PHILIP MORRIS INTERNATIONAL INC.,Consumer Staples,Consumer Staples,188.61,46.0
+2026-12-08,PM,PHILIP MORRIS INTERNATIONAL INC.,Consumer Staples,Consumer Staples,188.61,11.0
 2025-10-01,PNC,"THE PNC FINANCIAL SERVICES GROUP, INC.",Financials,Financials,198.4400024414062,-32.0
 2025-10-02,PNC,"THE PNC FINANCIAL SERVICES GROUP, INC.",Financials,Financials,198.1600036621094,-32.0
 2025-10-03,PNC,"THE PNC FINANCIAL SERVICES GROUP, INC.",Financials,Financials,198.4600067138672,3.0
@@ -138522,7 +138522,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,PNW,PINNACLE WEST CAPITAL ,Utilities,Utilities,104.67,-31.0
 2026-12-04,PNW,PINNACLE WEST CAPITAL ,Utilities,Utilities,105.32,2.0
 2026-12-07,PNW,PINNACLE WEST CAPITAL ,Utilities,Utilities,103.82,26.0
-2026-12-08,PNW,PINNACLE WEST CAPITAL ,Utilities,Utilities,101.45,61.0
+2026-12-08,PNW,PINNACLE WEST CAPITAL ,Utilities,Utilities,101.45,47.0
 2025-10-01,PODD,INSULET ,Health Care,Health Care,305.9800109863281,31.0
 2025-10-02,PODD,INSULET ,Health Care,Health Care,312.2099914550781,31.0
 2025-10-03,PODD,INSULET ,Health Care,Health Care,309.1199951171875,31.0
@@ -139419,7 +139419,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,PPG,"PPG INDUSTRIES, INC.",Materials,Materials,124.41,7.0
 2026-12-04,PPG,"PPG INDUSTRIES, INC.",Materials,Materials,125.44,38.0
 2026-12-07,PPG,"PPG INDUSTRIES, INC.",Materials,Materials,123.77,38.0
-2026-12-08,PPG,"PPG INDUSTRIES, INC.",Materials,Materials,122.79,44.0
+2026-12-08,PPG,"PPG INDUSTRIES, INC.",Materials,Materials,122.79,31.0
 2025-10-01,PPL,PPL ,Utilities,Utilities,36.59000015258789,77.0
 2025-10-02,PPL,PPL ,Utilities,Utilities,36.40000152587891,46.0
 2025-10-03,PPL,PPL ,Utilities,Utilities,36.70000076293945,44.0
@@ -139718,7 +139718,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,PPL,PPL ,Utilities,Utilities,35.74,-10.0
 2026-12-04,PPL,PPL ,Utilities,Utilities,35.82,-10.0
 2026-12-07,PPL,PPL ,Utilities,Utilities,35.62,-27.0
-2026-12-08,PPL,PPL ,Utilities,Utilities,35.24,-26.0
+2026-12-08,PPL,PPL ,Utilities,Utilities,35.24,-42.0
 2025-10-01,PPLT,ABRDN:PHYSICAL PLATINUM,,Commodities,14.20699977874756,-12.0
 2025-10-02,PPLT,ABRDN:PHYSICAL PLATINUM,,Commodities,14.28400039672852,-16.0
 2025-10-03,PPLT,ABRDN:PHYSICAL PLATINUM,,Commodities,14.63899993896484,-29.0
@@ -140615,7 +140615,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,PSA,PUBLIC STORAGE.,Real Estate,Real Estate,334.96,36.0
 2026-12-04,PSA,PUBLIC STORAGE.,Real Estate,Real Estate,338.2,-6.0
 2026-12-07,PSA,PUBLIC STORAGE.,Real Estate,Real Estate,338.05,-6.0
-2026-12-08,PSA,PUBLIC STORAGE.,Real Estate,Real Estate,337.31,13.0
+2026-12-08,PSA,PUBLIC STORAGE.,Real Estate,Real Estate,337.31,-18.0
 2025-10-01,PSX,PHILLIPS 66,Energy,Energy,134.5899963378906,8.0
 2025-10-02,PSX,PHILLIPS 66,Energy,Energy,134.9400024414062,-5.0
 2025-10-03,PSX,PHILLIPS 66,Energy,Energy,133.0099945068359,-5.0
@@ -143288,7 +143288,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,QUAL,ISHARES:MSCI USA QF,,Sector & Style ETFs,54.67,-40.0
 2026-12-04,QUAL,ISHARES:MSCI USA QF,,Sector & Style ETFs,54.16,-4.0
 2026-12-07,QUAL,ISHARES:MSCI USA QF,,Sector & Style ETFs,53.76,18.0
-2026-12-08,QUAL,ISHARES:MSCI USA QF,,Sector & Style ETFs,54.09,53.0
+2026-12-08,QUAL,ISHARES:MSCI USA QF,,Sector & Style ETFs,54.09,38.0
 2025-10-01,RCL,ROYAL CARIBBEAN CRUISES LTD.,Consumer Discretionary,Consumer Discretionary,316.0199890136719,19.0
 2025-10-02,RCL,ROYAL CARIBBEAN CRUISES LTD.,Consumer Discretionary,Consumer Discretionary,320.1099853515625,-33.0
 2025-10-03,RCL,ROYAL CARIBBEAN CRUISES LTD.,Consumer Discretionary,Consumer Discretionary,314.0499877929688,19.0
@@ -144478,7 +144478,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-24,REGN,"REGENERON PHARMACEUTICALS, INC.",Health Care,Health Care,987.09,-67.0
 2026-11-25,REGN,"REGENERON PHARMACEUTICALS, INC.",Health Care,Health Care,981.87,-53.0
 2026-11-27,REGN,"REGENERON PHARMACEUTICALS, INC.",Health Care,Health Care,992.14,-49.0
-2026-11-30,REGN,"REGENERON PHARMACEUTICALS, INC.",Health Care,Health Care,969.6,-0.0
+2026-11-30,REGN,"REGENERON PHARMACEUTICALS, INC.",Health Care,Health Care,969.6,0.0
 2026-12-01,REGN,"REGENERON PHARMACEUTICALS, INC.",Health Care,Health Care,977.83,14.0
 2026-12-02,REGN,"REGENERON PHARMACEUTICALS, INC.",Health Care,Health Care,998.61,14.0
 2026-12-03,REGN,"REGENERON PHARMACEUTICALS, INC.",Health Care,Health Care,1001.37,6.0
@@ -146577,7 +146577,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,ROL,"ROLLINS, INC.",Industrials,Industrials,36.86,-5.0
 2026-12-04,ROL,"ROLLINS, INC.",Industrials,Industrials,37.16,-5.0
 2026-12-07,ROL,"ROLLINS, INC.",Industrials,Industrials,37.64,-10.0
-2026-12-08,ROL,"ROLLINS, INC.",Industrials,Industrials,37.95,-10.0
+2026-12-08,ROL,"ROLLINS, INC.",Industrials,Industrials,37.95,-27.0
 2025-10-01,ROP,"ROPER TECHNOLOGIES, INC.",Information Technology,Information Technology,497.9700012207031,-11.0
 2025-10-02,ROP,"ROPER TECHNOLOGIES, INC.",Information Technology,Information Technology,497.5899963378906,-27.0
 2025-10-03,ROP,"ROPER TECHNOLOGIES, INC.",Information Technology,Information Technology,499.9500122070312,-11.0
@@ -147474,7 +147474,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,RSG,"REPUBLIC SERVICES, INC.",Industrials,Industrials,247.2,5.0
 2026-12-04,RSG,"REPUBLIC SERVICES, INC.",Industrials,Industrials,251.3,-26.0
 2026-12-07,RSG,"REPUBLIC SERVICES, INC.",Industrials,Industrials,251.01,12.0
-2026-12-08,RSG,"REPUBLIC SERVICES, INC.",Industrials,Industrials,249.96,45.0
+2026-12-08,RSG,"REPUBLIC SERVICES, INC.",Industrials,Industrials,249.96,12.0
 2025-10-01,RSP,INVESCO S&P500 EWGHT,,Sector & Style ETFs,190.1300048828125,19.0
 2025-10-02,RSP,INVESCO S&P500 EWGHT,,Sector & Style ETFs,190.5800018310547,-22.0
 2025-10-03,RSP,INVESCO S&P500 EWGHT,,Sector & Style ETFs,191.25,28.0
@@ -147773,7 +147773,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,RSP,INVESCO S&P500 EWGHT,,Sector & Style ETFs,219.94,-40.0
 2026-12-04,RSP,INVESCO S&P500 EWGHT,,Sector & Style ETFs,219.78,-28.0
 2026-12-07,RSP,INVESCO S&P500 EWGHT,,Sector & Style ETFs,217.78,3.0
-2026-12-08,RSP,INVESCO S&P500 EWGHT,,Sector & Style ETFs,217.78,18.0
+2026-12-08,RSP,INVESCO S&P500 EWGHT,,Sector & Style ETFs,217.78,3.0
 2025-10-01,RTX,RTX ,Industrials,Industrials,167.1999969482422,61.0
 2025-10-02,RTX,RTX ,Industrials,Industrials,166.6300048828125,40.0
 2025-10-03,RTX,RTX ,Industrials,Industrials,166.5800018310547,40.0
@@ -151959,7 +151959,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,SJM,THE J. M. SMUCKER COMPANY,Consumer Staples,Consumer Staples,132.58,29.0
 2026-12-04,SJM,THE J. M. SMUCKER COMPANY,Consumer Staples,Consumer Staples,136.16,24.0
 2026-12-07,SJM,THE J. M. SMUCKER COMPANY,Consumer Staples,Consumer Staples,135.16,53.0
-2026-12-08,SJM,THE J. M. SMUCKER COMPANY,Consumer Staples,Consumer Staples,135.36,42.0
+2026-12-08,SJM,THE J. M. SMUCKER COMPANY,Consumer Staples,Consumer Staples,135.36,29.0
 2025-10-01,SKYD,PARAMOUNT SKYDANCE ,Communication Services,Communication Services,18.88999938964844,-23.0
 2025-10-02,SKYD,PARAMOUNT SKYDANCE ,Communication Services,Communication Services,18.6200008392334,-5.0
 2025-10-03,SKYD,PARAMOUNT SKYDANCE ,Communication Services,Communication Services,19.09000015258789,-43.0
@@ -153155,7 +153155,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,SM,SM ENERGY COMPANY,,MR Discretion,29.24,-2.0
 2026-12-04,SM,SM ENERGY COMPANY,,MR Discretion,29.6,-19.0
 2026-12-07,SM,SM ENERGY COMPANY,,MR Discretion,31.74,-15.0
-2026-12-08,SM,SM ENERGY COMPANY,,MR Discretion,31.56,17.0
+2026-12-08,SM,SM ENERGY COMPANY,,MR Discretion,31.56,-15.0
 2025-10-01,SMCI,"SUPER MICRO COMPUTER, INC.",Information Technology,Information Technology,52.38999938964844,-4.0
 2025-10-02,SMCI,"SUPER MICRO COMPUTER, INC.",Information Technology,Information Technology,52.5,-4.0
 2025-10-03,SMCI,"SUPER MICRO COMPUTER, INC.",Information Technology,Information Technology,51.95999908447266,-9.0
@@ -154345,7 +154345,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-24,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,77.95,0.0
 2026-11-25,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,73.61,0.0
 2026-11-27,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,85.36,0.0
-2026-11-30,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,89.83,-0.0
+2026-11-30,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,89.83,0.0
 2026-12-01,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,93.87,-2.0
 2026-12-02,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,90.07,-4.0
 2026-12-03,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,101.12,-2.0
@@ -154949,7 +154949,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,SO,THE SOUTHERN COMPANY,Utilities,Utilities,96.15,-36.0
 2026-12-04,SO,THE SOUTHERN COMPANY,Utilities,Utilities,95.82,-19.0
 2026-12-07,SO,THE SOUTHERN COMPANY,Utilities,Utilities,95.52,-19.0
-2026-12-08,SO,THE SOUTHERN COMPANY,Utilities,Utilities,95.31,-20.0
+2026-12-08,SO,THE SOUTHERN COMPANY,Utilities,Utilities,95.31,-36.0
 2025-10-01,SOLV,SOLVENTUM ,Health Care,Health Care,73.04000091552734,-14.0
 2025-10-02,SOLV,SOLVENTUM ,Health Care,Health Care,74.5999984741211,-28.0
 2025-10-03,SOLV,SOLVENTUM ,Health Care,Health Care,74.0,-19.0
@@ -155846,7 +155846,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,SPG,"SIMON PROPERTY GROUP, INC.",Real Estate,Real Estate,230.54,49.0
 2026-12-04,SPG,"SIMON PROPERTY GROUP, INC.",Real Estate,Real Estate,232.59,34.0
 2026-12-07,SPG,"SIMON PROPERTY GROUP, INC.",Real Estate,Real Estate,230.74,40.0
-2026-12-08,SPG,"SIMON PROPERTY GROUP, INC.",Real Estate,Real Estate,231.0,60.0
+2026-12-08,SPG,"SIMON PROPERTY GROUP, INC.",Real Estate,Real Estate,231.0,45.0
 2025-10-01,SPGI,S&P GLOBAL INC.,Financials,Financials,455.6953735351562,-51.0
 2025-10-02,SPGI,S&P GLOBAL INC.,Financials,Financials,450.9271545410156,-51.0
 2025-10-03,SPGI,S&P GLOBAL INC.,Financials,Financials,453.9356689453125,-51.0
@@ -159434,7 +159434,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,STT,STATE STREET ,Financials,Financials,164.24,-4.0
 2026-12-04,STT,STATE STREET ,Financials,Financials,163.19,13.0
 2026-12-07,STT,STATE STREET ,Financials,Financials,160.74,17.0
-2026-12-08,STT,STATE STREET ,Financials,Financials,162.95,51.0
+2026-12-08,STT,STATE STREET ,Financials,Financials,162.95,36.0
 2025-10-01,STX,SEAGATE TECHNOLOGY HOLDINGS,Information Technology,Information Technology,256.8399963378906,21.0
 2025-10-02,STX,SEAGATE TECHNOLOGY HOLDINGS,Information Technology,Information Technology,254.7400054931641,24.0
 2025-10-03,STX,SEAGATE TECHNOLOGY HOLDINGS,Information Technology,Information Technology,252.7899932861328,23.0
@@ -161826,7 +161826,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,SYY,SYSCO ,Consumer Staples,Consumer Staples,82.16,-51.0
 2026-12-04,SYY,SYSCO ,Consumer Staples,Consumer Staples,83.38,-26.0
 2026-12-07,SYY,SYSCO ,Consumer Staples,Consumer Staples,83.22,-7.0
-2026-12-08,SYY,SYSCO ,Consumer Staples,Consumer Staples,82.57,-14.0
+2026-12-08,SYY,SYSCO ,Consumer Staples,Consumer Staples,82.57,-20.0
 2025-10-01,T,AT&T INC.,Communication Services,Communication Services,27.54999923706055,-56.0
 2025-10-02,T,AT&T INC.,Communication Services,Communication Services,27.01000022888184,-52.0
 2025-10-03,T,AT&T INC.,Communication Services,Communication Services,27.05999946594238,-62.0
@@ -162125,7 +162125,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,T,AT&T INC.,Communication Services,Communication Services,22.89,-57.0
 2026-12-04,T,AT&T INC.,Communication Services,Communication Services,22.9,-57.0
 2026-12-07,T,AT&T INC.,Communication Services,Communication Services,22.98,-40.0
-2026-12-08,T,AT&T INC.,Communication Services,Communication Services,22.89,-20.0
+2026-12-08,T,AT&T INC.,Communication Services,Communication Services,22.89,-36.0
 2025-10-01,TAGS,TEUCRIUM:AGRICULTURAL,,Commodities,23.34000015258789,-18.0
 2025-10-02,TAGS,TEUCRIUM:AGRICULTURAL,,Commodities,23.48999977111816,-34.0
 2025-10-03,TAGS,TEUCRIUM:AGRICULTURAL,,Commodities,23.45000076293945,-44.0
@@ -163321,7 +163321,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,TDW,TIDEWATER INC.,,MR Discretion,78.56,-7.0
 2026-12-04,TDW,TIDEWATER INC.,,MR Discretion,76.77,3.0
 2026-12-07,TDW,TIDEWATER INC.,,MR Discretion,76.16,11.0
-2026-12-08,TDW,TIDEWATER INC.,,MR Discretion,80.3,3.0
+2026-12-08,TDW,TIDEWATER INC.,,MR Discretion,80.3,-9.0
 2025-10-01,TDY,TELEDYNE TECHNOLOGIES INC.,Information Technology,Information Technology,575.0700073242188,-12.0
 2025-10-02,TDY,TELEDYNE TECHNOLOGIES INC.,Information Technology,Information Technology,582.1699829101562,-33.0
 2025-10-03,TDY,TELEDYNE TECHNOLOGIES INC.,Information Technology,Information Technology,587.6199951171875,-49.0
@@ -163915,7 +163915,6 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-27,TECH,BIO-TECHNE ,Health Care,Health Care,72.82,2.0
 2026-11-30,TECH,BIO-TECHNE ,Health Care,Health Care,72.88,2.0
 2026-12-01,TECH,BIO-TECHNE ,Health Care,Health Care,72.99,38.0
-2026-12-08,TECH,BIO-TECHNE ,Health Care,Health Care,72.99,-0.0
 2025-10-01,TECK,TECK RESOURCES LIMITED,,MR Discretion,44.11999893188477,-54.0
 2025-10-02,TECK,TECK RESOURCES LIMITED,,MR Discretion,43.38000106811523,-54.0
 2025-10-03,TECK,TECK RESOURCES LIMITED,,MR Discretion,43.22999954223633,-54.0
@@ -165111,7 +165110,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,TFC,TRUIST FINANCIAL ,Financials,Financials,46.4,57.0
 2026-12-04,TFC,TRUIST FINANCIAL ,Financials,Financials,46.1,57.0
 2026-12-07,TFC,TRUIST FINANCIAL ,Financials,Financials,45.73,36.0
-2026-12-08,TFC,TRUIST FINANCIAL ,Financials,Financials,45.13,-18.0
+2026-12-08,TFC,TRUIST FINANCIAL ,Financials,Financials,45.13,-33.0
 2025-10-01,TGT,TARGET ,Consumer Staples,Consumer Staples,89.13999938964844,13.0
 2025-10-02,TGT,TARGET ,Consumer Staples,Consumer Staples,89.51000213623047,13.0
 2025-10-03,TGT,TARGET ,Consumer Staples,Consumer Staples,89.02999877929688,22.0
@@ -165410,7 +165409,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,TGT,TARGET ,Consumer Staples,Consumer Staples,175.95,9.0
 2026-12-04,TGT,TARGET ,Consumer Staples,Consumer Staples,176.84,1.0
 2026-12-07,TGT,TARGET ,Consumer Staples,Consumer Staples,178.7,21.0
-2026-12-08,TGT,TARGET ,Consumer Staples,Consumer Staples,173.68,42.0
+2026-12-08,TGT,TARGET ,Consumer Staples,Consumer Staples,173.68,37.0
 2025-10-01,THD,ISHARES:MSCI THAI,,Foreign,59.2400016784668,-22.0
 2025-10-02,THD,ISHARES:MSCI THAI,,Foreign,59.54000091552734,-5.0
 2025-10-03,THD,ISHARES:MSCI THAI,,Foreign,60.15000152587891,-20.0
@@ -166008,7 +166007,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,TIP,ISHARES:TIPS BD ETF,Bonds,Bonds,103.9,33.0
 2026-12-04,TIP,ISHARES:TIPS BD ETF,Bonds,Bonds,104.21,33.0
 2026-12-07,TIP,ISHARES:TIPS BD ETF,Bonds,Bonds,104.36,38.0
-2026-12-08,TIP,ISHARES:TIPS BD ETF,Bonds,Bonds,104.34,42.0
+2026-12-08,TIP,ISHARES:TIPS BD ETF,Bonds,Bonds,104.34,27.0
 2025-10-01,TJX,"THE TJX COMPANIES, INC.",Consumer Discretionary,Consumer Discretionary,144.3200073242188,19.0
 2025-10-02,TJX,"THE TJX COMPANIES, INC.",Consumer Discretionary,Consumer Discretionary,142.4900054931641,34.0
 2025-10-03,TJX,"THE TJX COMPANIES, INC.",Consumer Discretionary,Consumer Discretionary,141.3300018310547,37.0
@@ -168095,7 +168094,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-24,TPL,TEXAS PACIFIC LAND ,Energy,Energy,251.4,0.0
 2026-11-25,TPL,TEXAS PACIFIC LAND ,Energy,Energy,261.37,0.0
 2026-11-27,TPL,TEXAS PACIFIC LAND ,Energy,Energy,263.51,0.0
-2026-11-30,TPL,TEXAS PACIFIC LAND ,Energy,Energy,267.52,-0.0
+2026-11-30,TPL,TEXAS PACIFIC LAND ,Energy,Energy,267.52,0.0
 2026-12-01,TPL,TEXAS PACIFIC LAND ,Energy,Energy,274.97,-30.0
 2026-12-02,TPL,TEXAS PACIFIC LAND ,Energy,Energy,274.2,-30.0
 2026-12-03,TPL,TEXAS PACIFIC LAND ,Energy,Energy,273.84,-39.0
@@ -168998,7 +168997,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,TRMB,TRIMBLE INC.,Information Technology,Information Technology,54.49,-49.0
 2026-12-04,TRMB,TRIMBLE INC.,Information Technology,Information Technology,54.4,-42.0
 2026-12-07,TRMB,TRIMBLE INC.,Information Technology,Information Technology,54.82,-21.0
-2026-12-08,TRMB,TRIMBLE INC.,Information Technology,Information Technology,54.76,-5.0
+2026-12-08,TRMB,TRIMBLE INC.,Information Technology,Information Technology,54.76,-21.0
 2025-10-01,TROW,"T. ROWE PRICE GROUP, INC.",Financials,Financials,101.0699996948242,-18.0
 2025-10-02,TROW,"T. ROWE PRICE GROUP, INC.",Financials,Financials,101.7099990844727,-12.0
 2025-10-03,TROW,"T. ROWE PRICE GROUP, INC.",Financials,Financials,103.2799987792969,1.0
@@ -169596,7 +169595,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,TRV,"THE TRAVELERS COMPANIES, INC.",Financials,Financials,402.18,70.0
 2026-12-04,TRV,"THE TRAVELERS COMPANIES, INC.",Financials,Financials,407.72,62.0
 2026-12-07,TRV,"THE TRAVELERS COMPANIES, INC.",Financials,Financials,408.73,53.0
-2026-12-08,TRV,"THE TRAVELERS COMPANIES, INC.",Financials,Financials,408.5,39.0
+2026-12-08,TRV,"THE TRAVELERS COMPANIES, INC.",Financials,Financials,408.5,24.0
 2025-10-01,TS,TENARIS SA,,MR Discretion,36.95999908447266,-16.0
 2025-10-02,TS,TENARIS SA,,MR Discretion,35.97000122070312,35.0
 2025-10-03,TS,TENARIS SA,,MR Discretion,36.38000106811523,-28.0
@@ -177370,7 +177369,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,USB,U.S. BANCORP,Financials,Financials,56.94,47.0
 2026-12-04,USB,U.S. BANCORP,Financials,Financials,56.72,36.0
 2026-12-07,USB,U.S. BANCORP,Financials,Financials,56.15,7.0
-2026-12-08,USB,U.S. BANCORP,Financials,Financials,56.01,-18.0
+2026-12-08,USB,U.S. BANCORP,Financials,Financials,56.01,-33.0
 2025-10-01,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,73.13999938964844,-24.0
 2025-10-02,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,71.54000091552734,-10.0
 2025-10-03,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,71.70999908447266,-18.0
@@ -177669,7 +177668,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,140.18,28.0
 2026-12-04,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,138.58,-6.0
 2026-12-07,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,135.47,32.0
-2026-12-08,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,137.17,3.0
+2026-12-08,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,137.17,-13.0
 2025-10-01,UUP,INVESCO DB USD IDX BL,,Currencies,27.5,-58.0
 2025-10-02,UUP,INVESCO DB USD IDX BL,,Currencies,27.54000091552734,-37.0
 2025-10-03,UUP,INVESCO DB USD IDX BL,,Currencies,27.48999977111816,-46.0
@@ -177968,7 +177967,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,UUP,INVESCO DB USD IDX BL,,Currencies,30.04,-20.0
 2026-12-04,UUP,INVESCO DB USD IDX BL,,Currencies,30.01,-43.0
 2026-12-07,UUP,INVESCO DB USD IDX BL,,Currencies,29.93,-33.0
-2026-12-08,UUP,INVESCO DB USD IDX BL,,Currencies,29.95,4.0
+2026-12-08,UUP,INVESCO DB USD IDX BL,,Currencies,29.95,-43.0
 2025-10-01,V,VISA INC.,Financials,Financials,347.8299865722656,20.0
 2025-10-02,V,VISA INC.,Financials,Financials,345.9500122070312,3.0
 2025-10-03,V,VISA INC.,Financials,Financials,349.8399963378906,20.0
@@ -178267,7 +178266,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,V,VISA INC.,Financials,Financials,430.33,8.0
 2026-12-04,V,VISA INC.,Financials,Financials,430.97,-1.0
 2026-12-07,V,VISA INC.,Financials,Financials,433.56,62.0
-2026-12-08,V,VISA INC.,Financials,Financials,437.47,26.0
+2026-12-08,V,VISA INC.,Financials,Financials,437.47,20.0
 2025-10-01,VAL,VALARIS LIMITED,,MR Discretion,51.22000122070312,26.0
 2025-10-02,VAL,VALARIS LIMITED,,MR Discretion,50.20000076293945,35.0
 2025-10-03,VAL,VALARIS LIMITED,,MR Discretion,52.06999969482422,49.0
@@ -178561,7 +178560,6 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-25,VAL,VALARIS LIMITED,,MR Discretion,76.6,14.0
 2026-11-27,VAL,VALARIS LIMITED,,MR Discretion,77.88,14.0
 2026-11-30,VAL,VALARIS LIMITED,,MR Discretion,78.14,14.0
-2026-12-08,VAL,VALARIS LIMITED,,MR Discretion,78.14,-0.0
 2025-10-01,VEEV,VEEVA SYSTEMS INC.,Health Care,Health Care,293.260009765625,5.0
 2025-10-02,VEEV,VEEVA SYSTEMS INC.,Health Care,Health Care,300.7900085449219,-17.0
 2025-10-03,VEEV,VEEVA SYSTEMS INC.,Health Care,Health Care,296.2799987792969,-15.0
@@ -179458,7 +179456,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,VIX,CBOE MKT VOLATILITY IDX,,Volatility,18.46,72.0
 2026-12-04,VIX,CBOE MKT VOLATILITY IDX,,Volatility,21.67,59.0
 2026-12-07,VIX,CBOE MKT VOLATILITY IDX,,Volatility,23.26,29.0
-2026-12-08,VIX,CBOE MKT VOLATILITY IDX,,Volatility,22.65,-24.0
+2026-12-08,VIX,CBOE MKT VOLATILITY IDX,,Volatility,21.83,-24.0
 2025-10-01,VLO,VALERO ENERGY ,Energy,Energy,167.6699981689453,-23.0
 2025-10-02,VLO,VALERO ENERGY ,Energy,Energy,164.6999969482422,9.0
 2025-10-03,VLO,VALERO ENERGY ,Energy,Energy,160.3999938964844,18.0
@@ -182143,8 +182141,8 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-24,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,563.92,5.0
 2026-11-25,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,564.12,5.0
 2026-11-27,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,534.57,24.0
-2026-11-30,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,517.73,-0.0
-2026-12-01,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,519.73,-0.0
+2026-11-30,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,517.73,0.0
+2026-12-01,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,519.73,0.0
 2026-12-02,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,539.87,29.0
 2026-12-03,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,532.75,37.0
 2026-12-04,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,547.34,7.0
@@ -182747,7 +182745,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,VTR,"VENTAS, INC.",Real Estate,Real Estate,88.89,-5.0
 2026-12-04,VTR,"VENTAS, INC.",Real Estate,Real Estate,90.74,-14.0
 2026-12-07,VTR,"VENTAS, INC.",Real Estate,Real Estate,89.85,-5.0
-2026-12-08,VTR,"VENTAS, INC.",Real Estate,Real Estate,89.63,12.0
+2026-12-08,VTR,"VENTAS, INC.",Real Estate,Real Estate,89.63,-5.0
 2025-10-01,VTRS,VIATRIS INC.,Health Care,Health Care,10.09000015258789,35.0
 2025-10-02,VTRS,VIATRIS INC.,Health Care,Health Care,10.10999965667725,35.0
 2025-10-03,VTRS,VIATRIS INC.,Health Care,Health Care,10.1899995803833,3.0
@@ -183644,7 +183642,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,VZ,VERIZON COMMUNICATIONS INC.,Communication Services,Communication Services,47.43,-10.0
 2026-12-04,VZ,VERIZON COMMUNICATIONS INC.,Communication Services,Communication Services,48.45,-19.0
 2026-12-07,VZ,VERIZON COMMUNICATIONS INC.,Communication Services,Communication Services,48.72,-23.0
-2026-12-08,VZ,VERIZON COMMUNICATIONS INC.,Communication Services,Communication Services,49.03,-10.0
+2026-12-08,VZ,VERIZON COMMUNICATIONS INC.,Communication Services,Communication Services,49.03,-26.0
 2025-10-01,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES ,Industrials,Industrials,198.5599975585938,3.0
 2025-10-02,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES ,Industrials,Industrials,197.8699951171875,3.0
 2025-10-03,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES ,Industrials,Industrials,200.0800018310547,3.0
@@ -184834,7 +184832,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-11-24,WDC,WESTERN DIGITAL ,Information Technology,Information Technology,273.95,0.0
 2026-11-25,WDC,WESTERN DIGITAL ,Information Technology,Information Technology,272.45,0.0
 2026-11-27,WDC,WESTERN DIGITAL ,Information Technology,Information Technology,292.11,0.0
-2026-11-30,WDC,WESTERN DIGITAL ,Information Technology,Information Technology,321.63,-0.0
+2026-11-30,WDC,WESTERN DIGITAL ,Information Technology,Information Technology,321.63,0.0
 2026-12-01,WDC,WESTERN DIGITAL ,Information Technology,Information Technology,337.22,5.0
 2026-12-02,WDC,WESTERN DIGITAL ,Information Technology,Information Technology,323.2,7.0
 2026-12-03,WDC,WESTERN DIGITAL ,Information Technology,Information Technology,329.78,-21.0
@@ -186036,7 +186034,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,WFC,WELLS FARGO & COMPANY,Financials,Financials,81.06,-38.0
 2026-12-04,WFC,WELLS FARGO & COMPANY,Financials,Financials,80.59,-51.0
 2026-12-07,WFC,WELLS FARGO & COMPANY,Financials,Financials,79.85,-51.0
-2026-12-08,WFC,WELLS FARGO & COMPANY,Financials,Financials,79.4,-45.0
+2026-12-08,WFC,WELLS FARGO & COMPANY,Financials,Financials,79.4,-76.0
 2025-10-01,WM,"WASTE MANAGEMENT, INC.",Industrials,Industrials,219.8699951171875,23.0
 2025-10-02,WM,"WASTE MANAGEMENT, INC.",Industrials,Industrials,216.9100036621094,22.0
 2025-10-03,WM,"WASTE MANAGEMENT, INC.",Industrials,Industrials,219.7599945068359,4.0
@@ -186335,7 +186333,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,WM,"WASTE MANAGEMENT, INC.",Industrials,Industrials,242.12,-5.0
 2026-12-04,WM,"WASTE MANAGEMENT, INC.",Industrials,Industrials,244.42,-10.0
 2026-12-07,WM,"WASTE MANAGEMENT, INC.",Industrials,Industrials,244.42,-20.0
-2026-12-08,WM,"WASTE MANAGEMENT, INC.",Industrials,Industrials,243.54,16.0
+2026-12-08,WM,"WASTE MANAGEMENT, INC.",Industrials,Industrials,243.54,-14.0
 2025-10-01,WMB,"THE WILLIAMS COMPANIES, INC.",Energy,Energy,63.68999862670898,-51.0
 2025-10-02,WMB,"THE WILLIAMS COMPANIES, INC.",Energy,Energy,64.05999755859375,-35.0
 2025-10-03,WMB,"THE WILLIAMS COMPANIES, INC.",Energy,Energy,64.4800033569336,-35.0
@@ -190222,7 +190220,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,XLE,SEL SECTOR:ENERGY SPDR,,Sector & Style ETFs,62.83,-24.0
 2026-12-04,XLE,SEL SECTOR:ENERGY SPDR,,Sector & Style ETFs,62.91,4.0
 2026-12-07,XLE,SEL SECTOR:ENERGY SPDR,,Sector & Style ETFs,62.49,18.0
-2026-12-08,XLE,SEL SECTOR:ENERGY SPDR,,Sector & Style ETFs,62.66,16.0
+2026-12-08,XLE,SEL SECTOR:ENERGY SPDR,,Sector & Style ETFs,62.66,4.0
 2025-10-01,XLF,SEL SECTOR:FINL S SPDR,,Sector & Style ETFs,53.38999938964844,-5.0
 2025-10-02,XLF,SEL SECTOR:FINL S SPDR,,Sector & Style ETFs,53.34999847412109,-8.0
 2025-10-03,XLF,SEL SECTOR:FINL S SPDR,,Sector & Style ETFs,53.72000122070312,-47.0
@@ -190820,7 +190818,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,XLI,SEL SECTOR:INDUST SPDR,,Sector & Style ETFs,172.3,-44.0
 2026-12-04,XLI,SEL SECTOR:INDUST SPDR,,Sector & Style ETFs,170.65,-49.0
 2026-12-07,XLI,SEL SECTOR:INDUST SPDR,,Sector & Style ETFs,166.91,8.0
-2026-12-08,XLI,SEL SECTOR:INDUST SPDR,,Sector & Style ETFs,166.77,23.0
+2026-12-08,XLI,SEL SECTOR:INDUST SPDR,,Sector & Style ETFs,166.77,8.0
 2025-10-01,XLK,SEL SECTOR:TECH SPDR,,Sector & Style ETFs,142.3099975585938,-31.0
 2025-10-02,XLK,SEL SECTOR:TECH SPDR,,Sector & Style ETFs,143.0800018310547,-3.0
 2025-10-03,XLK,SEL SECTOR:TECH SPDR,,Sector & Style ETFs,142.3600006103516,24.0
@@ -191418,7 +191416,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,XLP,SEL SECTOR:C STP SPDR,,Sector & Style ETFs,91.7,-25.0
 2026-12-04,XLP,SEL SECTOR:C STP SPDR,,Sector & Style ETFs,92.62,29.0
 2026-12-07,XLP,SEL SECTOR:C STP SPDR,,Sector & Style ETFs,92.45,19.0
-2026-12-08,XLP,SEL SECTOR:C STP SPDR,,Sector & Style ETFs,91.98,34.0
+2026-12-08,XLP,SEL SECTOR:C STP SPDR,,Sector & Style ETFs,91.98,2.0
 2025-10-01,XLRE,SEL SECTOR:RL EST SPDR,,Sector & Style ETFs,42.13000106811523,3.0
 2025-10-02,XLRE,SEL SECTOR:RL EST SPDR,,Sector & Style ETFs,41.90999984741211,38.0
 2025-10-03,XLRE,SEL SECTOR:RL EST SPDR,,Sector & Style ETFs,42.08000183105469,22.0
@@ -191717,7 +191715,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,XLRE,SEL SECTOR:RL EST SPDR,,Sector & Style ETFs,43.89,-28.0
 2026-12-04,XLRE,SEL SECTOR:RL EST SPDR,,Sector & Style ETFs,44.36,6.0
 2026-12-07,XLRE,SEL SECTOR:RL EST SPDR,,Sector & Style ETFs,44.19,6.0
-2026-12-08,XLRE,SEL SECTOR:RL EST SPDR,,Sector & Style ETFs,44.07,20.0
+2026-12-08,XLRE,SEL SECTOR:RL EST SPDR,,Sector & Style ETFs,44.07,-10.0
 2025-10-01,XLU,SEL SECTOR:UTIL SPDR,,Sector & Style ETFs,44.02500152587891,61.0
 2025-10-02,XLU,SEL SECTOR:UTIL SPDR,,Sector & Style ETFs,43.94499969482422,47.0
 2025-10-03,XLU,SEL SECTOR:UTIL SPDR,,Sector & Style ETFs,44.45500183105469,47.0
@@ -192913,7 +192911,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Close,model_score
 2026-12-03,XOM,EXXON MOBIL ,Energy,Energy,161.37,47.0
 2026-12-04,XOM,EXXON MOBIL ,Energy,Energy,162.3,40.0
 2026-12-07,XOM,EXXON MOBIL ,Energy,Energy,162.15,34.0
-2026-12-08,XOM,EXXON MOBIL ,Energy,Energy,162.74,47.0
+2026-12-08,XOM,EXXON MOBIL ,Energy,Energy,162.74,34.0
 2025-10-01,XOP,SPDR S&P OIL&GAS EXP,,MR Discretion,134.4900054931641,-19.0
 2025-10-02,XOP,SPDR S&P OIL&GAS EXP,,MR Discretion,131.8699951171875,-3.0
 2025-10-03,XOP,SPDR S&P OIL&GAS EXP,,MR Discretion,133.1900024414062,-3.0

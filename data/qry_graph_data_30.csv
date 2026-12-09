@@ -1,4 +1,5 @@
 Ticker,Ticker_name,Category,Date,model_score
+WFC,WELLS FARGO & COMPANY,Financials,2026-12-08,-76.0
 EME,"EMCOR GROUP, INC.",Industrials,2026-12-08,-69.0
 AVGO,BROADCOM INC.,Information Technology,2026-12-08,-64.0
 LYV,"LIVE NATION ENTERTAINMENT, INC.",Communication Services,2026-12-08,-64.0
@@ -8,4 +9,3 @@ APP,APPLOVIN CORP,Information Technology,2026-12-08,-63.0
 SRE,SEMPRA,Utilities,2026-12-08,-63.0
 EIDO,ISHARES:MSCI INDONESIA,Foreign,2026-12-08,-62.0
 GEV,GE VERNOVA INC.,Industrials,2026-12-08,-62.0
-FIX,"COMFORT SYSTEMS USA, INC.",Industrials,2026-12-08,-58.0

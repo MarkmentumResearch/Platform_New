@@ -13,7 +13,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Sharpe_Rank_wtd_change,current_Sharpe_
 2026-12-08,ADSK,"AUTODESK, INC.",Information Technology,Information Technology,5.2,30.8,25.6
 2026-12-08,AEE,AMEREN ,Utilities,Utilities,-23.8,28.8,52.6
 2026-12-08,AEP,"AMERICAN ELECTRIC POWER COMPANY, INC.",Utilities,Utilities,-22.2,38.3,60.5
-2026-12-08,AES,THE AES ,Utilities,Utilities,9.5,90.5,81.0
+2026-12-01,AES,THE AES ,Utilities,Utilities,52.4,81.0,28.6
 2026-12-08,AFL,AFLAC INC.,Financials,Financials,13.5,38.3,24.8
 2026-12-08,AIG,"AMERICAN INTERNATIONAL GROUP, INC.",Financials,Financials,4.1,46.8,42.7
 2026-12-08,AIZ,"ASSURANT, INC.",Financials,Financials,-25.8,26.8,52.6
@@ -177,9 +177,9 @@ Date,Ticker,Ticker_name,Exposure,Category,Sharpe_Rank_wtd_change,current_Sharpe_
 2026-12-08,ECHO,ECHOSTAR CORPORATION,Communication Services,Communication Services,-22.6,26.0,48.6
 2026-12-08,ECL,ECOLAB INC.,Materials,Materials,-9.2,43.8,53.0
 2026-12-08,ED,"CONSOLIDATED EDISON, INC.",Utilities,Utilities,6.4,53.0,46.6
-2026-12-08,EDEN,ISHARES:MSCI DENMARK,,Foreign,-15.1,20.0,35.1
+2026-12-08,EDEN,ISHARES:MSCI DENMARK,,Foreign,-14.7,20.4,35.1
 2026-12-08,EDV,VANGUARD EXT DUR T;ETF,Bonds,Bonds,-5.2,44.2,49.4
-2026-12-08,EFNL,ISHARES:MSCI FINLAND,,Foreign,-6.0,19.2,25.2
+2026-12-08,EFNL,ISHARES:MSCI FINLAND,,Foreign,-7.1,18.1,25.2
 2026-12-08,EFX,EQUIFAX INC.,Industrials,Industrials,24.6,39.9,15.3
 2026-12-08,EG,"EVEREST GROUP, LTD.",Financials,Financials,4.4,40.7,36.3
 2026-12-08,EIDO,ISHARES:MSCI INDONESIA,,Foreign,-18.2,77.2,95.4
@@ -434,7 +434,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Sharpe_Rank_wtd_change,current_Sharpe_
 2026-12-08,ODFL,"OLD DOMINION FREIGHT LINE, INC.",Industrials,Industrials,-9.9,51.8,61.7
 2026-12-08,OEF,ISHARES:S&P 100,,Sector & Style ETFs,-18.7,22.4,41.1
 2026-12-08,OKE,"ONEOK, INC.",Energy,Energy,10.8,92.7,81.9
-2026-12-07,OKTA,"OKTA, INC.",Information Technology,Information Technology,-9.5,72.8,82.3
+2026-12-08,OKTA,"OKTA, INC.",Information Technology,Information Technology,-7.9,74.4,82.3
 2026-12-08,OMC,OMNICOM GROUP INC.,Communication Services,Communication Services,-0.4,83.1,83.5
 2026-12-08,ON,ON SEMICONDUCTOR ,Information Technology,Information Technology,-16.5,34.3,50.8
 2026-12-08,ORCL,ORACLE ,Information Technology,Information Technology,-10.3,23.2,33.5
@@ -547,7 +547,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Sharpe_Rank_wtd_change,current_Sharpe_
 2026-12-08,TDG,TRANSDIGM GROUP INC.,Industrials,Industrials,-16.7,48.6,65.3
 2026-12-08,TDW,TIDEWATER INC.,,MR Discretion,2.8,68.5,65.7
 2026-12-08,TDY,TELEDYNE TECHNOLOGIES INC.,Information Technology,Information Technology,-32.5,49.4,81.9
-2026-12-08,TECH,BIO-TECHNE ,Health Care,Health Care,-20.8,39.7,60.5
+2026-12-01,TECH,BIO-TECHNE ,Health Care,Health Care,28.2,60.5,32.3
 2026-12-08,TECK,TECK RESOURCES LIMITED,,MR Discretion,-21.0,10.9,31.9
 2026-12-08,TEL,TE CONNECTIVITY LTD,Information Technology,Information Technology,-41.3,33.1,74.4
 2026-12-08,TER,"TERADYNE, INC.",Information Technology,Information Technology,-25.0,26.0,51.0
@@ -596,10 +596,10 @@ Date,Ticker,Ticker_name,Exposure,Category,Sharpe_Rank_wtd_change,current_Sharpe_
 2026-12-08,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,7.1,24.0,16.9
 2026-12-08,UUP,INVESCO DB USD IDX BL,,Currencies,-1.4,95.8,97.2
 2026-12-08,V,VISA INC.,Financials,Financials,11.9,60.5,48.6
-2026-12-08,VAL,VALARIS LIMITED,,MR Discretion,41.0,46.8,5.8
+2026-11-30,VAL,VALARIS LIMITED,,MR Discretion,-1.1,5.8,6.9
 2026-12-08,VEEV,VEEVA SYSTEMS INC.,Health Care,Health Care,4.4,23.6,19.2
 2026-12-08,VICI,VICI PROPERTIES INC.,Real Estate,Real Estate,-13.9,28.0,41.9
-2026-12-08,VIX,CBOE MKT VOLATILITY IDX,,Volatility,29.0,61.7,32.7
+2026-12-08,VIX,CBOE MKT VOLATILITY IDX,,Volatility,27.4,60.1,32.7
 2026-12-08,VLO,VALERO ENERGY ,Energy,Energy,-11.2,18.8,30.0
 2026-12-08,VLTO,VERALTO ,Industrials,Industrials,-21.8,48.6,70.4
 2026-12-08,VMC,VULCAN MATERIALS COMPANY,Materials,Materials,-27.1,30.8,57.9
