@@ -1,11 +1,11 @@
 Ticker,Ticker_name,Category,Date,model_score_mtd_change,current_model_score,previous_model_score
-NTAP,"NETAPP, INC.",Information Technology,2026-12-07,-114.0,-43.0,71.0
-NOW,"SERVICENOW, INC.",Information Technology,2026-12-07,-107.0,-63.0,44.0
-FFIV,"F5, INC.",Information Technology,2026-12-07,-95.0,-50.0,45.0
-FLEX,FLEX LTD.,Information Technology,2026-12-07,-88.0,-58.0,30.0
-HOS,"HORNBECK OFFSHORE SERVICES, INC",MR Discretion,2026-12-07,-80.0,-32.0,48.0
-J,JACOBS SOLUTIONS INC.,Industrials,2026-12-07,-80.0,-15.0,65.0
-JCI,JOHNSON CONTROLS INTERNATIONAL PLC,Industrials,2026-12-07,-77.0,-22.0,55.0
-TRGP,TARGA RESOURCES CORP.,Energy,2026-12-07,-77.0,-67.0,10.0
-INTC,INTEL ,Information Technology,2026-12-07,-76.0,-22.0,54.0
-EME,"EMCOR GROUP, INC.",Industrials,2026-12-07,-75.0,-79.0,-4.0
+FLEX,FLEX LTD.,Information Technology,2026-12-08,-88.0,-58.0,30.0
+FITB,FIFTH THIRD BANCORP,Financials,2026-12-08,-87.0,-33.0,54.0
+FFIV,"F5, INC.",Information Technology,2026-12-08,-86.0,-41.0,45.0
+SRE,SEMPRA,Utilities,2026-12-08,-84.0,-63.0,21.0
+NOW,"SERVICENOW, INC.",Information Technology,2026-12-08,-82.0,-38.0,44.0
+JCI,JOHNSON CONTROLS INTERNATIONAL PLC,Industrials,2026-12-08,-77.0,-22.0,55.0
+INTC,INTEL ,Information Technology,2026-12-08,-76.0,-22.0,54.0
+EXPE,"EXPEDIA GROUP, INC.",Consumer Discretionary,2026-12-08,-74.0,-16.0,58.0
+CSCO,"CISCO SYSTEMS, INC.",Information Technology,2026-12-08,-73.0,-41.0,32.0
+MCHP,MICROCHIP TECHNOLOGY INC.,Information Technology,2026-12-08,-73.0,-18.0,55.0
