@@ -1,11 +1,11 @@
 Ticker,Ticker_name,Category,Date,volume
-NVDA,NVIDIA ,Information Technology,2026-12-08,562.8
-SNDK,SANDISK CORPORATION,Information Technology,2026-12-08,209.51
-INTC,INTEL ,Information Technology,2026-12-08,153.79
-T,AT&T INC.,Communication Services,2026-12-08,128.44
-F,FORD MOTOR COMPANY,Consumer Discretionary,2026-12-08,126.36
-TSLA,"TESLA, INC.",Consumer Discretionary,2026-12-08,114.84
-RIG,TRANSOCEAN LTD,MR Discretion,2026-12-08,114.59
-CMCSA,COMCAST ,Communication Services,2026-12-08,100.16
-STLA,STELLANTIS NV,MR Discretion,2026-12-08,94.28
-BAC,BANK OF AMERICA ,Financials,2026-12-08,90.02
+NVDA,NVIDIA ,Information Technology,2026-12-09,837.43
+SNDK,SANDISK CORPORATION,Information Technology,2026-12-09,328.23
+INTC,INTEL ,Information Technology,2026-12-09,238.05
+T,AT&T INC.,Communication Services,2026-12-09,191.34
+RIG,TRANSOCEAN LTD,MR Discretion,2026-12-09,184.51
+F,FORD MOTOR COMPANY,Consumer Discretionary,2026-12-09,176.89
+TSLA,"TESLA, INC.",Consumer Discretionary,2026-12-09,153.74
+BAC,BANK OF AMERICA ,Financials,2026-12-09,151.85
+STLA,STELLANTIS NV,MR Discretion,2026-12-09,150.45
+CMCSA,COMCAST ,Communication Services,2026-12-09,128.46
