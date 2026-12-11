@@ -13,7 +13,6 @@ Date,Ticker,Ticker_name,Exposure,Category,Sharpe_Rank_qtd_change,current_Sharpe_
 2026-12-10,ADSK,"AUTODESK, INC.",Information Technology,Information Technology,4.7,22.0,17.3
 2026-12-10,AEE,AMEREN ,Utilities,Utilities,13.9,15.7,1.8
 2026-12-10,AEP,"AMERICAN ELECTRIC POWER COMPANY, INC.",Utilities,Utilities,10.7,24.4,13.7
-2026-12-01,AES,THE AES ,Utilities,Utilities,-3.5,81.0,84.5
 2026-12-10,AFL,AFLAC INC.,Financials,Financials,-4.0,10.5,14.5
 2026-12-10,AIG,"AMERICAN INTERNATIONAL GROUP, INC.",Financials,Financials,-30.7,5.0,35.7
 2026-12-10,AIZ,"ASSURANT, INC.",Financials,Financials,1.6,3.8,2.2
@@ -486,6 +485,7 @@ Date,Ticker,Ticker_name,Exposure,Category,Sharpe_Rank_qtd_change,current_Sharpe_
 2026-12-10,RF,REGIONS FINANCIAL ,Financials,Financials,-11.1,1.4,12.5
 2026-12-10,RIG,TRANSOCEAN LTD,,MR Discretion,5.9,16.1,10.2
 2026-12-10,RJF,"RAYMOND JAMES FINANCIAL, INC.",Financials,Financials,3.9,7.7,3.8
+2026-12-10,RKT,ROCKET COMPANIES INC.,Financials,Financials,44.8,63.7,18.9
 2026-12-10,RL,RALPH LAUREN ,Consumer Discretionary,Consumer Discretionary,-41.3,28.0,69.3
 2026-12-10,RMD,RESMED INC.,Health Care,Health Care,2.6,32.3,29.7
 2026-12-10,ROK,"ROCKWELL AUTOMATION, INC.",Industrials,Industrials,-40.3,30.4,70.7
@@ -514,12 +514,14 @@ Date,Ticker,Ticker_name,Exposure,Category,Sharpe_Rank_qtd_change,current_Sharpe_
 2026-12-10,SM,SM ENERGY COMPANY,,MR Discretion,7.1,26.8,19.7
 2026-12-10,SMCI,"SUPER MICRO COMPUTER, INC.",Information Technology,Information Technology,-59.0,14.5,73.5
 2026-12-10,SMH,VANECK:SEMICONDUCTOR,,Sector & Style ETFs,-65.8,13.3,79.1
+2026-12-10,SN,SHARKNINJA INC.,Consumer Discretionary,Consumer Discretionary,0.3,42.7,42.4
 2026-12-10,SNA,SNAP-ON INC.,Industrials,Industrials,2.7,10.9,8.2
 2026-12-10,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,-23.5,15.7,39.2
 2026-12-10,SNPS,"SYNOPSYS, INC.",Information Technology,Information Technology,-21.3,46.6,67.9
 2026-12-10,SO,THE SOUTHERN COMPANY,Utilities,Utilities,37.6,47.8,10.2
 2026-12-10,SOLV,SOLVENTUM ,Health Care,Health Care,-4.1,20.8,24.9
 2026-12-10,SOYB,TEUCRIUM:SOYBEAN,,Commodities,33.2,61.3,28.1
+2026-12-10,SPCX,SPACE EXPLORATION TECH CORP.,,MR Discretion,-5.8,50.5,56.3
 2026-12-10,SPG,"SIMON PROPERTY GROUP, INC.",Real Estate,Real Estate,7.4,19.6,12.2
 2026-12-10,SPGI,S&P GLOBAL INC.,Financials,Financials,19.4,28.8,9.4
 2026-12-10,SPHB,INVESCO S&P500 HI BE,,Sector & Style ETFs,-54.4,17.1,71.5
@@ -547,7 +549,6 @@ Date,Ticker,Ticker_name,Exposure,Category,Sharpe_Rank_qtd_change,current_Sharpe_
 2026-12-10,TDG,TRANSDIGM GROUP INC.,Industrials,Industrials,45.4,59.9,14.5
 2026-12-10,TDW,TIDEWATER INC.,,MR Discretion,39.6,44.2,4.6
 2026-12-10,TDY,TELEDYNE TECHNOLOGIES INC.,Information Technology,Information Technology,-4.7,34.7,39.4
-2026-12-01,TECH,BIO-TECHNE ,Health Care,Health Care,11.7,60.5,48.8
 2026-12-10,TECK,TECK RESOURCES LIMITED,,MR Discretion,-18.8,8.5,27.3
 2026-12-10,TEL,TE CONNECTIVITY LTD,Information Technology,Information Technology,-45.5,10.9,56.4
 2026-12-10,TER,"TERADYNE, INC.",Information Technology,Information Technology,-54.6,15.3,69.9
@@ -596,7 +597,6 @@ Date,Ticker,Ticker_name,Exposure,Category,Sharpe_Rank_qtd_change,current_Sharpe_
 2026-12-10,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,-22.6,23.8,46.4
 2026-12-10,UUP,INVESCO DB USD IDX BL,,Currencies,1.7,91.1,89.4
 2026-12-10,V,VISA INC.,Financials,Financials,23.4,43.1,19.7
-2026-11-30,VAL,VALARIS LIMITED,,MR Discretion,-9.5,5.8,15.3
 2026-12-10,VEEV,VEEVA SYSTEMS INC.,Health Care,Health Care,-42.0,19.6,61.6
 2026-12-10,VICI,VICI PROPERTIES INC.,Real Estate,Real Estate,19.4,23.2,3.8
 2026-12-10,VIX,CBOE MKT VOLATILITY IDX,,Volatility,41.5,90.3,48.8

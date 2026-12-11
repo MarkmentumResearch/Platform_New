@@ -1,6 +1,7 @@
 Ticker,Ticker_name,Category,Date,volume
 NVDA,NVIDIA ,Information Technology,2026-12-10,1106.64
 SNDK,SANDISK CORPORATION,Information Technology,2026-12-10,426.67
+SPCX,SPACE EXPLORATION TECH CORP.,MR Discretion,2026-12-10,379.19
 INTC,INTEL ,Information Technology,2026-12-10,329.34
 T,AT&T INC.,Communication Services,2026-12-10,240.73
 RIG,TRANSOCEAN LTD,MR Discretion,2026-12-10,238.67
@@ -8,4 +9,3 @@ F,FORD MOTOR COMPANY,Consumer Discretionary,2026-12-10,220.39
 BAC,BANK OF AMERICA ,Financials,2026-12-10,202.21
 STLA,STELLANTIS NV,MR Discretion,2026-12-10,195.56
 SPY,SPDR S&P 500 ETF,Sector & Style ETFs,2026-12-10,190.28
-TSLA,"TESLA, INC.",Consumer Discretionary,2026-12-10,186.55

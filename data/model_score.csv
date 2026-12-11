@@ -485,6 +485,7 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score
 2026-12-10,RF,REGIONS FINANCIAL ,Financials,Financials,-10.0
 2026-12-10,RIG,TRANSOCEAN LTD,,MR Discretion,47.0
 2026-12-10,RJF,"RAYMOND JAMES FINANCIAL, INC.",Financials,Financials,-33.0
+2026-12-10,RKT,ROCKET COMPANIES INC.,Financials,Financials,4.0
 2026-12-10,RL,RALPH LAUREN ,Consumer Discretionary,Consumer Discretionary,46.0
 2026-12-10,RMD,RESMED INC.,Health Care,Health Care,45.0
 2026-12-10,ROK,"ROCKWELL AUTOMATION, INC.",Industrials,Industrials,-1.0
@@ -513,12 +514,14 @@ Date,Ticker,Ticker_name,Exposure,Category,model_score
 2026-12-10,SM,SM ENERGY COMPANY,,MR Discretion,27.0
 2026-12-10,SMCI,"SUPER MICRO COMPUTER, INC.",Information Technology,Information Technology,21.0
 2026-12-10,SMH,VANECK:SEMICONDUCTOR,,Sector & Style ETFs,21.0
+2026-12-10,SN,SHARKNINJA INC.,Consumer Discretionary,Consumer Discretionary,44.0
 2026-12-10,SNA,SNAP-ON INC.,Industrials,Industrials,40.0
 2026-12-10,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,-15.0
 2026-12-10,SNPS,"SYNOPSYS, INC.",Information Technology,Information Technology,-1.0
 2026-12-10,SO,THE SOUTHERN COMPANY,Utilities,Utilities,-5.0
 2026-12-10,SOLV,SOLVENTUM ,Health Care,Health Care,36.0
 2026-12-10,SOYB,TEUCRIUM:SOYBEAN,,Commodities,22.0
+2026-12-10,SPCX,SPACE EXPLORATION TECH CORP.,,MR Discretion,-29.0
 2026-12-10,SPG,"SIMON PROPERTY GROUP, INC.",Real Estate,Real Estate,91.0
 2026-12-10,SPGI,S&P GLOBAL INC.,Financials,Financials,57.0
 2026-12-10,SPHB,INVESCO S&P500 HI BE,,Sector & Style ETFs,33.0
