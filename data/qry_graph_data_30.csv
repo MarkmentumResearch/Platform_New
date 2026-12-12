@@ -1,11 +1,11 @@
 Ticker,Ticker_name,Category,Date,model_score
-Q,"QNITY ELECTRONICS, INC.",Information Technology,2026-12-10,-86.0
-FICO,FAIR ISAAC ,Information Technology,2026-12-10,-80.0
-VIX,CBOE MKT VOLATILITY IDX,Volatility,2026-12-10,-71.0
-NRG,"NRG ENERGY, INC.",Utilities,2026-12-10,-63.0
-EIDO,ISHARES:MSCI INDONESIA,Foreign,2026-12-10,-62.0
-LYV,"LIVE NATION ENTERTAINMENT, INC.",Communication Services,2026-12-10,-61.0
-DPZ,"DOMINO'S PIZZA, INC.",Consumer Discretionary,2026-12-10,-56.0
-EME,"EMCOR GROUP, INC.",Industrials,2026-12-10,-53.0
-AKAM,"AKAMAI TECHNOLOGIES, INC.",Information Technology,2026-12-10,-51.0
-CSGP,"COSTAR GROUP, INC.",Real Estate,2026-12-10,-51.0
+IEF,ISHARES:7-10 TRS BD ETF,Bonds,2026-12-11,-70.0
+FTNT,"FORTINET, INC.",Information Technology,2026-12-11,-67.0
+Q,"QNITY ELECTRONICS, INC.",Information Technology,2026-12-11,-64.0
+COHR,COHERENT CORP.,Information Technology,2026-12-11,-58.0
+PAM,PAMPA ENERGIA SA,MR Discretion,2026-12-11,-58.0
+NRG,"NRG ENERGY, INC.",Utilities,2026-12-11,-57.0
+AKAM,"AKAMAI TECHNOLOGIES, INC.",Information Technology,2026-12-11,-53.0
+EME,"EMCOR GROUP, INC.",Industrials,2026-12-11,-53.0
+FFIV,"F5, INC.",Information Technology,2026-12-11,-53.0
+KEYS,"KEYSIGHT TECHNOLOGIES, INC.",Information Technology,2026-12-11,-53.0
