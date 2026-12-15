@@ -1,6 +1,4 @@
 Ticker,Ticker_name,Category,Date,model_score,R/R Ratio
-AVGO,BROADCOM INC.,Information Technology,2026-12-11,-37.0,-8.0
-SPCX,SPACE EXPLORATION TECH CORP.,MR Discretion,2026-12-11,-21.0,-4.6
-DAL,"DELTA AIR LINES, INC.",Industrials,2026-12-11,-5.0,-14.3
-SKYD,PARAMOUNT SKYDANCE ,Communication Services,2026-12-11,-5.0,-5.6
-UNG,UNITED STATES NAT GAS,Commodities,2026-12-11,6.0,-3.3
+INCY,INCYTE ,Health Care,2026-12-14,-12.0,-6.2
+MDT,MEDTRONIC PUBLIC LIMITED COMPANY,Health Care,2026-12-14,52.0,-4.2
+PEP,"PEPSICO, INC.",Consumer Staples,2026-12-14,62.0,-15.2
