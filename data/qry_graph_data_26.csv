@@ -1,11 +1,11 @@
 Ticker,Ticker_name,Category,Date,daily_return_pct
-ORCL,ORACLE ,Information Technology,2026-12-15,0.0986
-DDOG,"DATADOG, INC.",Information Technology,2026-12-15,0.0627
-OKTA,"OKTA, INC.",Information Technology,2026-12-15,0.052
-FLEX,FLEX LTD.,Information Technology,2026-12-15,0.0439
-TWLO,TWILIO INC. ,Information Technology,2026-12-15,0.043
-EQIX,"EQUINIX, INC.",Real Estate,2026-12-15,0.0427
-FFIV,"F5, INC.",Information Technology,2026-12-15,0.0418
-IRM,IRON MOUNTAIN INC.,Real Estate,2026-12-15,0.036
-TDW,TIDEWATER INC.,MR Discretion,2026-12-15,0.0322
-VIX,CBOE MKT VOLATILITY IDX,Volatility,2026-12-15,0.0321
+JBL,JABIL INC.,Information Technology,2026-12-16,0.2099
+CIEN,CIENA CORPORATION,Information Technology,2026-12-16,0.1368
+SNDK,SANDISK CORPORATION,Information Technology,2026-12-16,0.1187
+STX,SEAGATE TECHNOLOGY HOLDINGS,Information Technology,2026-12-16,0.1114
+WDC,WESTERN DIGITAL ,Information Technology,2026-12-16,0.1106
+AMD,"ADVANCED MICRO DEVICES, INC.",Information Technology,2026-12-16,0.093
+SMCI,"SUPER MICRO COMPUTER, INC.",Information Technology,2026-12-16,0.0925
+FLEX,FLEX LTD.,Information Technology,2026-12-16,0.0915
+TER,"TERADYNE, INC.",Information Technology,2026-12-16,0.0907
+GEV,GE VERNOVA INC.,Industrials,2026-12-16,0.0863

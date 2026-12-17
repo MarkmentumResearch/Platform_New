@@ -1,6 +1,11 @@
 Ticker,Ticker_name,Category,Date,model_score,R/R Ratio
-PCG,PG&E ,Utilities,2026-12-15,-28.0,-4.1
-ORCL,ORACLE ,Information Technology,2026-12-15,-22.0,-18.0
-PODD,INSULET ,Health Care,2026-12-15,-19.0,-4.8
-IRM,IRON MOUNTAIN INC.,Real Estate,2026-12-15,40.0,-4.4
-MDT,MEDTRONIC PUBLIC LIMITED COMPANY,Health Care,2026-12-15,52.0,-6.1
+FIX,"COMFORT SYSTEMS USA, INC.",Industrials,2026-12-16,-48.0,-3.0
+GNRC,GENERAC HOLDINGS INC.,Industrials,2026-12-16,-46.0,-3.1
+GEV,GE VERNOVA INC.,Industrials,2026-12-16,-37.0,-6.3
+Q,"QNITY ELECTRONICS, INC.",Information Technology,2026-12-16,-37.0,-4.9
+TJX,"THE TJX COMPANIES, INC.",Consumer Discretionary,2026-12-16,-34.0,-3.1
+CIEN,CIENA CORPORATION,Information Technology,2026-12-16,-32.0,-10.3
+TMO,THERMO FISHER SCIENTIFIC INC.,Health Care,2026-12-16,-29.0,-8.4
+FLEX,FLEX LTD.,Information Technology,2026-12-16,-24.0,-4.2
+TRMB,TRIMBLE INC.,Information Technology,2026-12-16,-24.0,-3.4
+WDC,WESTERN DIGITAL ,Information Technology,2026-12-16,-24.0,-3.4
