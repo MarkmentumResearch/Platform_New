@@ -1,11 +1,11 @@
 Ticker,Ticker_name,Category,Date,mtd_return_pct
-FFIV,"F5, INC.",Information Technology,2026-12-16,0.3296
-CSCO,"CISCO SYSTEMS, INC.",Information Technology,2026-12-16,0.2244
-FTNT,"FORTINET, INC.",Information Technology,2026-12-16,0.2057
-AKAM,"AKAMAI TECHNOLOGIES, INC.",Information Technology,2026-12-16,0.1727
-JBL,JABIL INC.,Information Technology,2026-12-16,0.1687
-SKYD,PARAMOUNT SKYDANCE ,Communication Services,2026-12-16,0.1682
-MU,"MICRON TECHNOLOGY, INC.",Information Technology,2026-12-16,0.1612
-UNG,UNITED STATES NAT GAS,Commodities,2026-12-16,0.1492
-CHTR,"CHARTER COMMUNICATIONS, INC.",Communication Services,2026-12-16,0.1472
-BIIB,BIOGEN INC.,Health Care,2026-12-16,0.1455
+FFIV,"F5, INC.",Information Technology,2026-12-17,0.3445
+SKYD,PARAMOUNT SKYDANCE ,Communication Services,2026-12-17,0.292
+CSCO,"CISCO SYSTEMS, INC.",Information Technology,2026-12-17,0.2761
+LITE,LUMENTUM HOLDINGS INC.,Information Technology,2026-12-17,0.27
+JBL,JABIL INC.,Information Technology,2026-12-17,0.2523
+MU,"MICRON TECHNOLOGY, INC.",Information Technology,2026-12-17,0.2453
+FTNT,"FORTINET, INC.",Information Technology,2026-12-17,0.2428
+MRVL,"MARVELL TECHNOLOGY, INC.",Information Technology,2026-12-17,0.2191
+ANET,"ARISTA NETWORKS, INC.",Information Technology,2026-12-17,0.2061
+AVGO,BROADCOM INC.,Information Technology,2026-12-17,0.1997
