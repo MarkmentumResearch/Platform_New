@@ -1,8 +1,8 @@
 Ticker,Ticker_name,Category,Date,model_score,R/R Ratio
-HAS,"HASBRO, INC.",Consumer Discretionary,2026-12-18,38.0,4.0
+HAS,"HASBRO, INC.",Consumer Discretionary,2026-12-18,29.0,4.0
 EDV,VANGUARD EXT DUR T;ETF,Bonds,2026-12-18,-1.0,3.7
 VXN,CBOE NASDAQ MKT VOL NDX,Volatility,2026-12-18,-1.0,13.4
-TWLO,TWILIO INC. ,Information Technology,2026-12-18,-4.0,3.6
-NKE,"NIKE, INC.",Consumer Discretionary,2026-12-18,-9.0,30.3
-UNG,UNITED STATES NAT GAS,Commodities,2026-12-18,-18.0,5.1
-TKO,"TKO GROUP HOLDINGS, INC.",Communication Services,2026-12-18,-51.0,10.4
+UNG,UNITED STATES NAT GAS,Commodities,2026-12-18,-3.0,5.1
+NKE,"NIKE, INC.",Consumer Discretionary,2026-12-18,-19.0,30.3
+TWLO,TWILIO INC. ,Information Technology,2026-12-18,-24.0,3.6
+TKO,"TKO GROUP HOLDINGS, INC.",Communication Services,2026-12-18,-60.0,10.4
