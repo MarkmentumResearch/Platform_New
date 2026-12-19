@@ -1,11 +1,11 @@
 Ticker,Ticker_name,Category,Date,mtd_return_pct
-FFIV,"F5, INC.",Information Technology,2026-12-17,0.3445
-SKYD,PARAMOUNT SKYDANCE ,Communication Services,2026-12-17,0.292
-CSCO,"CISCO SYSTEMS, INC.",Information Technology,2026-12-17,0.2761
-LITE,LUMENTUM HOLDINGS INC.,Information Technology,2026-12-17,0.27
-JBL,JABIL INC.,Information Technology,2026-12-17,0.2523
-MU,"MICRON TECHNOLOGY, INC.",Information Technology,2026-12-17,0.2453
-FTNT,"FORTINET, INC.",Information Technology,2026-12-17,0.2428
-MRVL,"MARVELL TECHNOLOGY, INC.",Information Technology,2026-12-17,0.2191
-ANET,"ARISTA NETWORKS, INC.",Information Technology,2026-12-17,0.2061
-AVGO,BROADCOM INC.,Information Technology,2026-12-17,0.1997
+FFIV,"F5, INC.",Information Technology,2026-12-18,0.3811
+CSCO,"CISCO SYSTEMS, INC.",Information Technology,2026-12-18,0.3347
+FTNT,"FORTINET, INC.",Information Technology,2026-12-18,0.3144
+SKYD,PARAMOUNT SKYDANCE ,Communication Services,2026-12-18,0.2768
+JBL,JABIL INC.,Information Technology,2026-12-18,0.2725
+AKAM,"AKAMAI TECHNOLOGIES, INC.",Information Technology,2026-12-18,0.2664
+LITE,LUMENTUM HOLDINGS INC.,Information Technology,2026-12-18,0.255
+ANET,"ARISTA NETWORKS, INC.",Information Technology,2026-12-18,0.242
+CHTR,"CHARTER COMMUNICATIONS, INC.",Communication Services,2026-12-18,0.2242
+PLTR,PALANTIR TECHNOLOGIES INC.,Information Technology,2026-12-18,0.213
