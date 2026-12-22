@@ -1,11 +1,11 @@
 Ticker,Ticker_name,Category,Date,wtd_return_pct
-JBL,JABIL INC.,Information Technology,2026-12-18,0.3431
-FLEX,FLEX LTD.,Information Technology,2026-12-18,0.2524
-ORCL,ORACLE ,Information Technology,2026-12-18,0.2396
-DDOG,"DATADOG, INC.",Information Technology,2026-12-18,0.2284
-AMD,"ADVANCED MICRO DEVICES, INC.",Information Technology,2026-12-18,0.2202
-CEG,CONSTELLATION ENERGY,Utilities,2026-12-18,0.2113
-SMCI,"SUPER MICRO COMPUTER, INC.",Information Technology,2026-12-18,0.2076
-CIEN,CIENA CORPORATION,Information Technology,2026-12-18,0.207
-NTAP,"NETAPP, INC.",Information Technology,2026-12-18,0.2068
-STX,SEAGATE TECHNOLOGY HOLDINGS,Information Technology,2026-12-18,0.2042
+FIX,"COMFORT SYSTEMS USA, INC.",Industrials,2026-12-18,0.1083
+CSGP,"COSTAR GROUP, INC.",Real Estate,2026-12-21,0.0877
+STLA,STELLANTIS NV,MR Discretion,2026-12-21,0.0767
+GM,GENERAL MOTORS COMPANY,Consumer Discretionary,2026-12-21,0.0744
+VST,VISTRA CORP.,Utilities,2026-12-21,0.0646
+TWLO,TWILIO INC. ,Information Technology,2026-12-21,0.0558
+F,FORD MOTOR COMPANY,Consumer Discretionary,2026-12-21,0.054
+RDDT,"REDDIT, INC.",Communication Services,2026-12-21,0.0519
+FOXA,FOX ,Communication Services,2026-12-21,0.0488
+HPQ,HP INC.,Information Technology,2026-12-21,0.0415
