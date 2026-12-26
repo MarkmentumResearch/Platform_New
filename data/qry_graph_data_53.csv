@@ -1,11 +1,11 @@
 Ticker,Ticker_name,Category,Date,wtd_return_pct
-CDNS,"CADENCE DESIGN SYSTEMS, INC.",Information Technology,2026-12-23,-0.1408
-SNPS,"SYNOPSYS, INC.",Information Technology,2026-12-23,-0.1216
-COHR,COHERENT CORP.,Information Technology,2026-12-23,-0.1078
-VXN,CBOE NASDAQ MKT VOL NDX,Volatility,2026-12-23,-0.1045
-VIX,CBOE MKT VOLATILITY IDX,Volatility,2026-12-23,-0.0983
-LRCX,LAM RESEARCH ,Information Technology,2026-12-23,-0.0806
-KLAC,KLA ,Information Technology,2026-12-23,-0.0802
-AMAT,"APPLIED MATERIALS, INC.",Information Technology,2026-12-23,-0.0796
-TER,"TERADYNE, INC.",Information Technology,2026-12-23,-0.0778
-TECK,TECK RESOURCES LIMITED,MR Discretion,2026-12-23,-0.0772
+VIX,CBOE MKT VOLATILITY IDX,Volatility,2026-12-24,-0.1478
+VXN,CBOE NASDAQ MKT VOL NDX,Volatility,2026-12-24,-0.1475
+CDNS,"CADENCE DESIGN SYSTEMS, INC.",Information Technology,2026-12-24,-0.1379
+COHR,COHERENT CORP.,Information Technology,2026-12-24,-0.1225
+SNPS,"SYNOPSYS, INC.",Information Technology,2026-12-24,-0.1147
+TER,"TERADYNE, INC.",Information Technology,2026-12-24,-0.1024
+AMAT,"APPLIED MATERIALS, INC.",Information Technology,2026-12-24,-0.0936
+KLAC,KLA ,Information Technology,2026-12-24,-0.0931
+LRCX,LAM RESEARCH ,Information Technology,2026-12-24,-0.0919
+CIEN,CIENA CORPORATION,Information Technology,2026-12-24,-0.0885
