@@ -1,6 +1,6 @@
 Score_Bin,TickerCount
-Below -100,17
--100 to -26,193
--25 to 25,242
-26 to 100,193
+Below -100,12
+-100 to -26,177
+-25 to 25,259
+26 to 100,197
 Above 100,8

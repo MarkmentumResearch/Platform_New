@@ -1,11 +1,11 @@
 Ticker,Ticker_name,Category,Date,mtd_return_pct
-FTNT,"FORTINET, INC.",Information Technology,2026-12-24,0.3997
-FFIV,"F5, INC.",Information Technology,2026-12-24,0.3696
-CSCO,"CISCO SYSTEMS, INC.",Information Technology,2026-12-24,0.3577
-SKYD,PARAMOUNT SKYDANCE ,Communication Services,2026-12-24,0.341
-ANET,"ARISTA NETWORKS, INC.",Information Technology,2026-12-24,0.2878
-AKAM,"AKAMAI TECHNOLOGIES, INC.",Information Technology,2026-12-24,0.2603
-PANW,"PALO ALTO NETWORKS, INC.",Information Technology,2026-12-24,0.2401
-APP,APPLOVIN CORP,Information Technology,2026-12-24,0.2366
-PLTR,PALANTIR TECHNOLOGIES INC.,Information Technology,2026-12-24,0.2362
-AVGO,BROADCOM INC.,Information Technology,2026-12-24,0.2284
+FTNT,"FORTINET, INC.",Information Technology,2026-12-28,0.4042
+FFIV,"F5, INC.",Information Technology,2026-12-28,0.3654
+SKYD,PARAMOUNT SKYDANCE ,Communication Services,2026-12-28,0.3639
+CSCO,"CISCO SYSTEMS, INC.",Information Technology,2026-12-28,0.3472
+ANET,"ARISTA NETWORKS, INC.",Information Technology,2026-12-28,0.2886
+AKAM,"AKAMAI TECHNOLOGIES, INC.",Information Technology,2026-12-28,0.2464
+AVGO,BROADCOM INC.,Information Technology,2026-12-28,0.2461
+PANW,"PALO ALTO NETWORKS, INC.",Information Technology,2026-12-28,0.238
+CHTR,"CHARTER COMMUNICATIONS, INC.",Communication Services,2026-12-28,0.2348
+PLTR,PALANTIR TECHNOLOGIES INC.,Information Technology,2026-12-28,0.2282
