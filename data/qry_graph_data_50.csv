@@ -1,654 +1,654 @@
 Date,Ticker,Ticker_name,Exposure,Category,Sharpe_Rank_mtd_change,current_Sharpe_Rank,previous_Sharpe_Rank
-2026-12-30,A,"AGILENT TECHNOLOGIES, INC.",Health Care,Health Care,-6.4,51.6,58.0
-2026-12-30,AAPL,APPLE INC.,Information Technology,Information Technology,-24.4,24.0,48.4
-2026-12-30,ABBV,ABBVIE INC.,Health Care,Health Care,35.4,62.1,26.7
-2026-12-30,ABNB,"AIRBNB, INC.",Consumer Discretionary,Consumer Discretionary,-24.5,32.7,57.2
-2026-12-30,ABT,ABBOTT LABORATORIES,Health Care,Health Care,24.2,79.2,55.0
-2026-12-30,ACGL,ARCH CAPITAL GROUP LTD.,Financials,Financials,-18.5,37.9,56.4
-2026-12-30,ACN,ACCENTURE PUBLIC LIMITED COMPANY,Information Technology,Information Technology,31.8,61.7,29.9
-2026-12-30,ADBE,ADOBE INC.,Information Technology,Information Technology,2.1,28.0,25.9
-2026-12-30,ADI,"ANALOG DEVICES, INC.",Information Technology,Information Technology,15.7,31.2,15.5
-2026-12-30,ADM,ARCHER-DANIELS-MIDLAND COMPANY.,Consumer Staples,Consumer Staples,-4.8,2.6,7.4
-2026-12-30,ADP,"AUTOMATIC DATA PROCESSING, INC.",Industrials,Industrials,-25.2,58.1,83.3
-2026-12-30,ADSK,"AUTODESK, INC.",Information Technology,Information Technology,-35.5,7.7,43.2
-2026-12-30,AEE,AMEREN ,Utilities,Utilities,-56.6,11.3,67.9
-2026-12-30,AEP,"AMERICAN ELECTRIC POWER COMPANY, INC.",Utilities,Utilities,2.0,33.3,31.3
-2026-12-30,AFL,AFLAC INC.,Financials,Financials,-40.5,17.3,57.8
-2026-12-30,AIG,"AMERICAN INTERNATIONAL GROUP, INC.",Financials,Financials,-24.4,24.8,49.2
-2026-12-30,AIZ,"ASSURANT, INC.",Financials,Financials,-75.2,11.7,86.9
-2026-12-30,AJG,ARTHUR J. GALLAGHER & CO.,Financials,Financials,-6.8,55.6,62.4
-2026-12-30,AKAM,"AKAMAI TECHNOLOGIES, INC.",Information Technology,Information Technology,39.4,97.0,57.6
-2026-12-30,ALB,ALBEMARLE ,Materials,Materials,11.9,47.0,35.1
-2026-12-30,ALGN,"ALIGN TECHNOLOGY, INC.",Health Care,Health Care,-53.1,8.1,61.2
-2026-12-30,ALL,THE ALLSTATE ,Financials,Financials,-6.6,45.0,51.6
-2026-12-30,ALLE,ALLEGION PUBLIC LIMITED COMPANY,Industrials,Industrials,-41.7,21.2,62.9
-2026-12-30,AMAT,"APPLIED MATERIALS, INC.",Information Technology,Information Technology,-7.8,12.9,20.7
-2026-12-30,AMCR,AMCOR PLC,Materials,Materials,-21.0,8.9,29.9
-2026-12-30,AMD,"ADVANCED MICRO DEVICES, INC.",Information Technology,Information Technology,24.3,48.2,23.9
-2026-12-30,AME,"AMETEK, INC.",Industrials,Industrials,-0.8,32.3,33.1
-2026-12-30,AMGN,AMGEN INC.,Health Care,Health Care,1.5,40.7,39.2
-2026-12-30,AMP,"AMERIPRISE FINANCIAL, INC.",Financials,Financials,-39.1,13.3,52.4
-2026-12-30,AMT,AMERICAN TOWER ,Real Estate,Real Estate,61.1,95.8,34.7
-2026-12-30,AMZN,"AMAZON.COM, INC.",Consumer Discretionary,Consumer Discretionary,-5.3,70.4,75.7
-2026-12-30,ANET,"ARISTA NETWORKS, INC.",Information Technology,Information Technology,36.3,92.3,56.0
-2026-12-30,AON,AON PLC,Financials,Financials,-58.7,21.4,80.1
-2026-12-30,AOS,A. O. SMITH ,Industrials,Industrials,-40.4,20.4,60.8
-2026-12-30,APA,APA ,Energy,Energy,5.1,11.7,6.6
-2026-12-30,APD,"AIR PRODUCTS AND CHEMICALS, INC.",Materials,Materials,-26.7,13.3,40.0
-2026-12-30,APH,AMPHENOL ,Information Technology,Information Technology,-33.5,16.9,50.4
-2026-12-30,APO,"APOLLO GLOBAL MANAGEMENT, INC.",Financials,Financials,-32.6,33.5,66.1
-2026-12-30,APP,APPLOVIN CORP,Information Technology,Information Technology,-13.7,83.1,96.8
-2026-12-30,APTV,APTIV PLC,Consumer Discretionary,Consumer Discretionary,32.8,57.3,24.5
-2026-12-30,ARE,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",Real Estate,Real Estate,-58.9,21.6,80.5
-2026-12-30,ARES,ARES MANAGEMENT CORP,Financials,Financials,-34.1,29.6,63.7
-2026-12-30,ASC,ARDMORE SHIPPING ,,MR Discretion,55.3,71.2,15.9
-2026-12-30,ATO,ATMOS ENERGY ,Utilities,Utilities,-27.6,21.6,49.2
-2026-12-30,AVGO,BROADCOM INC.,Information Technology,Information Technology,27.1,87.5,60.4
-2026-12-30,AVY,AVERY DENNISON ,Materials,Materials,-50.0,13.7,63.7
-2026-12-30,AWK,"AMERICAN WATER WORKS COMPANY, INC.",Utilities,Utilities,-35.5,47.8,83.3
-2026-12-30,AXON,"AXON ENTERPRISE, INC.",Industrials,Industrials,55.8,94.6,38.8
-2026-12-30,AXP,AMERICAN EXPRESS COMPANY,Financials,Financials,-15.5,37.7,53.2
-2026-12-30,AZO,"AUTOZONE, INC.",Consumer Discretionary,Consumer Discretionary,-33.8,35.9,69.7
-2026-12-30,BA,THE BOEING COMPANY,Industrials,Industrials,-32.4,24.0,56.4
-2026-12-30,BAC,BANK OF AMERICA ,Financials,Financials,-8.5,34.7,43.2
-2026-12-30,BALL,BALL ,Materials,Materials,-4.5,33.5,38.0
-2026-12-30,BAX,BAXTER INTERNATIONAL INC.,Health Care,Health Care,-53.8,33.1,86.9
-2026-12-30,BBY,"BEST BUY CO., INC.",Consumer Discretionary,Consumer Discretionary,-62.3,5.4,67.7
-2026-12-30,BDX,"BECTON, DICKINSON AND COMPANY",Health Care,Health Care,-41.8,37.5,79.3
-2026-12-30,BEN,"FRANKLIN RESOURCES, INC.",Financials,Financials,-57.0,3.0,60.0
-2026-12-30,BF.B,BROWN-FORMAN ,Consumer Staples,Consumer Staples,-27.1,15.3,42.4
-2026-12-30,BG,BUNGE LIMITED,Consumer Staples,Consumer Staples,-5.1,24.4,29.5
-2026-12-30,BIIB,BIOGEN INC.,Health Care,Health Care,36.7,83.5,46.8
-2026-12-30,BKNG,BOOKING HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,-10.5,42.3,52.8
-2026-12-30,BKR,BAKER HUGHES COMPANY,Energy,Energy,29.7,45.0,15.3
-2026-12-30,BLDR,"BUILDERS FIRSTSOURCE, INC.",Industrials,Industrials,-41.0,5.4,46.4
-2026-12-30,BLK,"BLACKROCK, INC.",Financials,Financials,-24.0,25.2,49.2
-2026-12-30,BMY,BRISTOL-MYERS SQUIBB COMPANY,Health Care,Health Care,-27.5,11.7,39.2
-2026-12-30,BNY,THE BANK OF NEW YORK MELLON ,Financials,Financials,-21.0,11.3,32.3
-2026-12-30,BR,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",Industrials,Industrials,14.6,84.7,70.1
-2026-12-30,BRK.B,"BERKSHIRE HATHAWAY INC.,",Financials,Financials,-3.3,79.6,82.9
-2026-12-30,BRO,"BROWN & BROWN, INC.",Financials,Financials,-38.7,47.0,85.7
-2026-12-30,BSX,BOSTON SCIENTIFIC ,Health Care,Health Care,-10.2,79.6,89.8
-2026-12-30,BTC=F,BITCOIN FUTURES,,Futures,25.3,31.5,6.2
-2026-12-30,BTI,BRITISH AMERICAN TOBACCO P.L.C.,,MR Discretion,-16.4,24.8,41.2
-2026-12-30,BTU,PEABODY ENERGY ,,MR Discretion,9.4,40.3,30.9
-2026-12-30,BX,BLACKSTONE INC,Financials,Financials,-26.0,29.6,55.6
-2026-12-30,BXP,"BOSTON PROPERTIES, INC.",Real Estate,Real Estate,-6.2,48.6,54.8
-2026-12-30,C,CITIGROUP INC.,Financials,Financials,-22.6,6.5,29.1
-2026-12-30,CAG,"CONAGRA BRANDS, INC.",Consumer Staples,Consumer Staples,-27.2,27.6,54.8
-2026-12-30,CAH,"CARDINAL HEALTH, INC.",Health Care,Health Care,-15.2,74.2,89.4
-2026-12-30,CALM,"CAL-MAINE FOODS, INC.",,MR Discretion,-14.7,56.0,70.7
-2026-12-30,CANE,TEUCRIUM:SUGAR,,Commodities,-19.8,13.3,33.1
-2026-12-30,CARR,CARRIER GLOBAL ,Industrials,Industrials,-39.9,18.5,58.4
-2026-12-30,CASY,"CASEY'S GENERAL STORES, INC.",Consumer Staples,Consumer Staples,45.2,81.9,36.7
-2026-12-30,CAT,CATERPILLAR INC.,Industrials,Industrials,8.8,39.5,30.7
-2026-12-30,CB,CHUBB LTD,Financials,Financials,-41.3,22.4,63.7
-2026-12-30,CBOE,"CBOE GLOBAL MARKETS, INC.",Financials,Financials,1.0,55.4,54.4
-2026-12-30,CBRE,"CBRE GROUP, INC.",Real Estate,Real Estate,-25.1,50.2,75.3
-2026-12-30,CCI,CROWN CASTLE INC.,Real Estate,Real Estate,53.6,88.3,34.7
-2026-12-30,CCJ,CAMECO ,,MR Discretion,27.1,52.2,25.1
-2026-12-30,CCL,CARNIVAL CORP,Consumer Discretionary,Consumer Discretionary,5.8,46.2,40.4
-2026-12-30,CDNS,"CADENCE DESIGN SYSTEMS, INC.",Information Technology,Information Technology,-13.6,24.2,37.8
-2026-12-30,CDW,CDW ,Information Technology,Information Technology,12.6,82.7,70.1
-2026-12-30,CEG,CONSTELLATION ENERGY,Utilities,Utilities,47.7,78.8,31.1
-2026-12-30,CF,"CF INDUSTRIES HOLDINGS, INC.",Materials,Materials,-18.2,12.1,30.3
-2026-12-30,CFG,"CITIZENS FINANCIAL GROUP, INC.",Financials,Financials,-31.9,2.8,34.7
-2026-12-30,CHD,"CHURCH & DWIGHT CO., INC.",Consumer Staples,Consumer Staples,-53.2,12.5,65.7
-2026-12-30,CHRW,"C.H. ROBINSON WORLDWIDE, INC.",Industrials,Industrials,-41.0,47.2,88.2
-2026-12-30,CHTR,"CHARTER COMMUNICATIONS, INC.",Communication Services,Communication Services,-13.1,85.1,98.2
-2026-12-30,CI,THE CIGNA GROUP,Health Care,Health Care,31.7,37.1,5.4
-2026-12-30,CIEN,CIENA CORPORATION,Information Technology,Information Technology,-2.7,27.6,30.3
-2026-12-30,CINF,CINCINNATI FINANCIAL ,Financials,Financials,-62.1,19.2,81.3
-2026-12-30,CL,COLGATE-PALMOLIVE COMPANY,Consumer Staples,Consumer Staples,-43.3,19.6,62.9
-2026-12-30,CLX,THE CLOROX COMPANY,Consumer Staples,Consumer Staples,-71.0,25.2,96.2
-2026-12-30,CMBT,CMB.TECH NV,,MR Discretion,43.7,76.0,32.3
-2026-12-30,CMCSA,COMCAST ,Communication Services,Communication Services,-13.2,67.3,80.5
-2026-12-30,CME,CME GROUP INC.,Financials,Financials,-14.3,51.0,65.3
-2026-12-30,CMG,"CHIPOTLE MEXICAN GRILL, INC.",Consumer Discretionary,Consumer Discretionary,-48.3,41.9,90.2
-2026-12-30,CMI,CUMMINS INC.,Industrials,Industrials,24.7,47.8,23.1
-2026-12-30,CMRE,COSTAMARE INC.,,MR Discretion,95.6,98.6,3.0
-2026-12-30,CMS,CMS ENERGY ,Utilities,Utilities,-18.5,41.9,60.4
-2026-12-30,CNC,CENTENE ,Health Care,Health Care,10.6,39.5,28.9
-2026-12-30,CNP,"CENTERPOINT ENERGY, INC.",Utilities,Utilities,11.0,31.7,20.7
-2026-12-30,CNR,"CORE NATURAL RESOURCES, INC.",,MR Discretion,24.9,65.3,40.4
-2026-12-30,COF,CAPITAL ONE FINANCIAL ,Financials,Financials,8.3,11.7,3.4
-2026-12-30,COHR,COHERENT CORP.,Information Technology,Information Technology,-28.8,23.6,52.4
-2026-12-30,COIN,"COINBASE GLOBAL, INC.",Financials,Financials,29.3,39.1,9.8
-2026-12-30,COMT,ISHARES:GSCI COMM DYN RS,,Commodities,4.7,12.1,7.4
-2026-12-30,COO,"THE COOPER COMPANIES, INC.",Health Care,Health Care,-0.2,52.6,52.8
-2026-12-30,COP,CONOCOPHILLIPS,Energy,Energy,31.7,35.9,4.2
-2026-12-30,COR,"CENCORA, INC.",Health Care,Health Care,22.8,88.7,65.9
-2026-12-30,CORN,TEUCRIUM:CORN,,Commodities,-16.8,31.2,48.0
-2026-12-30,COST,COSTCO WHOLESALE ,Consumer Staples,Consumer Staples,-52.1,25.6,77.7
-2026-12-30,CPAY,"FLEETCOR TECHNOLOGIES, INC.",Financials,Financials,-25.6,56.9,82.5
-2026-12-30,CPER,UNITED STATES COPPER IDX,,Commodities,31.7,33.5,1.8
-2026-12-30,CPRT,"COPART, INC.",Industrials,Industrials,11.2,88.3,77.1
-2026-12-30,CPT,CAMDEN PROPERTY TRUST,Real Estate,Real Estate,29.0,61.3,32.3
-2026-12-30,CRESY,CRESUD INC.,,MR Discretion,31.9,46.6,14.7
-2026-12-30,CRH,CRH PUBLIC LIMITED COMPANY,Materials,Materials,-47.3,24.4,71.7
-2026-12-30,CRL,CHARLES RIVER LABORATORIES,Health Care,Health Care,20.3,47.8,27.5
-2026-12-30,CRM,"SALESFORCE, INC.",Information Technology,Information Technology,-15.3,0.2,15.5
-2026-12-30,CRWD,"CROWDSTRIKE HOLDINGS, INC.",Information Technology,Information Technology,38.3,72.4,34.1
-2026-12-30,CSCO,"CISCO SYSTEMS, INC.",Information Technology,Information Technology,69.9,98.2,28.3
-2026-12-30,CSGP,"COSTAR GROUP, INC.",Real Estate,Real Estate,-34.1,57.3,91.4
-2026-12-30,CSX,CSX ,Industrials,Industrials,-14.2,13.3,27.5
-2026-12-30,CTAS,CINTAS ,Industrials,Industrials,-2.7,59.3,62.0
-2026-12-30,CTSH,COGNIZANT TECHNOLOGY SOLUTIONS ,Information Technology,Information Technology,-5.3,42.7,48.0
-2026-12-30,CTVA,"CORTEVA, INC.",Materials,Materials,9.5,14.5,5.0
-2026-12-30,CVNA,CARVANA CO.,Consumer Discretionary,Consumer Discretionary,19.6,81.2,61.6
-2026-12-30,CVS,CVS HEALTH ,Health Care,Health Care,12.2,38.1,25.9
-2026-12-30,CVX,CHEVRON ,Energy,Energy,32.1,36.7,4.6
-2026-12-30,D,"DOMINION ENERGY, INC.",Utilities,Utilities,-34.0,24.0,58.0
-2026-12-30,DAL,"DELTA AIR LINES, INC.",Industrials,Industrials,0.0,50.2,50.2
-2026-12-30,DASH,"DOORDASH, INC.",Consumer Discretionary,Consumer Discretionary,20.1,65.3,45.2
-2026-12-30,DBA,INVESCO DB MS AGRI,,Commodities,-21.0,10.1,31.1
-2026-12-30,DBB,INVESCO DB MS BMTL,,Commodities,2.4,5.4,3.0
-2026-12-30,DBC,INVESCO DB CM IDX,,Commodities,6.3,10.5,4.2
-2026-12-30,DD,"DUPONT DE NEMOURS, INC.",Materials,Materials,-47.9,22.2,70.1
-2026-12-30,DDOG,"DATADOG, INC.",Information Technology,Information Technology,46.6,64.9,18.3
-2026-12-30,DE,DEERE & COMPANY,Industrials,Industrials,-11.4,16.5,27.9
-2026-12-30,DECK,DECKERS OUTDOOR ,Consumer Discretionary,Consumer Discretionary,-33.2,22.0,55.2
-2026-12-30,DELL,DELL TECHNOLOGIES INC.,Information Technology,Information Technology,17.0,37.5,20.5
-2026-12-30,DG,DOLLAR GENERAL ,Consumer Staples,Consumer Staples,25.4,75.6,50.2
-2026-12-30,DGX,QUEST DIAGNOSTICS INC.,Health Care,Health Care,-6.0,56.0,62.0
-2026-12-30,DHI,"D.R. HORTON, INC.",Consumer Discretionary,Consumer Discretionary,-60.7,4.2,64.9
-2026-12-30,DHR,DANAHER ,Health Care,Health Care,43.3,76.8,33.5
-2026-12-30,DHT,"DHT HOLDINGS, INC.",,MR Discretion,55.9,72.2,16.3
-2026-12-30,DIA,SPDR DOW JONES INDUS AVG,,Sector & Style ETFs,0.9,26.4,25.5
-2026-12-30,DIS,THE WALT DISNEY COMPANY,Communication Services,Communication Services,-38.1,60.5,98.6
-2026-12-30,DJI,DOW JONES INDUSTRIAL AVG INDEX,,Indices,1.9,27.0,25.1
-2026-12-30,DLR,"DIGITAL REALTY TRUST, INC.",Real Estate,Real Estate,39.2,51.0,11.8
-2026-12-30,DLTR,"DOLLAR TREE, INC.",Consumer Staples,Consumer Staples,3.9,57.9,54.0
-2026-12-30,DOC,"HEALTHDOC PROPERTIES, INC.",Real Estate,Real Estate,-34.0,55.0,89.0
-2026-12-30,DOV,DOVER ,Industrials,Industrials,-25.3,14.3,39.6
-2026-12-30,DOW,DOW INC.,Materials,Materials,6.3,17.3,11.0
-2026-12-30,DPZ,"DOMINO'S PIZZA, INC.",Consumer Discretionary,Consumer Discretionary,0.0,93.8,93.8
-2026-12-30,DRI,"DARDEN RESTAURANTS, INC.",Consumer Discretionary,Consumer Discretionary,-35.7,47.6,83.3
-2026-12-30,DTE,DTE ENERGY COMPANY,Utilities,Utilities,-25.3,31.9,57.2
-2026-12-30,DUK,DUKE ENERGY ,Utilities,Utilities,-42.9,27.2,70.1
-2026-12-30,DVA,DAVITA INC.,Health Care,Health Care,38.3,53.8,15.5
-2026-12-30,DVN,DEVON ENERGY ,Energy,Energy,34.5,39.1,4.6
-2026-12-30,DXCM,"DEXCOM, INC.",Health Care,Health Care,-3.6,45.8,49.4
-2026-12-30,DXY,US DOLLAR INDEX,USD,Indices,-13.0,77.2,90.2
-2026-12-30,EBAY,EBAY INC.,Consumer Discretionary,Consumer Discretionary,3.5,6.5,3.0
-2026-12-30,EC,ECOPETROL SA,,MR Discretion,6.7,8.9,2.2
-2026-12-30,ECH,ISHARES:MSCI CHILE,,Foreign,-18.3,40.5,58.8
-2026-12-30,ECHO,ECHOSTAR CORPORATION,Communication Services,Communication Services,45.3,77.2,31.9
-2026-12-30,ECL,ECOLAB INC.,Materials,Materials,-20.8,29.2,50.0
-2026-12-30,ED,"CONSOLIDATED EDISON, INC.",Utilities,Utilities,-23.3,32.3,55.6
-2026-12-30,EDEN,ISHARES:MSCI DENMARK,,Foreign,0.4,37.5,37.1
-2026-12-30,EDV,VANGUARD EXT DUR T;ETF,Bonds,Bonds,-32.6,36.3,68.9
-2026-12-30,EFNL,ISHARES:MSCI FINLAND,,Foreign,6.4,33.9,27.5
-2026-12-30,EFX,EQUIFAX INC.,Industrials,Industrials,2.3,41.1,38.8
-2026-12-30,EG,"EVEREST GROUP, LTD.",Financials,Financials,-46.3,15.3,61.6
-2026-12-30,EIDO,ISHARES:MSCI INDONESIA,,Foreign,-76.2,19.2,95.4
-2026-12-30,EIRL,ISHARES:MSCI IRELAND,,Foreign,-8.6,18.1,26.7
-2026-12-30,EIS,ISHARES:MSCI ISRAEL,,Foreign,10.4,39.5,29.1
-2026-12-30,EIX,EDISON INTERNATIONAL,Utilities,Utilities,-25.5,50.2,75.7
-2026-12-30,EL,THE ESTEE LAUDER COMPANIES INC.,Consumer Staples,Consumer Staples,-45.4,5.0,50.4
-2026-12-30,ELV,"ELEVANCE HEALTH, INC.",Health Care,Health Care,46.2,60.9,14.7
-2026-12-30,EME,"EMCOR GROUP, INC.",Industrials,Industrials,11.0,52.2,41.2
-2026-12-30,EMR,EMERSON ELECTRIC CO.,Industrials,Industrials,-9.5,21.6,31.1
-2026-12-30,ENZL,ISHARES:MSCI NEW ZLND,,Foreign,41.5,68.8,27.3
-2026-12-30,EOG,"EOG RESOURCES, INC.",Energy,Energy,21.0,28.0,7.0
-2026-12-30,EPAM,"EPAM SYSTEMS, INC.",Information Technology,Information Technology,-22.3,46.2,68.5
-2026-12-30,EPHE,ISHARES:MSCI PHILIPPINES,,Foreign,25.4,62.1,36.7
-2026-12-30,EPOL,ISHARES:MSCI POLAND,,Foreign,9.3,23.2,13.9
-2026-12-30,EPU,ISHARES:MSCI PERU,,Foreign,-11.0,14.5,25.5
-2026-12-30,EQIX,"EQUINIX, INC.",Real Estate,Real Estate,40.6,68.1,27.5
-2026-12-30,EQT,EQT ,Energy,Energy,-22.6,14.1,36.7
-2026-12-30,ERIE,ERIE INDEMNITY COMPANY,Financials,Financials,-60.8,16.5,77.3
-2026-12-30,ES,EVERSOURCE ENERGY,Utilities,Utilities,-65.2,16.9,82.1
-2026-12-30,ES=F,E-MINI S&P 500 FUTURES,,Futures,20.7,45.4,24.7
-2026-12-30,ESS,"ESSEX PROPERTY TRUST, INC.",Real Estate,Real Estate,-32.5,58.5,91.0
-2026-12-30,ETN,EATON  PUBLIC LIMITED COMPANY,Industrials,Industrials,1.6,31.5,29.9
-2026-12-30,ETR,ENTERGY ,Utilities,Utilities,-9.1,25.6,34.7
-2026-12-30,EVRG,"EVERGY, INC.",Utilities,Utilities,-45.9,9.7,55.6
-2026-12-30,EW,EDWARDS LIFESCIENCES ,Health Care,Health Care,-49.9,43.5,93.4
-2026-12-30,EWA,ISHARES:MSCI AUSTRALIA,,Foreign,3.9,14.9,11.0
-2026-12-30,EWC,ISHARES:MSCI CANADA,,Foreign,19.2,32.7,13.5
-2026-12-30,EWD,ISHARES:MSCI SWEDEN,,Foreign,2.8,35.1,32.3
-2026-12-30,EWG,ISHARES:MSCI GERMANY,,Foreign,26.3,53.0,26.7
-2026-12-30,EWH,ISHARES:MSCI HONG KONG,,Foreign,-6.1,34.7,40.8
-2026-12-30,EWI,ISHARES:MSCI ITALY,,Foreign,-0.4,33.5,33.9
-2026-12-30,EWJ,ISHARES:MSCI JAPAN,,Foreign,4.1,29.6,25.5
-2026-12-30,EWK,ISHARES:MSCI BELGIUM,,Foreign,0.3,41.1,40.8
-2026-12-30,EWL,ISHARES:MSCI SWITZERLAND,,Foreign,3.3,28.4,25.1
-2026-12-30,EWM,ISHARES:MSCI MALAYSIA,,Foreign,-25.1,14.1,39.2
-2026-12-30,EWN,ISHARES:MSCI NETHERLANDS,,Foreign,26.9,46.6,19.7
-2026-12-30,EWO,ISHARES:MSCI AUSTRIA,,Foreign,4.5,27.2,22.7
-2026-12-30,EWP,ISHARES:MSCI SPAIN,,Foreign,-20.8,21.2,42.0
-2026-12-30,EWQ,ISHARES:MSCI FRANCE,,Foreign,-7.3,37.1,44.4
-2026-12-30,EWS,ISHARES:MSCI SINGAPORE,,Foreign,3.9,14.9,11.0
-2026-12-30,EWT,ISHARES:MSCI TAIWAN,,Foreign,-17.7,3.8,21.5
-2026-12-30,EWU,ISHARES:MSCI UK,,Foreign,0.5,24.4,23.9
-2026-12-30,EWW,ISHARES:MSCI MEXICO,,Foreign,-8.3,21.2,29.5
-2026-12-30,EWY,ISHARES:MSCI S KOREA,,Foreign,-21.0,11.3,32.3
-2026-12-30,EWZ,ISHARES:MSCI BRAZIL,,Foreign,-38.1,15.9,54.0
-2026-12-30,EXC,EXELON ,Utilities,Utilities,-37.9,12.9,50.8
-2026-12-30,EXE,EXPAND ENERGY ,Energy,Energy,-8.1,31.9,40.0
-2026-12-30,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON,Industrials,Industrials,-0.3,24.8,25.1
-2026-12-30,EXPE,"EXPEDIA GROUP, INC.",Consumer Discretionary,Consumer Discretionary,0.1,27.6,27.5
-2026-12-30,EXR,EXTRA SPACE STORAGE INC.,Real Estate,Real Estate,-47.4,32.3,79.7
-2026-12-30,F,FORD MOTOR COMPANY,Consumer Discretionary,Consumer Discretionary,5.0,55.0,50.0
-2026-12-30,FANG,"DIAMONDBACK ENERGY, INC.",Energy,Energy,13.5,16.1,2.6
-2026-12-30,FAST,FASTENAL COMPANY,Industrials,Industrials,-34.9,10.9,45.8
-2026-12-30,FCX,FREEPORT-MCMORAN INC.,Materials,Materials,18.4,31.9,13.5
-2026-12-30,FDS,FACTSET RESEARCH SYSTEMS INC.,Financials,Financials,0.9,26.8,25.9
-2026-12-30,FDX,FEDEX ,Industrials,Industrials,-13.5,23.6,37.1
-2026-12-30,FE,FIRSTENERGY CORP.,Utilities,Utilities,-26.0,22.4,48.4
-2026-12-30,FERG,FERGUSON ENTERPRISES INC.,Industrials,Industrials,-36.8,23.6,60.4
-2026-12-30,FFIV,"F5, INC.",Information Technology,Information Technology,72.4,91.1,18.7
-2026-12-30,FICO,FAIR ISAAC ,Information Technology,Information Technology,-43.7,21.2,64.9
-2026-12-30,FIS,FIDELITY NATIONAL INFORMATION SERVICES,Financials,Financials,6.4,33.5,27.1
-2026-12-30,FISV,"FISERV, INC.",Financials,Financials,-78.7,3.0,81.7
-2026-12-30,FITB,FIFTH THIRD BANCORP,Financials,Financials,-18.2,8.5,26.7
-2026-12-30,FIX,"COMFORT SYSTEMS USA, INC.",Industrials,Industrials,-2.3,30.8,33.1
-2026-12-30,FLEX,FLEX LTD.,Information Technology,Information Technology,33.8,64.5,30.7
-2026-12-30,FOXA,FOX ,Communication Services,Communication Services,24.2,81.2,57.0
-2026-12-30,FRO,FRONTLINE PLC,,MR Discretion,43.2,50.6,7.4
-2026-12-30,FRT,FEDERAL REALTY INVESTMENT TRUST,Real Estate,Real Estate,-30.0,21.2,51.2
-2026-12-30,FSLR,"FIRST SOLAR, INC.",Information Technology,Information Technology,21.1,44.6,23.5
-2026-12-30,FTI,TECHNIPFMC PLC,,MR Discretion,35.3,41.1,5.8
-2026-12-30,FTNT,"FORTINET, INC.",Information Technology,Information Technology,35.6,94.6,59.0
-2026-12-30,FTV,FORTIVE ,Industrials,Industrials,-38.7,13.7,52.4
-2026-12-30,FVX,5 YR TSY YLD NDX,Yields,Yields,-12.3,24.8,37.1
-2026-12-30,FXA,INVESCO:AU DOLLAR,,Currencies,25.4,26.4,1.0
-2026-12-30,FXB,INVESCO:GBP STERLING,,Currencies,10.3,15.3,5.0
-2026-12-30,FXC,INVESCO:CANADIAN DOLLAR,,Currencies,14.4,34.7,20.3
-2026-12-30,FXE,INVESCO:EURO,,Currencies,13.3,28.0,14.7
-2026-12-30,FXY,INVESCO:JAPANESE YEN,,Currencies,-1.1,24.8,25.9
-2026-12-30,GD,GENERAL DYNAMICS ,Industrials,Industrials,43.3,72.4,29.1
-2026-12-30,GDDY,GODADDY INC.,Information Technology,Information Technology,49.9,71.4,21.5
-2026-12-30,GDX,VANECK:GOLD MINERS,,Commodities,-23.6,30.8,54.4
-2026-12-30,GDXJ,VANECK:JR GOLD MINERS,,Commodities,-14.5,34.7,49.2
-2026-12-30,GE,GENERAL ELECTRIC COMPANY,Industrials,Industrials,-14.0,61.3,75.3
-2026-12-30,GEHC,GE HEALTHCARE TECHNOLOGIES INC.,Health Care,Health Care,-52.5,24.4,76.9
-2026-12-30,GEN,GEN DIGITAL INC.,Information Technology,Information Technology,38.3,89.5,51.2
-2026-12-30,GEOS,GEOSPACE TECHNOLOGIES ,,MR Discretion,44.6,57.3,12.7
-2026-12-30,GEV,GE VERNOVA INC.,Industrials,Industrials,21.5,47.8,26.3
-2026-12-30,GGB,GERDAU SA,,MR Discretion,-24.4,23.6,48.0
-2026-12-30,GILD,"GILEAD SCIENCES, INC.",Health Care,Health Care,-35.1,16.1,51.2
-2026-12-30,GIS,"GENERAL MILLS, INC.",Consumer Staples,Consumer Staples,-43.9,16.9,60.8
-2026-12-30,GL,GLOBE LIFE INC.,Financials,Financials,-18.0,9.7,27.7
-2026-12-30,GLATF,GLOBAL ATOMIC ,,MR Discretion,-64.3,0.6,64.9
-2026-12-30,GLD,SPDR GOLD,Gold,Commodities,19.5,50.2,30.7
-2026-12-30,GLW,CORNING INC.,Information Technology,Information Technology,-10.6,15.7,26.3
-2026-12-30,GM,GENERAL MOTORS COMPANY,Consumer Discretionary,Consumer Discretionary,40.7,74.6,33.9
-2026-12-30,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,77.4,81.2,3.8
-2026-12-30,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,-14.7,51.8,66.5
-2026-12-30,GOOGL,ALPHABET INC.,Communication Services,Communication Services,-40.7,30.2,70.9
-2026-12-30,GPC,GENUINE PARTS COMPANY,Consumer Discretionary,Consumer Discretionary,-26.1,31.9,58.0
-2026-12-30,GPN,GLOBAL PAYMENTS INC.,Financials,Financials,-23.9,18.5,42.4
-2026-12-30,GREK,GLBL X MSCI GREECE,,Foreign,-13.8,9.7,23.5
-2026-12-30,GRMN,GARMIN LTD,Consumer Discretionary,Consumer Discretionary,-39.7,24.8,64.5
-2026-12-30,GS,"THE GOLDMAN SACHS GROUP, INC.",Financials,Financials,-5.9,21.2,27.1
-2026-12-30,GWW,"W.W. GRAINGER, INC.",Industrials,Industrials,-19.4,25.6,45.0
-2026-12-30,HAL,HALLIBURTON COMPANY,Energy,Energy,17.0,31.3,14.3
-2026-12-30,HAS,"HASBRO, INC.",Consumer Discretionary,Consumer Discretionary,7.3,30.4,23.1
-2026-12-30,HBAN,HUNTINGTON BANCSHARES INC.,Financials,Financials,-5.9,21.2,27.1
-2026-12-30,HCA,"HCA HEALTHCARE, INC.",Health Care,Health Care,39.0,94.2,55.2
-2026-12-30,HD,"THE HOME DEPOT, INC.",Consumer Discretionary,Consumer Discretionary,-68.8,7.3,76.1
-2026-12-30,HIG,THE HARTFORD FINANCIAL SERVICES GROUP,Financials,Financials,-46.9,24.8,71.7
-2026-12-30,HII,"HUNTINGTON INGALLS INDUSTRIES, INC.",Industrials,Industrials,36.0,81.2,45.2
-2026-12-30,HLT,HILTON WORLDWIDE HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,-46.5,9.5,56.0
-2026-12-30,HON,HONEYWELL INTERNATIONAL INC.,Industrials,Industrials,-20.9,39.5,60.4
-2026-12-30,HOOD,"ROBINHOOD MARKETS, INC.",Financials,Financials,25.5,53.8,28.3
-2026-12-30,HOS,"HORNBECK OFFSHORE SERVICES, INC",,MR Discretion,14.2,34.1,19.9
-2026-12-30,HPE,HEWLETT PACKARD ENTERPRISE COMPANY,Information Technology,Information Technology,31.1,50.2,19.1
-2026-12-30,HPQ,HP INC.,Information Technology,Information Technology,-1.5,60.9,62.4
-2026-12-30,HRL,HORMEL FOODS ,Consumer Staples,Consumer Staples,-43.1,22.0,65.1
-2026-12-30,HSIC,"HENRY SCHEIN, INC.",Health Care,Health Care,7.0,49.8,42.8
-2026-12-30,HST,"HOST HOTELS & RESORTS, INC.",Real Estate,Real Estate,-24.5,5.4,29.9
-2026-12-30,HSY,THE HERSHEY COMPANY,Consumer Staples,Consumer Staples,-25.1,54.2,79.3
-2026-12-30,HUBB,HUBBELL INC.,Industrials,Industrials,-17.3,41.1,58.4
-2026-12-30,HUM,HUMANA INC.,Health Care,Health Care,30.2,64.9,34.7
-2026-12-30,HWM,HOWMET AEROSPACE INC.,Industrials,Industrials,7.0,83.1,76.1
-2026-12-30,HYD,VANECK:HIGH YIELD MUNI,,Bonds,-10.8,28.0,38.8
-2026-12-30,HYG,ISHARES:IBOXX $HY CORP,Bonds,Bonds,28.1,54.8,26.7
-2026-12-30,IBKR,"INTERACTIVE BROKERS GROUP, INC.",Financials,Financials,11.3,67.7,56.4
-2026-12-30,IBM,INTERNATIONAL BUSINESS MACHINES ,Information Technology,Information Technology,60.8,90.7,29.9
-2026-12-30,ICE,"INTERCONTINENTAL EXCHANGE, INC.",Financials,Financials,-14.3,50.0,64.3
-2026-12-30,ICL,ICL GROUP LTD,,MR Discretion,9.0,49.4,40.4
-2026-12-30,IDXX,"IDEXX LABORATORIES, INC.",Health Care,Health Care,-17.2,77.8,95.0
-2026-12-30,IEF,ISHARES:7-10 TRS BD ETF,Bonds,Bonds,1.6,68.5,66.9
-2026-12-30,IEX,IDEX ,Industrials,Industrials,-9.8,15.3,25.1
-2026-12-30,IFF,INTERNATIONAL FLAVORS & FRAGRANCES INC.,Materials,Materials,-0.9,8.9,9.8
-2026-12-30,INCY,INCYTE ,Health Care,Health Care,-18.4,23.6,42.0
-2026-12-30,INDA,ISHARES:MSCI INDIA,,Foreign,-85.9,12.3,98.2
-2026-12-30,INTC,INTEL ,Information Technology,Information Technology,-9.9,24.4,34.3
-2026-12-30,INTU,INTUIT INC.,Information Technology,Information Technology,43.8,63.7,19.9
-2026-12-30,INVH,INVITATION HOMES INC.,Real Estate,Real Estate,-48.5,30.8,79.3
-2026-12-30,IP,INTERNATIONAL PAPER COMPANY,Materials,Materials,-0.8,31.9,32.7
-2026-12-30,IQV,IQVIA HOLDINGS INC,Health Care,Health Care,71.6,86.3,14.7
-2026-12-30,IR,INGERSOLL RAND INC.,Industrials,Industrials,-36.9,28.4,65.3
-2026-12-30,IRM,IRON MOUNTAIN INC.,Real Estate,Real Estate,61.3,77.6,16.3
-2026-12-30,ISRG,"INTUITIVE SURGICAL, INC.",Health Care,Health Care,16.0,76.8,60.8
-2026-12-30,IT,"GARTNER, INC.",Information Technology,Information Technology,39.2,51.0,11.8
-2026-12-30,ITW,ILLINOIS TOOL WORKS INC.,Industrials,Industrials,-22.8,27.6,50.4
-2026-12-30,IVZ,INVESCO LTD.,Financials,Financials,-39.9,15.3,55.2
-2026-12-30,IWD,ISHARES:RUSS 1000 VL ETF,,Sector & Style ETFs,0.1,22.8,22.7
-2026-12-30,IWF,ISHARES:RUSS 1000 GR ETF,,Sector & Style ETFs,16.6,55.4,38.8
-2026-12-30,IWM,ISHARES:RUSS 2000 ETF,,Sector & Style ETFs,-16.2,17.3,33.5
-2026-12-30,J,JACOBS SOLUTIONS INC.,Industrials,Industrials,-6.3,18.8,25.1
-2026-12-30,JBHT,"J. B. HUNT TRANSPORT SERVICES, INC.",Industrials,Industrials,-44.3,12.9,57.2
-2026-12-30,JBL,JABIL INC.,Information Technology,Information Technology,46.1,70.0,23.9
-2026-12-30,JCI,JOHNSON CONTROLS INTERNATIONAL PLC,Industrials,Industrials,13.6,41.5,27.9
-2026-12-30,JKHY,"JACK HENRY & ASSOCIATES, INC.",Financials,Financials,-44.9,24.4,69.3
-2026-12-30,JMKE,JERSEY MIKE'S SUBS INC.,,MR Discretion,10.2,65.5,55.3
-2026-12-30,JNJ,JOHNSON & JOHNSON,Health Care,Health Care,-10.3,19.8,30.1
-2026-12-30,JNK,SPDR BBG HIGH YIELD BD,,Bonds,29.0,57.3,28.3
-2026-12-30,JPM,JPMORGAN CHASE & CO.,Financials,Financials,-9.5,20.8,30.3
-2026-12-30,KDP,KEURIG DR PEPPER INC.,Consumer Staples,Consumer Staples,-3.5,22.8,26.3
-2026-12-30,KEY,KEYCORP,Financials,Financials,-27.5,3.8,31.3
-2026-12-30,KEYS,"KEYSIGHT TECHNOLOGIES, INC.",Information Technology,Information Technology,9.6,38.3,28.7
-2026-12-30,KHC,THE KRAFT HEINZ COMPANY,Consumer Staples,Consumer Staples,-37.7,31.2,68.9
-2026-12-30,KIM,KIMCO REALTY .,Real Estate,Real Estate,-34.5,30.4,64.9
-2026-12-30,KKR,KKR & CO. INC.,Financials,Financials,-17.7,39.9,57.6
-2026-12-30,KLAC,KLA ,Information Technology,Information Technology,-11.5,19.2,30.7
-2026-12-30,KMB,KIMBERLY-CLARK ,Consumer Staples,Consumer Staples,-41.1,10.1,51.2
-2026-12-30,KMI,"KINDER MORGAN, INC.",Energy,Energy,44.2,62.1,17.9
-2026-12-30,KO,THE COCA-COLA COMPANY,Consumer Staples,Consumer Staples,-17.3,32.7,50.0
-2026-12-30,KR,THE KROGER CO.,Consumer Staples,Consumer Staples,11.9,64.5,52.6
-2026-12-30,L,LOEWS ,Financials,Financials,-9.6,28.0,37.6
-2026-12-30,LDOS,"LEIDOS HOLDINGS, INC.",Industrials,Industrials,45.5,83.5,38.0
-2026-12-30,LEN,LENNAR ,Consumer Discretionary,Consumer Discretionary,-37.4,1.4,38.8
-2026-12-30,LH,LABORATORY  OF AMERICA HOLDINGS,Health Care,Health Care,1.4,52.6,51.2
-2026-12-30,LHX,"L3HARRIS TECHNOLOGIES, INC.",Industrials,Industrials,32.0,73.2,41.2
-2026-12-30,LII,LENNOX INTERNATIONAL INC.,Industrials,Industrials,5.1,64.7,59.6
-2026-12-30,LIN,LINDE PUBLIC LIMITED COMPANY,Materials,Materials,-42.3,14.5,56.8
-2026-12-30,LITE,LUMENTUM HOLDINGS INC.,Information Technology,Information Technology,50.7,59.3,8.6
-2026-12-30,LLY,ELI LILLY AND COMPANY,Health Care,Health Care,-9.4,17.7,27.1
-2026-12-30,LMT,LOCKHEED MARTIN ,Industrials,Industrials,30.0,68.8,38.8
-2026-12-30,LNT,ALLIANT ENERGY ,Utilities,Utilities,-32.0,20.0,52.0
-2026-12-30,LOW,"LOWE'S COMPANIES, INC.",Consumer Discretionary,Consumer Discretionary,-69.2,16.9,86.1
-2026-12-30,LQD,ISHARES:IBOXX $IG CORP,Bonds,Bonds,-2.2,53.4,55.6
-2026-12-30,LRCX,LAM RESEARCH ,Information Technology,Information Technology,-5.6,14.5,20.1
-2026-12-30,LULU,LULULEMON ATHLETICA INC.,Consumer Discretionary,Consumer Discretionary,5.4,48.2,42.8
-2026-12-30,LUV,SOUTHWEST AIRLINES CO.,Industrials,Industrials,-31.2,30.0,61.2
-2026-12-30,LVS,LAS VEGAS SANDS CORP.,Consumer Discretionary,Consumer Discretionary,-30.7,53.8,84.5
-2026-12-30,LYB,LYONDELLBASELL INDUSTRIES NV,Materials,Materials,-0.9,10.5,11.4
-2026-12-30,LYV,"LIVE NATION ENTERTAINMENT, INC.",Communication Services,Communication Services,-7.6,50.8,58.4
-2026-12-30,MA,MASTERCARD INC..,Financials,Financials,-1.9,59.7,61.6
-2026-12-30,MAA,"MID-AMERICA APARTMENT COMMUNITIES, INC.",Real Estate,Real Estate,40.7,85.5,44.8
-2026-12-30,MAR,"MARRIOTT INTERNATIONAL, INC.",Consumer Discretionary,Consumer Discretionary,-48.9,11.1,60.0
-2026-12-30,MAS,MASCO ,Industrials,Industrials,-57.9,5.4,63.3
-2026-12-30,MCD,MCDONALD'S ,Consumer Discretionary,Consumer Discretionary,2.2,83.5,81.3
-2026-12-30,MCHI,ISHARES:MSCI CHINA,,Foreign,-3.0,54.2,57.2
-2026-12-30,MCHP,MICROCHIP TECHNOLOGY INC.,Information Technology,Information Technology,37.1,56.2,19.1
-2026-12-30,MCK,MCKESSON ,Health Care,Health Care,2.2,83.1,80.9
-2026-12-30,MCO,MOODY'S ,Financials,Financials,17.5,49.8,32.3
-2026-12-30,MDLZ,"MONDELEZ INTERNATIONAL, INC.",Consumer Staples,Consumer Staples,-52.3,7.7,60.0
-2026-12-30,MDT,MEDTRONIC PUBLIC LIMITED COMPANY,Health Care,Health Care,8.2,49.8,41.6
-2026-12-30,MDY,SPDR S&P MIDCAP 400 ETF,,Sector & Style ETFs,-14.2,18.5,32.7
-2026-12-30,MET,"METLIFE, INC.",Financials,Financials,-26.4,10.3,36.7
-2026-12-30,META,"META PLATFORMS, INC.",Communication Services,Communication Services,23.7,82.7,59.0
-2026-12-30,MGM,MGM RESORTS INTERNATIONAL,Consumer Discretionary,Consumer Discretionary,-66.6,30.8,97.4
-2026-12-30,MKC,"MCCORMICK & COMPANY, INC.",Consumer Staples,Consumer Staples,-29.2,30.8,60.0
-2026-12-30,MLM,"MARTIN MARIETTA MATERIALS, INC.",Materials,Materials,13.7,67.3,53.6
-2026-12-30,MMM,3M COMPANY,Industrials,Industrials,-43.0,32.7,75.7
-2026-12-30,MNST,MONSTER BEVERAGE ,Consumer Staples,Consumer Staples,46.0,53.0,7.0
-2026-12-30,MO,"ALTRIA GROUP, INC.",Consumer Staples,Consumer Staples,29.3,51.6,22.3
-2026-12-30,MOS,THE MOSAIC COMPANY,Materials,Materials,-29.5,48.2,77.7
-2026-12-30,MP,MP MATERIALS CORP,,MR Discretion,20.8,71.6,50.8
-2026-12-30,MPC,MARATHON PETROLEUM ,Energy,Energy,13.8,23.6,9.8
-2026-12-30,MPWR,"MONOLITHIC POWER SYSTEMS, INC.",Information Technology,Information Technology,-14.1,43.1,57.2
-2026-12-30,MRK,"MERCK & CO., INC.",Health Care,Health Care,2.2,16.5,14.3
-2026-12-30,MRNA,"MODERNA, INC.",Health Care,Health Care,9.4,53.4,44.0
-2026-12-30,MRSH,"MARSH & MCLENNAN COMPANIES, INC.",Financials,Financials,-25.6,58.9,84.5
-2026-12-30,MRVL,"MARVELL TECHNOLOGY, INC.",Information Technology,Information Technology,29.9,48.2,18.3
-2026-12-30,MS,MORGAN STANLEY,Financials,Financials,-7.4,17.3,24.7
-2026-12-30,MSCI,MSCI INC.,Financials,Financials,-4.6,50.2,54.8
-2026-12-30,MSFT,MICROSOFT ,Information Technology,Information Technology,17.7,45.8,28.1
-2026-12-30,MSI,"MOTOROLA SOLUTIONS, INC.",Information Technology,Information Technology,-25.6,61.3,86.9
-2026-12-30,MTB,M&T BANK ,Financials,Financials,-23.0,8.1,31.1
-2026-12-30,MTD,METTLER-TOLEDO INTERNATIONAL INC.,Health Care,Health Care,-10.5,39.5,50.0
-2026-12-30,MTUM,ISHARES:MSCI USA MOM FCT,,Sector & Style ETFs,32.3,55.4,23.1
-2026-12-30,MU,"MICRON TECHNOLOGY, INC.",Information Technology,Information Technology,12.5,27.6,15.1
-2026-12-30,MUB,ISHARES:NATL MUNI BOND,,Bonds,-4.2,47.8,52.0
-2026-12-30,NCLH,NORWEGIAN CRUISE LINE HOLDINGS LTD.,Consumer Discretionary,Consumer Discretionary,-15.3,34.7,50.0
-2026-12-30,NDAQ,"NASDAQ, INC.",Financials,Financials,9.7,60.5,50.8
-2026-12-30,NDSN,NORDSON ,Industrials,Industrials,-21.8,13.7,35.5
-2026-12-30,NDX,NASDAQ 100 INDEX,,Indices,19.9,54.2,34.3
-2026-12-30,NEE,"NEXTERA ENERGY, INC.",Utilities,Utilities,-27.2,31.2,58.4
-2026-12-30,NEM,NEWMONT ,Materials,Materials,1.0,49.8,48.8
-2026-12-30,NFLX,"NETFLIX, INC.",Communication Services,Communication Services,3.1,76.8,73.7
-2026-12-30,NI,NISOURCE INC.,Utilities,Utilities,-35.6,20.4,56.0
-2026-12-30,NKE,"NIKE, INC.",Consumer Discretionary,Consumer Discretionary,-9.7,35.1,44.8
-2026-12-30,NOC,NORTHROP GRUMMAN ,Industrials,Industrials,19.6,71.6,52.0
-2026-12-30,NORW,GLBL X MSCI NORWAY ETF,,Foreign,19.8,28.8,9.0
-2026-12-30,NOV,NOV INC.,,MR Discretion,32.7,42.9,10.2
-2026-12-30,NOW,"SERVICENOW, INC.",Information Technology,Information Technology,11.3,30.4,19.1
-2026-12-30,NQ=F,NASDAQ 100 FUTURES,,Futures,26.2,59.3,33.1
-2026-12-30,NRG,"NRG ENERGY, INC.",Utilities,Utilities,9.5,80.4,70.9
-2026-12-30,NSC,NORFOLK SOUTHERN ,Industrials,Industrials,24.3,46.2,21.9
-2026-12-30,NTAP,"NETAPP, INC.",Information Technology,Information Technology,52.5,72.0,19.5
-2026-12-30,NTRS,NORTHERN TRUST ,Financials,Financials,-23.8,8.1,31.9
-2026-12-30,NUE,NUCOR ,Materials,Materials,27.1,48.2,21.1
-2026-12-30,NVDA,NVIDIA ,Information Technology,Information Technology,3.1,19.0,15.9
-2026-12-30,NVR,"NVR, INC.",Consumer Discretionary,Consumer Discretionary,-49.8,1.4,51.2
-2026-12-30,NWSA,NEWS CORP.,Communication Services,Communication Services,46.6,61.7,15.1
-2026-12-30,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,-0.5,41.5,42.0
-2026-12-30,O,REALTY INCOME ,Real Estate,Real Estate,-26.5,50.2,76.7
-2026-12-30,ODFL,"OLD DOMINION FREIGHT LINE, INC.",Industrials,Industrials,-33.9,17.3,51.2
-2026-12-30,OEF,ISHARES:S&P 100,,Sector & Style ETFs,11.2,42.7,31.5
-2026-12-30,OKE,"ONEOK, INC.",Energy,Energy,65.8,69.6,3.8
-2026-12-30,OKTA,"OKTA, INC.",Information Technology,Information Technology,34.8,79.6,44.8
-2026-12-30,OMC,OMNICOM GROUP INC.,Communication Services,Communication Services,-50.3,41.1,91.4
-2026-12-30,ON,ON SEMICONDUCTOR ,Information Technology,Information Technology,-2.9,35.9,38.8
-2026-12-30,ORCL,ORACLE ,Information Technology,Information Technology,34.5,68.8,34.3
-2026-12-30,ORLY,"O'REILLY AUTOMOTIVE, INC.",Consumer Discretionary,Consumer Discretionary,-64.0,31.0,95.0
-2026-12-30,OTIS,OTIS WORLDWIDE ,Industrials,Industrials,-70.8,9.3,80.1
-2026-12-30,OXY,OCCIDENTAL PETROLEUM ,Energy,Energy,14.6,21.2,6.6
-2026-12-30,PAM,PAMPA ENERGIA SA,,MR Discretion,74.5,95.2,20.7
-2026-12-30,PANW,"PALO ALTO NETWORKS, INC.",Information Technology,Information Technology,29.1,88.3,59.2
-2026-12-30,PAYX,"PAYCHEX, INC.",Industrials,Industrials,-9.8,48.2,58.0
-2026-12-30,PBR,BRAZILIAN PETROLEUM  - PETROBRAS,,MR Discretion,29.3,33.9,4.6
-2026-12-30,PCAR,PACCAR INC,Industrials,Industrials,-24.9,36.7,61.6
-2026-12-30,PCG,PG&E ,Utilities,Utilities,-45.6,46.6,92.2
-2026-12-30,PEG,PUBLIC SERVICE ENTERPRISE GROUP INC.,Utilities,Utilities,-20.7,43.8,64.5
-2026-12-30,PEP,"PEPSICO, INC.",Consumer Staples,Consumer Staples,-18.9,52.2,71.1
-2026-12-30,PFE,PFIZER INC.,Health Care,Health Care,5.5,17.7,12.2
-2026-12-30,PFF,ISHARES:PREF AND INC SEC,,Bonds,-2.2,43.8,46.0
-2026-12-30,PFG,"PRINCIPAL FINANCIAL GROUP, INC.",Financials,Financials,-11.2,13.5,24.7
-2026-12-30,PG,THE PROCTER & GAMBLE COMPANY,Consumer Staples,Consumer Staples,-35.5,51.8,87.3
-2026-12-30,PGR,THE PROGRESSIVE ,Financials,Financials,28.8,77.6,48.8
-2026-12-30,PH,PARKER-HANNIFIN ,Industrials,Industrials,-13.3,35.5,48.8
-2026-12-30,PHM,"PULTEGROUP, INC.",Consumer Discretionary,Consumer Discretionary,-55.8,5.8,61.6
-2026-12-30,PKG,PACKAGING  OF AMERICA,Materials,Materials,-20.6,6.9,27.5
-2026-12-30,PLD,"PROLOGIS, INC.",Real Estate,Real Estate,21.3,63.7,42.4
-2026-12-30,PLTR,PALANTIR TECHNOLOGIES INC.,Information Technology,Information Technology,59.2,90.7,31.5
-2026-12-30,PM,PHILIP MORRIS INTERNATIONAL INC.,Consumer Staples,Consumer Staples,56.3,56.5,0.2
-2026-12-30,PNC,"THE PNC FINANCIAL SERVICES GROUP, INC.",Financials,Financials,-16.6,14.5,31.1
-2026-12-30,PNR,PENTAIR PUBLIC LIMITED COMPANY,Industrials,Industrials,-61.7,25.2,86.9
-2026-12-30,PNW,PINNACLE WEST CAPITAL ,Utilities,Utilities,-5.9,21.2,27.1
-2026-12-30,PODD,INSULET ,Health Care,Health Care,23.2,76.8,53.6
-2026-12-30,POWA,INVESCO BLOOMBERG PRICING POWER,,Sector & Style ETFs,-24.4,21.2,45.6
-2026-12-30,PPG,"PPG INDUSTRIES, INC.",Materials,Materials,-36.3,12.1,48.4
-2026-12-30,PPL,PPL ,Utilities,Utilities,-23.4,10.5,33.9
-2026-12-30,PPLT,ABRDN:PHYSICAL PLATINUM,,Commodities,55.3,79.2,23.9
-2026-12-30,PRU,"PRUDENTIAL FINANCIAL, INC.",Financials,Financials,-36.7,18.5,55.2
-2026-12-30,PSA,PUBLIC STORAGE.,Real Estate,Real Estate,-31.6,24.0,55.6
-2026-12-30,PSX,PHILLIPS 66,Energy,Energy,36.3,39.7,3.4
-2026-12-30,PTC,PTC INC.,Information Technology,Information Technology,-4.2,54.6,58.8
-2026-12-30,PWR,"QUANTA SERVICES, INC.",Industrials,Industrials,11.0,48.6,37.6
-2026-12-30,PYPL,"PAYPAL HOLDINGS, INC.",Financials,Financials,-38.0,22.4,60.4
-2026-12-30,Q,"QNITY ELECTRONICS, INC.",Information Technology,Information Technology,-23.5,14.5,38.0
-2026-12-30,QAT,ISHARES:MSCI QATAR,,Foreign,-22.6,74.8,97.4
-2026-12-30,QCOM,QUALCOMM INC.,Information Technology,Information Technology,-16.1,47.0,63.1
-2026-12-30,QQQ,INVESCO QQQ TRUST 1,,Sector & Style ETFs,19.1,53.8,34.7
-2026-12-30,QUAL,ISHARES:MSCI USA QF,,Sector & Style ETFs,1.7,25.0,23.3
-2026-12-30,RCL,ROYAL CARIBBEAN CRUISES LTD.,Consumer Discretionary,Consumer Discretionary,-32.4,19.6,52.0
-2026-12-30,RDDT,"REDDIT, INC.",Communication Services,Communication Services,29.5,90.3,60.8
-2026-12-30,REG,REGENCY CENTERS ,Real Estate,Real Estate,-10.0,31.2,41.2
-2026-12-30,REGN,"REGENERON PHARMACEUTICALS, INC.",Health Care,Health Care,21.6,75.6,54.0
-2026-12-30,RF,REGIONS FINANCIAL ,Financials,Financials,-18.6,9.3,27.9
-2026-12-30,RIG,TRANSOCEAN LTD,,MR Discretion,11.5,16.5,5.0
-2026-12-30,RJF,"RAYMOND JAMES FINANCIAL, INC.",Financials,Financials,-54.3,7.3,61.6
-2026-12-30,RKT,ROCKET COMPANIES INC.,Financials,Financials,-41.8,40.3,82.1
-2026-12-30,RL,RALPH LAUREN ,Consumer Discretionary,Consumer Discretionary,-46.3,9.3,55.6
-2026-12-30,RMD,RESMED INC.,Health Care,Health Care,-5.6,60.9,66.5
-2026-12-30,ROK,"ROCKWELL AUTOMATION, INC.",Industrials,Industrials,12.8,38.3,25.5
-2026-12-30,ROL,"ROLLINS, INC.",Industrials,Industrials,-6.1,75.6,81.7
-2026-12-30,ROP,"ROPER TECHNOLOGIES, INC.",Information Technology,Information Technology,-36.8,24.0,60.8
-2026-12-30,ROST,"ROSS STORES, INC.",Consumer Discretionary,Consumer Discretionary,-9.4,10.5,19.9
-2026-12-30,RSG,"REPUBLIC SERVICES, INC.",Industrials,Industrials,-6.0,59.7,65.7
-2026-12-30,RSP,INVESCO S&P500 EWGHT,,Sector & Style ETFs,-3.9,21.2,25.1
-2026-12-30,RTX,RTX ,Industrials,Industrials,31.6,71.2,39.6
-2026-12-30,RUT,RUSSELL 2000 INDEX,,Indices,-13.5,19.2,32.7
-2026-12-30,RVTY,"REVVITY, INC.",Health Care,Health Care,19.5,44.2,24.7
-2026-12-30,SBAC,SBA COMMUNICATIONS ,Real Estate,Real Estate,38.0,75.6,37.6
-2026-12-30,SBLK,STAR BULK CARRIERS CORP.,,MR Discretion,33.4,68.5,35.1
-2026-12-30,SBUX,STARBUCKS ,Consumer Discretionary,Consumer Discretionary,-35.2,26.0,61.2
-2026-12-30,SCHP,SCHWAB STR:US TIPS,,Bonds,15.9,47.4,31.5
-2026-12-30,SCHW,THE CHARLES SCHWAB ,Financials,Financials,-25.9,51.4,77.3
-2026-12-30,SD,"SANDRIDGE ENERGY, INC.",,MR Discretion,13.5,16.5,3.0
-2026-12-30,SDY,SPDR S&P DIVIDEND,,Sector & Style ETFs,-20.8,20.0,40.8
-2026-12-30,SHW,THE SHERWIN-WILLIAMS COMPANY,Materials,Materials,-50.9,22.4,73.3
-2026-12-30,SHY,ISHARES:1-3 TRS BD ETF,Bonds,Bonds,21.0,72.4,51.4
-2026-12-30,SILJ,ETFMG PRIME JR SILVR MNR,,Commodities,-26.2,19.6,45.8
-2026-12-30,SJM,THE J. M. SMUCKER COMPANY,Consumer Staples,Consumer Staples,-6.7,28.8,35.5
-2026-12-30,SKYD,PARAMOUNT SKYDANCE ,Communication Services,Communication Services,62.0,86.3,24.3
-2026-12-30,SLB,SCHLUMBERGER N.V.,Energy,Energy,11.7,28.8,17.1
-2026-12-30,SLV,ISHARES:SILVER TRUST,,Commodities,13.6,40.3,26.7
-2026-12-30,SM,SM ENERGY COMPANY,,MR Discretion,28.2,30.8,2.6
-2026-12-30,SMCI,"SUPER MICRO COMPUTER, INC.",Information Technology,Information Technology,40.3,53.0,12.7
-2026-12-30,SMH,VANECK:SEMICONDUCTOR,,Sector & Style ETFs,8.9,28.8,19.9
-2026-12-30,SN,SHARKNINJA INC.,Consumer Discretionary,Consumer Discretionary,-32.8,26.0,58.8
-2026-12-30,SNA,SNAP-ON INC.,Industrials,Industrials,-20.0,26.0,46.0
-2026-12-30,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,12.9,26.0,13.1
-2026-12-30,SNPS,"SYNOPSYS, INC.",Information Technology,Information Technology,12.4,43.1,30.7
-2026-12-30,SO,THE SOUTHERN COMPANY,Utilities,Utilities,-23.3,33.9,57.2
-2026-12-30,SOLV,SOLVENTUM ,Health Care,Health Care,8.9,74.2,65.3
-2026-12-30,SOYB,TEUCRIUM:SOYBEAN,,Commodities,-18.1,31.9,50.0
-2026-12-30,SPCX,SPACE EXPLORATION TECH CORP.,,MR Discretion,32.2,87.8,55.6
-2026-12-30,SPG,"SIMON PROPERTY GROUP, INC.",Real Estate,Real Estate,-63.2,17.3,80.5
-2026-12-30,SPGI,S&P GLOBAL INC.,Financials,Financials,20.7,61.9,41.2
-2026-12-30,SPHB,INVESCO S&P500 HI BE,,Sector & Style ETFs,8.0,35.9,27.9
-2026-12-30,SPLV,INVESCO S&P500 LOWVL,,Sector & Style ETFs,-32.0,24.0,56.0
-2026-12-30,SPX,S&P 500 INDEX,,Indices,11.6,38.3,26.7
-2026-12-30,SPY,SPDR S&P 500 ETF,,Sector & Style ETFs,7.2,33.5,26.3
-2026-12-30,SRE,SEMPRA,Utilities,Utilities,32.5,40.3,7.8
-2026-12-30,STE,STERIS PUBLIC LIMITED COMPANY,Health Care,Health Care,-59.0,30.4,89.4
-2026-12-30,STIP,ISHARES:0-5 TIPS BD ETF,Bonds,Bonds,41.6,53.4,11.8
-2026-12-30,STLA,STELLANTIS NV,,MR Discretion,15.3,30.0,14.7
-2026-12-30,STLD,"STEEL DYNAMICS, INC.",Materials,Materials,28.5,39.1,10.6
-2026-12-30,STNG,SCORPIO TANKERS INC.,,MR Discretion,44.4,54.6,10.2
-2026-12-30,STT,STATE STREET ,Financials,Financials,-12.6,12.1,24.7
-2026-12-30,STX,SEAGATE TECHNOLOGY HOLDINGS,Information Technology,Information Technology,21.5,46.2,24.7
-2026-12-30,STZ,"CONSTELLATION BRANDS, INC.",Consumer Staples,Consumer Staples,-56.7,6.2,62.9
-2026-12-30,SW,SMURFIT WESTROCK PUBLIC LIMITED COMPANY,Materials,Materials,-22.8,20.4,43.2
-2026-12-30,SWK,"STANLEY BLACK & DECKER, INC.",Industrials,Industrials,-26.7,12.5,39.2
-2026-12-30,SWKS,"SKYWORKS SOLUTIONS, INC.",Information Technology,Information Technology,-7.7,32.3,40.0
-2026-12-30,SYF,SYNCHRONY FINANCIAL,Financials,Financials,18.0,19.0,1.0
-2026-12-30,SYK,STRYKER ,Health Care,Health Care,-65.7,20.0,85.7
-2026-12-30,SYY,SYSCO ,Consumer Staples,Consumer Staples,-12.8,29.6,42.4
-2026-12-30,T,AT&T INC.,Communication Services,Communication Services,-13.0,76.8,89.8
-2026-12-30,TAGS,TEUCRIUM:AGRICULTURAL,,Commodities,-21.2,19.6,40.8
-2026-12-30,TAP,MOLSON COORS BEVERAGE COMPANY,Consumer Staples,Consumer Staples,-27.9,13.7,41.6
-2026-12-30,TDG,TRANSDIGM GROUP INC.,Industrials,Industrials,21.4,86.3,64.9
-2026-12-30,TDW,TIDEWATER INC.,,MR Discretion,-15.0,14.9,29.9
-2026-12-30,TDY,TELEDYNE TECHNOLOGIES INC.,Information Technology,Information Technology,1.0,36.1,35.1
-2026-12-30,TECK,TECK RESOURCES LIMITED,,MR Discretion,-17.0,6.5,23.5
-2026-12-30,TEL,TE CONNECTIVITY LTD,Information Technology,Information Technology,-19.7,37.9,57.6
-2026-12-30,TER,"TERADYNE, INC.",Information Technology,Information Technology,-3.7,19.4,23.1
-2026-12-30,TFC,TRUIST FINANCIAL ,Financials,Financials,-29.9,7.7,37.6
-2026-12-30,TGT,TARGET ,Consumer Staples,Consumer Staples,-66.3,1.4,67.7
-2026-12-30,THD,ISHARES:MSCI THAI,,Foreign,17.4,38.9,21.5
-2026-12-30,TIP,ISHARES:TIPS BD ETF,Bonds,Bonds,25.0,60.1,35.1
-2026-12-30,TJX,"THE TJX COMPANIES, INC.",Consumer Discretionary,Consumer Discretionary,26.4,71.2,44.8
-2026-12-30,TKO,"TKO GROUP HOLDINGS, INC.",Communication Services,Communication Services,10.2,92.3,82.1
-2026-12-30,TLT,ISHARES:20+ TRS BD ETF,Bonds,Bonds,-15.9,47.8,63.7
-2026-12-30,TMO,THERMO FISHER SCIENTIFIC INC.,Health Care,Health Care,30.2,63.7,33.5
-2026-12-30,TMUS,"T-MOBILE US, INC.",Communication Services,Communication Services,-31.3,57.7,89.0
-2026-12-30,TNX,10 Y TSY YLD NDX,Yields,Yields,3.6,32.7,29.1
-2026-12-30,TPL,TEXAS PACIFIC LAND ,Energy,Energy,55.9,65.3,9.4
-2026-12-30,TPR,"TAPESTRY, INC.",Consumer Discretionary,Consumer Discretionary,-23.1,48.6,71.7
-2026-12-30,TRGP,TARGA RESOURCES CORP.,Energy,Energy,52.9,59.9,7.0
-2026-12-30,TRMB,TRIMBLE INC.,Information Technology,Information Technology,41.4,67.3,25.9
-2026-12-30,TROW,"T. ROWE PRICE GROUP, INC.",Financials,Financials,-50.6,0.2,50.8
-2026-12-30,TRV,"THE TRAVELERS COMPANIES, INC.",Financials,Financials,-33.5,18.5,52.0
-2026-12-30,TS,TENARIS SA,,MR Discretion,47.0,63.3,16.3
-2026-12-30,TSCO,TRACTOR SUPPLY COMPANY,Consumer Discretionary,Consumer Discretionary,-55.9,37.5,93.4
-2026-12-30,TSLA,"TESLA, INC.",Consumer Discretionary,Consumer Discretionary,-40.1,22.8,62.9
-2026-12-30,TSN,"TYSON FOODS, INC.",Consumer Staples,Consumer Staples,-4.5,70.0,74.5
-2026-12-30,TT,TRANE TECHNOLOGIES PLC,Industrials,Industrials,-38.2,20.4,58.6
-2026-12-30,TTD,"THE TRADE DESK, INC.",Communication Services,Communication Services,-39.4,55.2,94.6
-2026-12-30,TTWO,"TAKE-TWO INTERACTIVE SOFTWARE, INC.",Communication Services,Communication Services,-77.7,15.7,93.4
-2026-12-30,TUR,ISHARES:MSCI TURKEY,,Foreign,-8.7,39.9,48.6
-2026-12-30,TWLO,TWILIO INC. ,Information Technology,Information Technology,-3.9,25.2,29.1
-2026-12-30,TXN,TEXAS INSTRUMENTS INC.,Information Technology,Information Technology,5.8,36.7,30.9
-2026-12-30,TXT,TEXTRON INC.,Industrials,Industrials,5.4,36.1,30.7
-2026-12-30,TYL,"TYLER TECHNOLOGIES, INC.",Information Technology,Information Technology,-17.6,60.1,77.7
-2026-12-30,TYX,30 Y TSY YLD NDX,Yields,Yields,24.7,51.4,26.7
-2026-12-30,UAL,"UNITED AIRLINES HOLDINGS, INC.",Industrials,Industrials,8.5,60.5,52.0
-2026-12-30,UBER,"UBER TECHNOLOGIES, INC.",Industrials,Industrials,-62.8,6.5,69.3
-2026-12-30,UDR,"UDR, INC.",Real Estate,Real Estate,23.8,80.8,57.0
-2026-12-30,UHS,"UNIVERSAL HEALTH SERVICES, INC.",Health Care,Health Care,26.1,94.6,68.5
-2026-12-30,ULTA,"ULTA BEAUTY, INC.",Consumer Discretionary,Consumer Discretionary,-27.5,16.5,44.0
-2026-12-30,UNG,UNITED STATES NAT GAS,Energy Complex,Commodities,-32.6,35.1,67.7
-2026-12-30,UNH,UNITEDHEALTH GROUP INC.,Health Care,Health Care,33.1,45.8,12.7
-2026-12-30,UNP,UNION PACIFIC ,Industrials,Industrials,-14.6,17.3,31.9
-2026-12-30,UPS,"UNITED PARCEL SERVICE, INC.",Industrials,Industrials,-15.3,37.5,52.8
-2026-12-30,URA,GLBL X URANIUM ETF,,Commodities,14.7,50.6,35.9
-2026-12-30,URI,"UNITED RENTALS, INC.",Industrials,Industrials,18.8,41.1,22.3
-2026-12-30,URNM,SPROTT URANIUM MINERS,,MR Discretion,8.8,42.3,33.5
-2026-12-30,USB,U.S. BANCORP,Financials,Financials,-29.8,6.5,36.3
-2026-12-30,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,5.9,13.3,7.4
-2026-12-30,UUP,INVESCO DB USD IDX BL,,Currencies,-50.7,38.7,89.4
-2026-12-30,V,VISA INC.,Financials,Financials,16.0,71.2,55.2
-2026-12-30,VEEV,VEEVA SYSTEMS INC.,Health Care,Health Care,63.0,72.4,9.4
-2026-12-30,VICI,VICI PROPERTIES INC.,Real Estate,Real Estate,-39.7,24.4,64.1
-2026-12-30,VIX,CBOE MKT VOLATILITY IDX,,Volatility,-28.8,30.0,58.8
-2026-12-30,VLO,VALERO ENERGY ,Energy,Energy,44.0,50.2,6.2
-2026-12-30,VLTO,VERALTO ,Industrials,Industrials,-27.1,50.2,77.3
-2026-12-30,VMC,VULCAN MATERIALS COMPANY,Materials,Materials,-18.4,44.0,62.4
-2026-12-30,VMRK,VIVMARK RESIDENTIAL,Real Estate,Real Estate,0.2,85.1,84.9
-2026-12-30,VNM,VANECK:VIETNAM,,Foreign,-28.7,10.1,38.8
-2026-12-30,VRSK,"VERISK ANALYTICS, INC.",Industrials,Industrials,14.3,80.8,66.5
-2026-12-30,VRSN,"VERISIGN, INC.",Information Technology,Information Technology,-5.7,70.8,76.5
-2026-12-30,VRT,VERTIV HOLDINGS CO,Industrials,Industrials,6.9,21.6,14.7
-2026-12-30,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,29.1,41.3,12.2
-2026-12-30,VST,VISTRA CORP.,Utilities,Utilities,54.6,89.3,34.7
-2026-12-30,VTR,"VENTAS, INC.",Real Estate,Real Estate,7.9,78.4,70.5
-2026-12-30,VTRS,VIATRIS INC.,Health Care,Health Care,-24.4,24.4,48.8
-2026-12-30,VXN,CBOE NASDAQ MKT VOL NDX,,Volatility,-31.2,20.4,51.6
-2026-12-30,VZ,VERIZON COMMUNICATIONS INC.,Communication Services,Communication Services,9.8,93.1,83.3
-2026-12-30,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES ,Industrials,Industrials,-35.9,14.1,50.0
-2026-12-30,WAT,WATERS ,Health Care,Health Care,5.4,44.6,39.2
-2026-12-30,WDAY,"WORKDAY, INC.",Information Technology,Information Technology,27.1,45.4,18.3
-2026-12-30,WDC,WESTERN DIGITAL ,Information Technology,Information Technology,19.1,48.6,29.5
-2026-12-30,WEAT,TEUCRIUM:WHEAT,,Commodities,-13.1,21.2,34.3
-2026-12-30,WEC,"WEC ENERGY GROUP, INC.",Utilities,Utilities,-23.3,38.3,61.6
-2026-12-30,WELL,WELLTOWER INC.,Real Estate,Real Estate,19.4,93.1,73.7
-2026-12-30,WFC,WELLS FARGO & COMPANY,Financials,Financials,-6.3,30.4,36.7
-2026-12-30,WM,"WASTE MANAGEMENT, INC.",Industrials,Industrials,-36.2,43.1,79.3
-2026-12-30,WMB,"THE WILLIAMS COMPANIES, INC.",Energy,Energy,55.5,66.9,11.4
-2026-12-30,WMT,WALMART INC.,Consumer Staples,Consumer Staples,-51.2,14.9,66.1
-2026-12-30,WRB,W. R. BERKLEY ,Financials,Financials,-65.3,20.8,86.1
-2026-12-30,WSM,"WILLIAMS-SONOMA, INC.",Consumer Discretionary,Consumer Discretionary,-6.6,8.1,14.7
-2026-12-30,WST,"WEST PHARMACEUTICAL SERVICES, INC.",Health Care,Health Care,40.4,45.0,4.6
-2026-12-30,WTW,WILLIS TOWERS WATSON,Financials,Financials,-28.7,55.4,84.1
-2026-12-30,WY,WEYERHAEUSER COMPANY,Real Estate,Real Estate,-39.1,18.5,57.6
-2026-12-30,WYNN,"WYNN RESORTS, LIMITED",Consumer Discretionary,Consumer Discretionary,-52.2,45.2,97.4
-2026-12-30,XEL,XCEL ENERGY INC.,Utilities,Utilities,-36.8,24.4,61.2
-2026-12-30,XES,SPDR S&P OIL&GAS E&S,,MR Discretion,24.3,36.3,12.0
-2026-12-30,XLB,SEL SECTOR:MATRLS SPDR,,Sector & Style ETFs,-15.8,14.1,29.9
-2026-12-30,XLC,SEL SECTOR:COMM SVC SPDR,,Sector & Style ETFs,-12.3,82.3,94.6
-2026-12-30,XLE,SEL SECTOR:ENERGY SPDR,,Sector & Style ETFs,31.3,35.5,4.2
-2026-12-30,XLF,SEL SECTOR:FINL S SPDR,,Sector & Style ETFs,-13.3,31.9,45.2
-2026-12-30,XLI,SEL SECTOR:INDUST SPDR,,Sector & Style ETFs,-5.3,35.9,41.2
-2026-12-30,XLK,SEL SECTOR:TECH SPDR,,Sector & Style ETFs,33.5,51.8,18.3
-2026-12-30,XLP,SEL SECTOR:C STP SPDR,,Sector & Style ETFs,-34.0,20.0,54.0
-2026-12-30,XLRE,SEL SECTOR:RL EST SPDR,,Sector & Style ETFs,6.3,61.7,55.4
-2026-12-30,XLU,SEL SECTOR:UTIL SPDR,,Sector & Style ETFs,-21.3,33.9,55.2
-2026-12-30,XLV,SEL SECTOR:H CARE SPDR,,Sector & Style ETFs,7.2,37.5,30.3
-2026-12-30,XLY,SEL SECTOR:C DSC SPDR,,Sector & Style ETFs,-45.5,27.6,73.1
-2026-12-30,XOM,EXXON MOBIL ,Energy,Energy,35.7,37.1,1.4
-2026-12-30,XOP,SPDR S&P OIL&GAS EXP,,MR Discretion,19.4,21.2,1.8
-2026-12-30,XYL,XYLEM INC.,Industrials,Industrials,-26.7,55.0,81.7
-2026-12-30,XYZ,"BLOCK, INC.",Financials,Financials,-35.0,6.2,41.2
-2026-12-30,YUM,"YUM! BRANDS, INC.",Consumer Discretionary,Consumer Discretionary,-21.9,54.6,76.5
-2026-12-30,ZBH,"ZIMMER BIOMET HOLDINGS, INC.",Health Care,Health Care,-41.4,37.5,78.9
-2026-12-30,ZBRA,ZEBRA TECHNOLOGIES ,Information Technology,Information Technology,17.6,39.5,21.9
-2026-12-30,ZTS,ZOETIS INC.,Health Care,Health Care,19.8,83.9,64.1
+2026-12-31,A,"AGILENT TECHNOLOGIES, INC.",Health Care,Health Care,-26.7,31.3,58.0
+2026-12-31,AAPL,APPLE INC.,Information Technology,Information Technology,-27.6,20.8,48.4
+2026-12-31,ABBV,ABBVIE INC.,Health Care,Health Care,29.8,56.5,26.7
+2026-12-31,ABNB,"AIRBNB, INC.",Consumer Discretionary,Consumer Discretionary,-32.0,25.2,57.2
+2026-12-31,ABT,ABBOTT LABORATORIES,Health Care,Health Care,13.8,68.8,55.0
+2026-12-31,ACGL,ARCH CAPITAL GROUP LTD.,Financials,Financials,-33.2,23.2,56.4
+2026-12-31,ACN,ACCENTURE PUBLIC LIMITED COMPANY,Information Technology,Information Technology,24.9,54.8,29.9
+2026-12-31,ADBE,ADOBE INC.,Information Technology,Information Technology,4.1,30.0,25.9
+2026-12-31,ADI,"ANALOG DEVICES, INC.",Information Technology,Information Technology,29.9,45.4,15.5
+2026-12-31,ADM,ARCHER-DANIELS-MIDLAND COMPANY.,Consumer Staples,Consumer Staples,-0.1,7.3,7.4
+2026-12-31,ADP,"AUTOMATIC DATA PROCESSING, INC.",Industrials,Industrials,-39.5,43.8,83.3
+2026-12-31,ADSK,"AUTODESK, INC.",Information Technology,Information Technology,-31.9,11.3,43.2
+2026-12-31,AEE,AMEREN ,Utilities,Utilities,-59.8,8.1,67.9
+2026-12-31,AEP,"AMERICAN ELECTRIC POWER COMPANY, INC.",Utilities,Utilities,-17.0,14.3,31.3
+2026-12-31,AFL,AFLAC INC.,Financials,Financials,-40.9,16.9,57.8
+2026-12-31,AIG,"AMERICAN INTERNATIONAL GROUP, INC.",Financials,Financials,-31.9,17.3,49.2
+2026-12-31,AIZ,"ASSURANT, INC.",Financials,Financials,-74.4,12.5,86.9
+2026-12-31,AJG,ARTHUR J. GALLAGHER & CO.,Financials,Financials,-29.7,32.7,62.4
+2026-12-31,AKAM,"AKAMAI TECHNOLOGIES, INC.",Information Technology,Information Technology,37.4,95.0,57.6
+2026-12-31,ALB,ALBEMARLE ,Materials,Materials,17.5,52.6,35.1
+2026-12-31,ALGN,"ALIGN TECHNOLOGY, INC.",Health Care,Health Care,-51.1,10.1,61.2
+2026-12-31,ALL,THE ALLSTATE ,Financials,Financials,-19.7,31.9,51.6
+2026-12-31,ALLE,ALLEGION PUBLIC LIMITED COMPANY,Industrials,Industrials,-50.4,12.5,62.9
+2026-12-31,AMAT,"APPLIED MATERIALS, INC.",Information Technology,Information Technology,-3.4,17.3,20.7
+2026-12-31,AMCR,AMCOR PLC,Materials,Materials,-22.6,7.3,29.9
+2026-12-31,AMD,"ADVANCED MICRO DEVICES, INC.",Information Technology,Information Technology,23.9,47.8,23.9
+2026-12-31,AME,"AMETEK, INC.",Industrials,Industrials,-5.5,27.6,33.1
+2026-12-31,AMGN,AMGEN INC.,Health Care,Health Care,-16.8,22.4,39.2
+2026-12-31,AMP,"AMERIPRISE FINANCIAL, INC.",Financials,Financials,-36.3,16.1,52.4
+2026-12-31,AMT,AMERICAN TOWER ,Real Estate,Real Estate,59.9,94.6,34.7
+2026-12-31,AMZN,"AMAZON.COM, INC.",Consumer Discretionary,Consumer Discretionary,-8.8,66.9,75.7
+2026-12-31,ANET,"ARISTA NETWORKS, INC.",Information Technology,Information Technology,32.7,88.7,56.0
+2026-12-31,AON,AON PLC,Financials,Financials,-60.9,19.2,80.1
+2026-12-31,AOS,A. O. SMITH ,Industrials,Industrials,-45.5,15.3,60.8
+2026-12-31,APA,APA ,Energy,Energy,1.1,7.7,6.6
+2026-12-31,APD,"AIR PRODUCTS AND CHEMICALS, INC.",Materials,Materials,-36.6,3.4,40.0
+2026-12-31,APH,AMPHENOL ,Information Technology,Information Technology,-35.1,15.3,50.4
+2026-12-31,APO,"APOLLO GLOBAL MANAGEMENT, INC.",Financials,Financials,-33.8,32.3,66.1
+2026-12-31,APP,APPLOVIN CORP,Information Technology,Information Technology,-12.5,84.3,96.8
+2026-12-31,APTV,APTIV PLC,Consumer Discretionary,Consumer Discretionary,44.0,68.5,24.5
+2026-12-31,ARE,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",Real Estate,Real Estate,-43.2,37.3,80.5
+2026-12-31,ARES,ARES MANAGEMENT CORP,Financials,Financials,-36.1,27.6,63.7
+2026-12-31,ASC,ARDMORE SHIPPING ,,MR Discretion,59.7,75.6,15.9
+2026-12-31,ATO,ATMOS ENERGY ,Utilities,Utilities,-34.7,14.5,49.2
+2026-12-31,AVGO,BROADCOM INC.,Information Technology,Information Technology,25.9,86.3,60.4
+2026-12-31,AVY,AVERY DENNISON ,Materials,Materials,-52.8,10.9,63.7
+2026-12-31,AWK,"AMERICAN WATER WORKS COMPANY, INC.",Utilities,Utilities,-58.1,25.2,83.3
+2026-12-31,AXON,"AXON ENTERPRISE, INC.",Industrials,Industrials,53.5,92.3,38.8
+2026-12-31,AXP,AMERICAN EXPRESS COMPANY,Financials,Financials,-32.2,21.0,53.2
+2026-12-31,AZO,"AUTOZONE, INC.",Consumer Discretionary,Consumer Discretionary,-33.4,36.3,69.7
+2026-12-31,BA,THE BOEING COMPANY,Industrials,Industrials,-36.8,19.6,56.4
+2026-12-31,BAC,BANK OF AMERICA ,Financials,Financials,-8.5,34.7,43.2
+2026-12-31,BALL,BALL ,Materials,Materials,-11.6,26.4,38.0
+2026-12-31,BAX,BAXTER INTERNATIONAL INC.,Health Care,Health Care,-61.7,25.2,86.9
+2026-12-31,BBY,"BEST BUY CO., INC.",Consumer Discretionary,Consumer Discretionary,-65.1,2.6,67.7
+2026-12-31,BDX,"BECTON, DICKINSON AND COMPANY",Health Care,Health Care,-50.9,28.4,79.3
+2026-12-31,BEN,"FRANKLIN RESOURCES, INC.",Financials,Financials,-58.6,1.4,60.0
+2026-12-31,BF.B,BROWN-FORMAN ,Consumer Staples,Consumer Staples,-33.1,9.3,42.4
+2026-12-31,BG,BUNGE LIMITED,Consumer Staples,Consumer Staples,15.3,44.8,29.5
+2026-12-31,BIIB,BIOGEN INC.,Health Care,Health Care,27.2,74.0,46.8
+2026-12-31,BKNG,BOOKING HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,-15.7,37.1,52.8
+2026-12-31,BKR,BAKER HUGHES COMPANY,Energy,Energy,25.4,40.7,15.3
+2026-12-31,BLDR,"BUILDERS FIRSTSOURCE, INC.",Industrials,Industrials,-43.4,3.0,46.4
+2026-12-31,BLK,"BLACKROCK, INC.",Financials,Financials,-30.7,18.5,49.2
+2026-12-31,BMY,BRISTOL-MYERS SQUIBB COMPANY,Health Care,Health Care,-32.3,6.9,39.2
+2026-12-31,BNY,THE BANK OF NEW YORK MELLON ,Financials,Financials,-22.6,9.7,32.3
+2026-12-31,BR,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",Industrials,Industrials,11.8,81.9,70.1
+2026-12-31,BRK.B,"BERKSHIRE HATHAWAY INC.,",Financials,Financials,-18.0,64.9,82.9
+2026-12-31,BRO,"BROWN & BROWN, INC.",Financials,Financials,-60.5,25.2,85.7
+2026-12-31,BSX,BOSTON SCIENTIFIC ,Health Care,Health Care,-2.3,87.5,89.8
+2026-12-31,BTC=F,BITCOIN FUTURES,,Futures,28.1,34.3,6.2
+2026-12-31,BTI,BRITISH AMERICAN TOBACCO P.L.C.,,MR Discretion,-27.9,13.3,41.2
+2026-12-31,BTU,PEABODY ENERGY ,,MR Discretion,10.6,41.5,30.9
+2026-12-31,BX,BLACKSTONE INC,Financials,Financials,-31.6,24.0,55.6
+2026-12-31,BXP,"BOSTON PROPERTIES, INC.",Real Estate,Real Estate,-24.8,30.0,54.8
+2026-12-31,C,CITIGROUP INC.,Financials,Financials,-26.1,3.0,29.1
+2026-12-31,CAG,"CONAGRA BRANDS, INC.",Consumer Staples,Consumer Staples,-32.8,22.0,54.8
+2026-12-31,CAH,"CARDINAL HEALTH, INC.",Health Care,Health Care,-10.6,78.8,89.4
+2026-12-31,CALM,"CAL-MAINE FOODS, INC.",,MR Discretion,-27.2,43.5,70.7
+2026-12-31,CANE,TEUCRIUM:SUGAR,,Commodities,-17.8,15.3,33.1
+2026-12-31,CARR,CARRIER GLOBAL ,Industrials,Industrials,-50.7,7.7,58.4
+2026-12-31,CASY,"CASEY'S GENERAL STORES, INC.",Consumer Staples,Consumer Staples,35.1,71.8,36.7
+2026-12-31,CAT,CATERPILLAR INC.,Industrials,Industrials,7.2,37.9,30.7
+2026-12-31,CB,CHUBB LTD,Financials,Financials,-50.8,12.9,63.7
+2026-12-31,CBOE,"CBOE GLOBAL MARKETS, INC.",Financials,Financials,-5.0,49.4,54.4
+2026-12-31,CBRE,"CBRE GROUP, INC.",Real Estate,Real Estate,-29.9,45.4,75.3
+2026-12-31,CCI,CROWN CASTLE INC.,Real Estate,Real Estate,54.0,88.7,34.7
+2026-12-31,CCJ,CAMECO ,,MR Discretion,24.3,49.4,25.1
+2026-12-31,CCL,CARNIVAL CORP,Consumer Discretionary,Consumer Discretionary,-0.5,39.9,40.4
+2026-12-31,CDNS,"CADENCE DESIGN SYSTEMS, INC.",Information Technology,Information Technology,-13.0,24.8,37.8
+2026-12-31,CDW,CDW ,Information Technology,Information Technology,4.3,74.4,70.1
+2026-12-31,CEG,CONSTELLATION ENERGY,Utilities,Utilities,37.0,68.1,31.1
+2026-12-31,CF,"CF INDUSTRIES HOLDINGS, INC.",Materials,Materials,-19.4,10.9,30.3
+2026-12-31,CFG,"CITIZENS FINANCIAL GROUP, INC.",Financials,Financials,-32.5,2.2,34.7
+2026-12-31,CHD,"CHURCH & DWIGHT CO., INC.",Consumer Staples,Consumer Staples,-57.2,8.5,65.7
+2026-12-31,CHRW,"C.H. ROBINSON WORLDWIDE, INC.",Industrials,Industrials,-24.9,63.3,88.2
+2026-12-31,CHTR,"CHARTER COMMUNICATIONS, INC.",Communication Services,Communication Services,-23.8,74.4,98.2
+2026-12-31,CI,THE CIGNA GROUP,Health Care,Health Care,24.6,30.0,5.4
+2026-12-31,CIEN,CIENA CORPORATION,Information Technology,Information Technology,-6.7,23.6,30.3
+2026-12-31,CINF,CINCINNATI FINANCIAL ,Financials,Financials,-68.8,12.5,81.3
+2026-12-31,CL,COLGATE-PALMOLIVE COMPANY,Consumer Staples,Consumer Staples,-52.8,10.1,62.9
+2026-12-31,CLX,THE CLOROX COMPANY,Consumer Staples,Consumer Staples,-78.9,17.3,96.2
+2026-12-31,CMBT,CMB.TECH NV,,MR Discretion,43.7,76.0,32.3
+2026-12-31,CMCSA,COMCAST ,Communication Services,Communication Services,-13.2,67.3,80.5
+2026-12-31,CME,CME GROUP INC.,Financials,Financials,-23.4,41.9,65.3
+2026-12-31,CMG,"CHIPOTLE MEXICAN GRILL, INC.",Consumer Discretionary,Consumer Discretionary,-50.3,39.9,90.2
+2026-12-31,CMI,CUMMINS INC.,Industrials,Industrials,27.5,50.6,23.1
+2026-12-31,CMRE,COSTAMARE INC.,,MR Discretion,94.4,97.4,3.0
+2026-12-31,CMS,CMS ENERGY ,Utilities,Utilities,-32.0,28.4,60.4
+2026-12-31,CNC,CENTENE ,Health Care,Health Care,7.8,36.7,28.9
+2026-12-31,CNP,"CENTERPOINT ENERGY, INC.",Utilities,Utilities,-4.2,16.5,20.7
+2026-12-31,CNR,"CORE NATURAL RESOURCES, INC.",,MR Discretion,18.1,58.5,40.4
+2026-12-31,COF,CAPITAL ONE FINANCIAL ,Financials,Financials,6.7,10.1,3.4
+2026-12-31,COHR,COHERENT CORP.,Information Technology,Information Technology,-29.6,22.8,52.4
+2026-12-31,COIN,"COINBASE GLOBAL, INC.",Financials,Financials,32.5,42.3,9.8
+2026-12-31,COMT,ISHARES:GSCI COMM DYN RS,,Commodities,5.5,12.9,7.4
+2026-12-31,COO,"THE COOPER COMPANIES, INC.",Health Care,Health Care,-8.6,44.2,52.8
+2026-12-31,COP,CONOCOPHILLIPS,Energy,Energy,33.3,37.5,4.2
+2026-12-31,COR,"CENCORA, INC.",Health Care,Health Care,11.3,77.2,65.9
+2026-12-31,CORN,TEUCRIUM:CORN,,Commodities,-23.6,24.4,48.0
+2026-12-31,COST,COSTCO WHOLESALE ,Consumer Staples,Consumer Staples,-61.2,16.5,77.7
+2026-12-31,CPAY,"FLEETCOR TECHNOLOGIES, INC.",Financials,Financials,-54.1,28.4,82.5
+2026-12-31,CPER,UNITED STATES COPPER IDX,,Commodities,69.4,71.2,1.8
+2026-12-31,CPRT,"COPART, INC.",Industrials,Industrials,18.3,95.4,77.1
+2026-12-31,CPT,CAMDEN PROPERTY TRUST,Real Estate,Real Estate,12.3,44.6,32.3
+2026-12-31,CRESY,CRESUD INC.,,MR Discretion,43.0,57.7,14.7
+2026-12-31,CRH,CRH PUBLIC LIMITED COMPANY,Materials,Materials,-45.3,26.4,71.7
+2026-12-31,CRL,CHARLES RIVER LABORATORIES,Health Care,Health Care,5.6,33.1,27.5
+2026-12-31,CRM,"SALESFORCE, INC.",Information Technology,Information Technology,-14.1,1.4,15.5
+2026-12-31,CRWD,"CROWDSTRIKE HOLDINGS, INC.",Information Technology,Information Technology,33.6,67.7,34.1
+2026-12-31,CSCO,"CISCO SYSTEMS, INC.",Information Technology,Information Technology,68.7,97.0,28.3
+2026-12-31,CSGP,"COSTAR GROUP, INC.",Real Estate,Real Estate,-38.8,52.6,91.4
+2026-12-31,CSX,CSX ,Industrials,Industrials,-20.6,6.9,27.5
+2026-12-31,CTAS,CINTAS ,Industrials,Industrials,-8.2,53.8,62.0
+2026-12-31,CTSH,COGNIZANT TECHNOLOGY SOLUTIONS ,Information Technology,Information Technology,-8.9,39.1,48.0
+2026-12-31,CTVA,"CORTEVA, INC.",Materials,Materials,15.4,20.4,5.0
+2026-12-31,CVNA,CARVANA CO.,Consumer Discretionary,Consumer Discretionary,19.2,80.8,61.6
+2026-12-31,CVS,CVS HEALTH ,Health Care,Health Care,-4.7,21.2,25.9
+2026-12-31,CVX,CHEVRON ,Energy,Energy,33.7,38.3,4.6
+2026-12-31,D,"DOMINION ENERGY, INC.",Utilities,Utilities,-42.3,15.7,58.0
+2026-12-31,DAL,"DELTA AIR LINES, INC.",Industrials,Industrials,-11.1,39.1,50.2
+2026-12-31,DASH,"DOORDASH, INC.",Consumer Discretionary,Consumer Discretionary,12.5,57.7,45.2
+2026-12-31,DBA,INVESCO DB MS AGRI,,Commodities,-21.0,10.1,31.1
+2026-12-31,DBB,INVESCO DB MS BMTL,,Commodities,15.5,18.5,3.0
+2026-12-31,DBC,INVESCO DB CM IDX,,Commodities,11.1,15.3,4.2
+2026-12-31,DD,"DUPONT DE NEMOURS, INC.",Materials,Materials,-50.1,20.0,70.1
+2026-12-31,DDOG,"DATADOG, INC.",Information Technology,Information Technology,42.8,61.1,18.3
+2026-12-31,DE,DEERE & COMPANY,Industrials,Industrials,-14.6,13.3,27.9
+2026-12-31,DECK,DECKERS OUTDOOR ,Consumer Discretionary,Consumer Discretionary,-35.6,19.6,55.2
+2026-12-31,DELL,DELL TECHNOLOGIES INC.,Information Technology,Information Technology,13.6,34.1,20.5
+2026-12-31,DG,DOLLAR GENERAL ,Consumer Staples,Consumer Staples,29.0,79.2,50.2
+2026-12-31,DGX,QUEST DIAGNOSTICS INC.,Health Care,Health Care,-20.5,41.5,62.0
+2026-12-31,DHI,"D.R. HORTON, INC.",Consumer Discretionary,Consumer Discretionary,-61.9,3.0,64.9
+2026-12-31,DHR,DANAHER ,Health Care,Health Care,31.4,64.9,33.5
+2026-12-31,DHT,"DHT HOLDINGS, INC.",,MR Discretion,52.4,68.7,16.3
+2026-12-31,DIA,SPDR DOW JONES INDUS AVG,,Sector & Style ETFs,-5.9,19.6,25.5
+2026-12-31,DIS,THE WALT DISNEY COMPANY,Communication Services,Communication Services,-45.8,52.8,98.6
+2026-12-31,DJI,DOW JONES INDUSTRIAL AVG INDEX,,Indices,-4.7,20.4,25.1
+2026-12-31,DLR,"DIGITAL REALTY TRUST, INC.",Real Estate,Real Estate,26.1,37.9,11.8
+2026-12-31,DLTR,"DOLLAR TREE, INC.",Consumer Staples,Consumer Staples,-13.7,40.3,54.0
+2026-12-31,DOC,"HEALTHDOC PROPERTIES, INC.",Real Estate,Real Estate,-58.2,30.8,89.0
+2026-12-31,DOV,DOVER ,Industrials,Industrials,-32.7,6.9,39.6
+2026-12-31,DOW,DOW INC.,Materials,Materials,11.0,22.0,11.0
+2026-12-31,DPZ,"DOMINO'S PIZZA, INC.",Consumer Discretionary,Consumer Discretionary,0.0,93.8,93.8
+2026-12-31,DRI,"DARDEN RESTAURANTS, INC.",Consumer Discretionary,Consumer Discretionary,-48.2,35.1,83.3
+2026-12-31,DTE,DTE ENERGY COMPANY,Utilities,Utilities,-35.2,22.0,57.2
+2026-12-31,DUK,DUKE ENERGY ,Utilities,Utilities,-56.0,14.1,70.1
+2026-12-31,DVA,DAVITA INC.,Health Care,Health Care,32.3,47.8,15.5
+2026-12-31,DVN,DEVON ENERGY ,Energy,Energy,30.1,34.7,4.6
+2026-12-31,DXCM,"DEXCOM, INC.",Health Care,Health Care,-7.1,42.3,49.4
+2026-12-31,DXY,US DOLLAR INDEX,USD,Indices,-5.9,84.3,90.2
+2026-12-31,EBAY,EBAY INC.,Consumer Discretionary,Consumer Discretionary,4.3,7.3,3.0
+2026-12-31,EC,ECOPETROL SA,,MR Discretion,8.5,10.7,2.2
+2026-12-31,ECH,ISHARES:MSCI CHILE,,Foreign,-19.5,39.3,58.8
+2026-12-31,ECHO,ECHOSTAR CORPORATION,Communication Services,Communication Services,41.3,73.2,31.9
+2026-12-31,ECL,ECOLAB INC.,Materials,Materials,-32.3,17.7,50.0
+2026-12-31,ED,"CONSOLIDATED EDISON, INC.",Utilities,Utilities,-38.3,17.3,55.6
+2026-12-31,EDEN,ISHARES:MSCI DENMARK,,Foreign,-15.1,22.0,37.1
+2026-12-31,EDV,VANGUARD EXT DUR T;ETF,Bonds,Bonds,-48.5,20.4,68.9
+2026-12-31,EFNL,ISHARES:MSCI FINLAND,,Foreign,4.0,31.5,27.5
+2026-12-31,EFX,EQUIFAX INC.,Industrials,Industrials,-19.8,19.0,38.8
+2026-12-31,EG,"EVEREST GROUP, LTD.",Financials,Financials,-51.1,10.5,61.6
+2026-12-31,EIDO,ISHARES:MSCI INDONESIA,,Foreign,-76.6,18.8,95.4
+2026-12-31,EIRL,ISHARES:MSCI IRELAND,,Foreign,-16.6,10.1,26.7
+2026-12-31,EIS,ISHARES:MSCI ISRAEL,,Foreign,9.8,38.9,29.1
+2026-12-31,EIX,EDISON INTERNATIONAL,Utilities,Utilities,-36.6,39.1,75.7
+2026-12-31,EL,THE ESTEE LAUDER COMPANIES INC.,Consumer Staples,Consumer Staples,-47.4,3.0,50.4
+2026-12-31,ELV,"ELEVANCE HEALTH, INC.",Health Care,Health Care,39.1,53.8,14.7
+2026-12-31,EME,"EMCOR GROUP, INC.",Industrials,Industrials,-2.1,39.1,41.2
+2026-12-31,EMR,EMERSON ELECTRIC CO.,Industrials,Industrials,-13.0,18.1,31.1
+2026-12-31,ENZL,ISHARES:MSCI NEW ZLND,,Foreign,30.4,57.7,27.3
+2026-12-31,EOG,"EOG RESOURCES, INC.",Energy,Energy,16.0,23.0,7.0
+2026-12-31,EPAM,"EPAM SYSTEMS, INC.",Information Technology,Information Technology,-31.4,37.1,68.5
+2026-12-31,EPHE,ISHARES:MSCI PHILIPPINES,,Foreign,36.1,72.8,36.7
+2026-12-31,EPOL,ISHARES:MSCI POLAND,,Foreign,2.8,16.7,13.9
+2026-12-31,EPU,ISHARES:MSCI PERU,,Foreign,1.3,26.8,25.5
+2026-12-31,EQIX,"EQUINIX, INC.",Real Estate,Real Estate,33.4,60.9,27.5
+2026-12-31,EQT,EQT ,Energy,Energy,-25.4,11.3,36.7
+2026-12-31,ERIE,ERIE INDEMNITY COMPANY,Financials,Financials,-72.7,4.6,77.3
+2026-12-31,ES,EVERSOURCE ENERGY,Utilities,Utilities,-73.6,8.5,82.1
+2026-12-31,ES=F,E-MINI S&P 500 FUTURES,,Futures,13.6,38.3,24.7
+2026-12-31,ESS,"ESSEX PROPERTY TRUST, INC.",Real Estate,Real Estate,-46.4,44.6,91.0
+2026-12-31,ETN,EATON  PUBLIC LIMITED COMPANY,Industrials,Industrials,-13.0,16.9,29.9
+2026-12-31,ETR,ENTERGY ,Utilities,Utilities,-15.9,18.8,34.7
+2026-12-31,EVRG,"EVERGY, INC.",Utilities,Utilities,-52.6,3.0,55.6
+2026-12-31,EW,EDWARDS LIFESCIENCES ,Health Care,Health Care,-65.0,28.4,93.4
+2026-12-31,EWA,ISHARES:MSCI AUSTRALIA,,Foreign,-5.6,5.4,11.0
+2026-12-31,EWC,ISHARES:MSCI CANADA,,Foreign,6.9,20.4,13.5
+2026-12-31,EWD,ISHARES:MSCI SWEDEN,,Foreign,-2.7,29.6,32.3
+2026-12-31,EWG,ISHARES:MSCI GERMANY,,Foreign,15.2,41.9,26.7
+2026-12-31,EWH,ISHARES:MSCI HONG KONG,,Foreign,-11.6,29.2,40.8
+2026-12-31,EWI,ISHARES:MSCI ITALY,,Foreign,-4.7,29.2,33.9
+2026-12-31,EWJ,ISHARES:MSCI JAPAN,,Foreign,-2.3,23.2,25.5
+2026-12-31,EWK,ISHARES:MSCI BELGIUM,,Foreign,-22.7,18.1,40.8
+2026-12-31,EWL,ISHARES:MSCI SWITZERLAND,,Foreign,-6.6,18.5,25.1
+2026-12-31,EWM,ISHARES:MSCI MALAYSIA,,Foreign,-7.7,31.5,39.2
+2026-12-31,EWN,ISHARES:MSCI NETHERLANDS,,Foreign,21.0,40.7,19.7
+2026-12-31,EWO,ISHARES:MSCI AUSTRIA,,Foreign,-0.5,22.2,22.7
+2026-12-31,EWP,ISHARES:MSCI SPAIN,,Foreign,-33.9,8.1,42.0
+2026-12-31,EWQ,ISHARES:MSCI FRANCE,,Foreign,-17.6,26.8,44.4
+2026-12-31,EWS,ISHARES:MSCI SINGAPORE,,Foreign,5.5,16.5,11.0
+2026-12-31,EWT,ISHARES:MSCI TAIWAN,,Foreign,-14.6,6.9,21.5
+2026-12-31,EWU,ISHARES:MSCI UK,,Foreign,-7.8,16.1,23.9
+2026-12-31,EWW,ISHARES:MSCI MEXICO,,Foreign,-13.4,16.1,29.5
+2026-12-31,EWY,ISHARES:MSCI S KOREA,,Foreign,-21.0,11.3,32.3
+2026-12-31,EWZ,ISHARES:MSCI BRAZIL,,Foreign,-36.3,17.7,54.0
+2026-12-31,EXC,EXELON ,Utilities,Utilities,-46.2,4.6,50.8
+2026-12-31,EXE,EXPAND ENERGY ,Energy,Energy,-6.9,33.1,40.0
+2026-12-31,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON,Industrials,Industrials,-14.2,10.9,25.1
+2026-12-31,EXPE,"EXPEDIA GROUP, INC.",Consumer Discretionary,Consumer Discretionary,-12.2,15.3,27.5
+2026-12-31,EXR,EXTRA SPACE STORAGE INC.,Real Estate,Real Estate,-60.5,19.2,79.7
+2026-12-31,F,FORD MOTOR COMPANY,Consumer Discretionary,Consumer Discretionary,34.3,84.3,50.0
+2026-12-31,FANG,"DIAMONDBACK ENERGY, INC.",Energy,Energy,9.5,12.1,2.6
+2026-12-31,FAST,FASTENAL COMPANY,Industrials,Industrials,-41.6,4.2,45.8
+2026-12-31,FCX,FREEPORT-MCMORAN INC.,Materials,Materials,49.0,62.5,13.5
+2026-12-31,FDS,FACTSET RESEARCH SYSTEMS INC.,Financials,Financials,-5.5,20.4,25.9
+2026-12-31,FDX,FEDEX ,Industrials,Industrials,-18.6,18.5,37.1
+2026-12-31,FE,FIRSTENERGY CORP.,Utilities,Utilities,-33.5,14.9,48.4
+2026-12-31,FERG,FERGUSON ENTERPRISES INC.,Industrials,Industrials,-41.6,18.8,60.4
+2026-12-31,FFIV,"F5, INC.",Information Technology,Information Technology,73.2,91.9,18.7
+2026-12-31,FICO,FAIR ISAAC ,Information Technology,Information Technology,-41.3,23.6,64.9
+2026-12-31,FIS,FIDELITY NATIONAL INFORMATION SERVICES,Financials,Financials,3.7,30.8,27.1
+2026-12-31,FISV,"FISERV, INC.",Financials,Financials,-78.7,3.0,81.7
+2026-12-31,FITB,FIFTH THIRD BANCORP,Financials,Financials,-21.3,5.4,26.7
+2026-12-31,FIX,"COMFORT SYSTEMS USA, INC.",Industrials,Industrials,-14.3,18.8,33.1
+2026-12-31,FLEX,FLEX LTD.,Information Technology,Information Technology,42.1,72.8,30.7
+2026-12-31,FOXA,FOX ,Communication Services,Communication Services,23.4,80.4,57.0
+2026-12-31,FRO,FRONTLINE PLC,,MR Discretion,50.7,58.1,7.4
+2026-12-31,FRT,FEDERAL REALTY INVESTMENT TRUST,Real Estate,Real Estate,-35.5,15.7,51.2
+2026-12-31,FSLR,"FIRST SOLAR, INC.",Information Technology,Information Technology,30.3,53.8,23.5
+2026-12-31,FTI,TECHNIPFMC PLC,,MR Discretion,33.7,39.5,5.8
+2026-12-31,FTNT,"FORTINET, INC.",Information Technology,Information Technology,33.3,92.3,59.0
+2026-12-31,FTV,FORTIVE ,Industrials,Industrials,-46.2,6.2,52.4
+2026-12-31,FVX,5 YR TSY YLD NDX,Yields,Yields,15.9,53.0,37.1
+2026-12-31,FXA,INVESCO:AU DOLLAR,,Currencies,22.8,23.8,1.0
+2026-12-31,FXB,INVESCO:GBP STERLING,,Currencies,3.9,8.9,5.0
+2026-12-31,FXC,INVESCO:CANADIAN DOLLAR,,Currencies,5.7,26.0,20.3
+2026-12-31,FXE,INVESCO:EURO,,Currencies,8.5,23.2,14.7
+2026-12-31,FXY,INVESCO:JAPANESE YEN,,Currencies,-12.2,13.7,25.9
+2026-12-31,GD,GENERAL DYNAMICS ,Industrials,Industrials,33.8,62.9,29.1
+2026-12-31,GDDY,GODADDY INC.,Information Technology,Information Technology,45.6,67.1,21.5
+2026-12-31,GDX,VANECK:GOLD MINERS,,Commodities,-25.2,29.2,54.4
+2026-12-31,GDXJ,VANECK:JR GOLD MINERS,,Commodities,-15.3,33.9,49.2
+2026-12-31,GE,GENERAL ELECTRIC COMPANY,Industrials,Industrials,-25.5,49.8,75.3
+2026-12-31,GEHC,GE HEALTHCARE TECHNOLOGIES INC.,Health Care,Health Care,-52.1,24.8,76.9
+2026-12-31,GEN,GEN DIGITAL INC.,Information Technology,Information Technology,22.0,73.2,51.2
+2026-12-31,GEOS,GEOSPACE TECHNOLOGIES ,,MR Discretion,53.6,66.3,12.7
+2026-12-31,GEV,GE VERNOVA INC.,Industrials,Industrials,14.0,40.3,26.3
+2026-12-31,GGB,GERDAU SA,,MR Discretion,-16.8,31.2,48.0
+2026-12-31,GILD,"GILEAD SCIENCES, INC.",Health Care,Health Care,-37.1,14.1,51.2
+2026-12-31,GIS,"GENERAL MILLS, INC.",Consumer Staples,Consumer Staples,-45.1,15.7,60.8
+2026-12-31,GL,GLOBE LIFE INC.,Financials,Financials,-22.3,5.4,27.7
+2026-12-31,GLATF,GLOBAL ATOMIC ,,MR Discretion,-62.7,2.2,64.9
+2026-12-31,GLD,SPDR GOLD,Gold,Commodities,20.7,51.4,30.7
+2026-12-31,GLW,CORNING INC.,Information Technology,Information Technology,-12.6,13.7,26.3
+2026-12-31,GM,GENERAL MOTORS COMPANY,Consumer Discretionary,Consumer Discretionary,53.2,87.1,33.9
+2026-12-31,GNK,GENCO SHIPPING & TRADING LIMITED,,MR Discretion,71.8,75.6,3.8
+2026-12-31,GNRC,GENERAC HOLDINGS INC.,Industrials,Industrials,-17.5,49.0,66.5
+2026-12-31,GOOGL,ALPHABET INC.,Communication Services,Communication Services,-31.0,39.9,70.9
+2026-12-31,GPC,GENUINE PARTS COMPANY,Consumer Discretionary,Consumer Discretionary,-25.3,32.7,58.0
+2026-12-31,GPN,GLOBAL PAYMENTS INC.,Financials,Financials,-33.5,8.9,42.4
+2026-12-31,GREK,GLBL X MSCI GREECE,,Foreign,-17.7,5.8,23.5
+2026-12-31,GRMN,GARMIN LTD,Consumer Discretionary,Consumer Discretionary,-25.6,38.9,64.5
+2026-12-31,GS,"THE GOLDMAN SACHS GROUP, INC.",Financials,Financials,-9.4,17.7,27.1
+2026-12-31,GWW,"W.W. GRAINGER, INC.",Industrials,Industrials,-32.1,12.9,45.0
+2026-12-31,HAL,HALLIBURTON COMPANY,Energy,Energy,21.6,35.9,14.3
+2026-12-31,HAS,"HASBRO, INC.",Consumer Discretionary,Consumer Discretionary,5.7,28.8,23.1
+2026-12-31,HBAN,HUNTINGTON BANCSHARES INC.,Financials,Financials,-6.7,20.4,27.1
+2026-12-31,HCA,"HCA HEALTHCARE, INC.",Health Care,Health Care,44.6,99.8,55.2
+2026-12-31,HD,"THE HOME DEPOT, INC.",Consumer Discretionary,Consumer Discretionary,-75.1,1.0,76.1
+2026-12-31,HIG,THE HARTFORD FINANCIAL SERVICES GROUP,Financials,Financials,-54.4,17.3,71.7
+2026-12-31,HII,"HUNTINGTON INGALLS INDUSTRIES, INC.",Industrials,Industrials,27.6,72.8,45.2
+2026-12-31,HLT,HILTON WORLDWIDE HOLDINGS INC.,Consumer Discretionary,Consumer Discretionary,-53.8,2.2,56.0
+2026-12-31,HON,HONEYWELL INTERNATIONAL INC.,Industrials,Industrials,-33.0,27.4,60.4
+2026-12-31,HOOD,"ROBINHOOD MARKETS, INC.",Financials,Financials,20.5,48.8,28.3
+2026-12-31,HOS,"HORNBECK OFFSHORE SERVICES, INC",,MR Discretion,10.9,30.8,19.9
+2026-12-31,HPE,HEWLETT PACKARD ENTERPRISE COMPANY,Information Technology,Information Technology,31.1,50.2,19.1
+2026-12-31,HPQ,HP INC.,Information Technology,Information Technology,-18.9,43.5,62.4
+2026-12-31,HRL,HORMEL FOODS ,Consumer Staples,Consumer Staples,-37.9,27.2,65.1
+2026-12-31,HSIC,"HENRY SCHEIN, INC.",Health Care,Health Care,-4.1,38.7,42.8
+2026-12-31,HST,"HOST HOTELS & RESORTS, INC.",Real Estate,Real Estate,-28.9,1.0,29.9
+2026-12-31,HSY,THE HERSHEY COMPANY,Consumer Staples,Consumer Staples,-30.7,48.6,79.3
+2026-12-31,HUBB,HUBBELL INC.,Industrials,Industrials,-28.8,29.6,58.4
+2026-12-31,HUM,HUMANA INC.,Health Care,Health Care,7.2,41.9,34.7
+2026-12-31,HWM,HOWMET AEROSPACE INC.,Industrials,Industrials,-17.2,58.9,76.1
+2026-12-31,HYD,VANECK:HIGH YIELD MUNI,,Bonds,-19.6,19.2,38.8
+2026-12-31,HYG,ISHARES:IBOXX $HY CORP,Bonds,Bonds,-3.5,23.2,26.7
+2026-12-31,IBKR,"INTERACTIVE BROKERS GROUP, INC.",Financials,Financials,-3.8,52.6,56.4
+2026-12-31,IBM,INTERNATIONAL BUSINESS MACHINES ,Information Technology,Information Technology,48.9,78.8,29.9
+2026-12-31,ICE,"INTERCONTINENTAL EXCHANGE, INC.",Financials,Financials,-23.6,40.7,64.3
+2026-12-31,ICL,ICL GROUP LTD,,MR Discretion,17.7,58.1,40.4
+2026-12-31,IDXX,"IDEXX LABORATORIES, INC.",Health Care,Health Care,-40.2,54.8,95.0
+2026-12-31,IEF,ISHARES:7-10 TRS BD ETF,Bonds,Bonds,-27.8,39.1,66.9
+2026-12-31,IEX,IDEX ,Industrials,Industrials,-12.6,12.5,25.1
+2026-12-31,IFF,INTERNATIONAL FLAVORS & FRAGRANCES INC.,Materials,Materials,-5.6,4.2,9.8
+2026-12-31,INCY,INCYTE ,Health Care,Health Care,-16.4,25.6,42.0
+2026-12-31,INDA,ISHARES:MSCI INDIA,,Foreign,-84.1,14.1,98.2
+2026-12-31,INTC,INTEL ,Information Technology,Information Technology,-7.1,27.2,34.3
+2026-12-31,INTU,INTUIT INC.,Information Technology,Information Technology,39.8,59.7,19.9
+2026-12-31,INVH,INVITATION HOMES INC.,Real Estate,Real Estate,-61.6,17.7,79.3
+2026-12-31,IP,INTERNATIONAL PAPER COMPANY,Materials,Materials,0.4,33.1,32.7
+2026-12-31,IQV,IQVIA HOLDINGS INC,Health Care,Health Care,49.0,63.7,14.7
+2026-12-31,IR,INGERSOLL RAND INC.,Industrials,Industrials,-40.9,24.4,65.3
+2026-12-31,IRM,IRON MOUNTAIN INC.,Real Estate,Real Estate,52.9,69.2,16.3
+2026-12-31,ISRG,"INTUITIVE SURGICAL, INC.",Health Care,Health Care,12.8,73.6,60.8
+2026-12-31,IT,"GARTNER, INC.",Information Technology,Information Technology,23.7,35.5,11.8
+2026-12-31,ITW,ILLINOIS TOOL WORKS INC.,Industrials,Industrials,-25.0,25.4,50.4
+2026-12-31,IVZ,INVESCO LTD.,Financials,Financials,-45.5,9.7,55.2
+2026-12-31,IWD,ISHARES:RUSS 1000 VL ETF,,Sector & Style ETFs,-4.2,18.5,22.7
+2026-12-31,IWF,ISHARES:RUSS 1000 GR ETF,,Sector & Style ETFs,13.4,52.2,38.8
+2026-12-31,IWM,ISHARES:RUSS 2000 ETF,,Sector & Style ETFs,-23.0,10.5,33.5
+2026-12-31,J,JACOBS SOLUTIONS INC.,Industrials,Industrials,-18.9,6.2,25.1
+2026-12-31,JBHT,"J. B. HUNT TRANSPORT SERVICES, INC.",Industrials,Industrials,-43.5,13.7,57.2
+2026-12-31,JBL,JABIL INC.,Information Technology,Information Technology,43.4,67.3,23.9
+2026-12-31,JCI,JOHNSON CONTROLS INTERNATIONAL PLC,Industrials,Industrials,1.3,29.2,27.9
+2026-12-31,JKHY,"JACK HENRY & ASSOCIATES, INC.",Financials,Financials,-52.4,16.9,69.3
+2026-12-31,JMKE,JERSEY MIKE'S SUBS INC.,,MR Discretion,-18.4,36.9,55.3
+2026-12-31,JNJ,JOHNSON & JOHNSON,Health Care,Health Care,-16.0,14.1,30.1
+2026-12-31,JNK,SPDR BBG HIGH YIELD BD,,Bonds,2.5,30.8,28.3
+2026-12-31,JPM,JPMORGAN CHASE & CO.,Financials,Financials,-16.2,14.1,30.3
+2026-12-31,KDP,KEURIG DR PEPPER INC.,Consumer Staples,Consumer Staples,-15.0,11.3,26.3
+2026-12-31,KEY,KEYCORP,Financials,Financials,-29.1,2.2,31.3
+2026-12-31,KEYS,"KEYSIGHT TECHNOLOGIES, INC.",Information Technology,Information Technology,6.0,34.7,28.7
+2026-12-31,KHC,THE KRAFT HEINZ COMPANY,Consumer Staples,Consumer Staples,-52.4,16.5,68.9
+2026-12-31,KIM,KIMCO REALTY .,Real Estate,Real Estate,-47.6,17.3,64.9
+2026-12-31,KKR,KKR & CO. INC.,Financials,Financials,-21.3,36.3,57.6
+2026-12-31,KLAC,KLA ,Information Technology,Information Technology,-8.7,22.0,30.7
+2026-12-31,KMB,KIMBERLY-CLARK ,Consumer Staples,Consumer Staples,-49.0,2.2,51.2
+2026-12-31,KMI,"KINDER MORGAN, INC.",Energy,Energy,21.2,39.1,17.9
+2026-12-31,KO,THE COCA-COLA COMPANY,Consumer Staples,Consumer Staples,-31.5,18.5,50.0
+2026-12-31,KR,THE KROGER CO.,Consumer Staples,Consumer Staples,5.5,58.1,52.6
+2026-12-31,L,LOEWS ,Financials,Financials,-13.6,24.0,37.6
+2026-12-31,LDOS,"LEIDOS HOLDINGS, INC.",Industrials,Industrials,37.8,75.8,38.0
+2026-12-31,LEN,LENNAR ,Consumer Discretionary,Consumer Discretionary,-37.0,1.8,38.8
+2026-12-31,LH,LABORATORY  OF AMERICA HOLDINGS,Health Care,Health Care,-18.5,32.7,51.2
+2026-12-31,LHX,"L3HARRIS TECHNOLOGIES, INC.",Industrials,Industrials,30.4,71.6,41.2
+2026-12-31,LII,LENNOX INTERNATIONAL INC.,Industrials,Industrials,-33.6,26.0,59.6
+2026-12-31,LIN,LINDE PUBLIC LIMITED COMPANY,Materials,Materials,-50.6,6.2,56.8
+2026-12-31,LITE,LUMENTUM HOLDINGS INC.,Information Technology,Information Technology,38.4,47.0,8.6
+2026-12-31,LLY,ELI LILLY AND COMPANY,Health Care,Health Care,-22.1,5.0,27.1
+2026-12-31,LMT,LOCKHEED MARTIN ,Industrials,Industrials,20.5,59.3,38.8
+2026-12-31,LNT,ALLIANT ENERGY ,Utilities,Utilities,-40.3,11.7,52.0
+2026-12-31,LOW,"LOWE'S COMPANIES, INC.",Consumer Discretionary,Consumer Discretionary,-73.2,12.9,86.1
+2026-12-31,LQD,ISHARES:IBOXX $IG CORP,Bonds,Bonds,-39.1,16.5,55.6
+2026-12-31,LRCX,LAM RESEARCH ,Information Technology,Information Technology,-3.2,16.9,20.1
+2026-12-31,LULU,LULULEMON ATHLETICA INC.,Consumer Discretionary,Consumer Discretionary,7.0,49.8,42.8
+2026-12-31,LUV,SOUTHWEST AIRLINES CO.,Industrials,Industrials,-36.8,24.4,61.2
+2026-12-31,LVS,LAS VEGAS SANDS CORP.,Consumer Discretionary,Consumer Discretionary,-14.5,70.0,84.5
+2026-12-31,LYB,LYONDELLBASELL INDUSTRIES NV,Materials,Materials,4.7,16.1,11.4
+2026-12-31,LYV,"LIVE NATION ENTERTAINMENT, INC.",Communication Services,Communication Services,-44.7,13.7,58.4
+2026-12-31,MA,MASTERCARD INC..,Financials,Financials,-28.5,33.1,61.6
+2026-12-31,MAA,"MID-AMERICA APARTMENT COMMUNITIES, INC.",Real Estate,Real Estate,22.9,67.7,44.8
+2026-12-31,MAR,"MARRIOTT INTERNATIONAL, INC.",Consumer Discretionary,Consumer Discretionary,-57.4,2.6,60.0
+2026-12-31,MAS,MASCO ,Industrials,Industrials,-58.7,4.6,63.3
+2026-12-31,MCD,MCDONALD'S ,Consumer Discretionary,Consumer Discretionary,-1.3,80.0,81.3
+2026-12-31,MCHI,ISHARES:MSCI CHINA,,Foreign,7.7,64.9,57.2
+2026-12-31,MCHP,MICROCHIP TECHNOLOGY INC.,Information Technology,Information Technology,44.8,63.9,19.1
+2026-12-31,MCK,MCKESSON ,Health Care,Health Care,-13.6,67.3,80.9
+2026-12-31,MCO,MOODY'S ,Financials,Financials,-4.7,27.6,32.3
+2026-12-31,MDLZ,"MONDELEZ INTERNATIONAL, INC.",Consumer Staples,Consumer Staples,-57.4,2.6,60.0
+2026-12-31,MDT,MEDTRONIC PUBLIC LIMITED COMPANY,Health Care,Health Care,-2.9,38.7,41.6
+2026-12-31,MDY,SPDR S&P MIDCAP 400 ETF,,Sector & Style ETFs,-17.8,14.9,32.7
+2026-12-31,MET,"METLIFE, INC.",Financials,Financials,-26.6,10.1,36.7
+2026-12-31,META,"META PLATFORMS, INC.",Communication Services,Communication Services,23.7,82.7,59.0
+2026-12-31,MGM,MGM RESORTS INTERNATIONAL,Consumer Discretionary,Consumer Discretionary,-61.5,35.9,97.4
+2026-12-31,MKC,"MCCORMICK & COMPANY, INC.",Consumer Staples,Consumer Staples,-20.9,39.1,60.0
+2026-12-31,MLM,"MARTIN MARIETTA MATERIALS, INC.",Materials,Materials,4.1,57.7,53.6
+2026-12-31,MMM,3M COMPANY,Industrials,Industrials,-52.9,22.8,75.7
+2026-12-31,MNST,MONSTER BEVERAGE ,Consumer Staples,Consumer Staples,36.8,43.8,7.0
+2026-12-31,MO,"ALTRIA GROUP, INC.",Consumer Staples,Consumer Staples,5.3,27.6,22.3
+2026-12-31,MOS,THE MOSAIC COMPANY,Materials,Materials,-33.5,44.2,77.7
+2026-12-31,MP,MP MATERIALS CORP,,MR Discretion,17.7,68.5,50.8
+2026-12-31,MPC,MARATHON PETROLEUM ,Energy,Energy,18.2,28.0,9.8
+2026-12-31,MPWR,"MONOLITHIC POWER SYSTEMS, INC.",Information Technology,Information Technology,-9.4,47.8,57.2
+2026-12-31,MRK,"MERCK & CO., INC.",Health Care,Health Care,-3.8,10.5,14.3
+2026-12-31,MRNA,"MODERNA, INC.",Health Care,Health Care,-13.6,30.4,44.0
+2026-12-31,MRSH,"MARSH & MCLENNAN COMPANIES, INC.",Financials,Financials,-51.0,33.5,84.5
+2026-12-31,MRVL,"MARVELL TECHNOLOGY, INC.",Information Technology,Information Technology,27.9,46.2,18.3
+2026-12-31,MS,MORGAN STANLEY,Financials,Financials,-10.2,14.5,24.7
+2026-12-31,MSCI,MSCI INC.,Financials,Financials,-39.9,14.9,54.8
+2026-12-31,MSFT,MICROSOFT ,Information Technology,Information Technology,10.6,38.7,28.1
+2026-12-31,MSI,"MOTOROLA SOLUTIONS, INC.",Information Technology,Information Technology,-49.4,37.5,86.9
+2026-12-31,MTB,M&T BANK ,Financials,Financials,-28.9,2.2,31.1
+2026-12-31,MTD,METTLER-TOLEDO INTERNATIONAL INC.,Health Care,Health Care,-18.1,31.9,50.0
+2026-12-31,MTUM,ISHARES:MSCI USA MOM FCT,,Sector & Style ETFs,27.5,50.6,23.1
+2026-12-31,MU,"MICRON TECHNOLOGY, INC.",Information Technology,Information Technology,11.3,26.4,15.1
+2026-12-31,MUB,ISHARES:NATL MUNI BOND,,Bonds,-23.6,28.4,52.0
+2026-12-31,NCLH,NORWEGIAN CRUISE LINE HOLDINGS LTD.,Consumer Discretionary,Consumer Discretionary,-31.2,18.8,50.0
+2026-12-31,NDAQ,"NASDAQ, INC.",Financials,Financials,-5.0,45.8,50.8
+2026-12-31,NDSN,NORDSON ,Industrials,Industrials,-25.4,10.1,35.5
+2026-12-31,NDX,NASDAQ 100 INDEX,,Indices,16.3,50.6,34.3
+2026-12-31,NEE,"NEXTERA ENERGY, INC.",Utilities,Utilities,-38.8,19.6,58.4
+2026-12-31,NEM,NEWMONT ,Materials,Materials,-4.2,44.6,48.8
+2026-12-31,NFLX,"NETFLIX, INC.",Communication Services,Communication Services,6.3,80.0,73.7
+2026-12-31,NI,NISOURCE INC.,Utilities,Utilities,-40.7,15.3,56.0
+2026-12-31,NKE,"NIKE, INC.",Consumer Discretionary,Consumer Discretionary,-12.9,31.9,44.8
+2026-12-31,NOC,NORTHROP GRUMMAN ,Industrials,Industrials,9.3,61.3,52.0
+2026-12-31,NORW,GLBL X MSCI NORWAY ETF,,Foreign,16.6,25.6,9.0
+2026-12-31,NOV,NOV INC.,,MR Discretion,25.7,35.9,10.2
+2026-12-31,NOW,"SERVICENOW, INC.",Information Technology,Information Technology,16.0,35.1,19.1
+2026-12-31,NQ=F,NASDAQ 100 FUTURES,,Futures,23.8,56.9,33.1
+2026-12-31,NRG,"NRG ENERGY, INC.",Utilities,Utilities,5.5,76.4,70.9
+2026-12-31,NSC,NORFOLK SOUTHERN ,Industrials,Industrials,3.3,25.2,21.9
+2026-12-31,NTAP,"NETAPP, INC.",Information Technology,Information Technology,62.8,82.3,19.5
+2026-12-31,NTRS,NORTHERN TRUST ,Financials,Financials,-28.1,3.8,31.9
+2026-12-31,NUE,NUCOR ,Materials,Materials,31.9,53.0,21.1
+2026-12-31,NVDA,NVIDIA ,Information Technology,Information Technology,7.7,23.6,15.9
+2026-12-31,NVR,"NVR, INC.",Consumer Discretionary,Consumer Discretionary,-50.2,1.0,51.2
+2026-12-31,NWSA,NEWS CORP.,Communication Services,Communication Services,25.6,40.7,15.1
+2026-12-31,NXPI,NXP SEMICONDUCTORS NV,Information Technology,Information Technology,1.8,43.8,42.0
+2026-12-31,O,REALTY INCOME ,Real Estate,Real Estate,-49.1,27.6,76.7
+2026-12-31,ODFL,"OLD DOMINION FREIGHT LINE, INC.",Industrials,Industrials,-39.5,11.7,51.2
+2026-12-31,OEF,ISHARES:S&P 100,,Sector & Style ETFs,4.4,35.9,31.5
+2026-12-31,OKE,"ONEOK, INC.",Energy,Energy,44.4,48.2,3.8
+2026-12-31,OKTA,"OKTA, INC.",Information Technology,Information Technology,28.4,73.2,44.8
+2026-12-31,OMC,OMNICOM GROUP INC.,Communication Services,Communication Services,-65.8,25.6,91.4
+2026-12-31,ON,ON SEMICONDUCTOR ,Information Technology,Information Technology,0.3,39.1,38.8
+2026-12-31,ORCL,ORACLE ,Information Technology,Information Technology,34.2,68.5,34.3
+2026-12-31,ORLY,"O'REILLY AUTOMOTIVE, INC.",Consumer Discretionary,Consumer Discretionary,-75.0,20.0,95.0
+2026-12-31,OTIS,OTIS WORLDWIDE ,Industrials,Industrials,-76.7,3.4,80.1
+2026-12-31,OXY,OCCIDENTAL PETROLEUM ,Energy,Energy,15.0,21.6,6.6
+2026-12-31,PAM,PAMPA ENERGIA SA,,MR Discretion,76.3,97.0,20.7
+2026-12-31,PANW,"PALO ALTO NETWORKS, INC.",Information Technology,Information Technology,23.9,83.1,59.2
+2026-12-31,PAYX,"PAYCHEX, INC.",Industrials,Industrials,-20.1,37.9,58.0
+2026-12-31,PBR,BRAZILIAN PETROLEUM  - PETROBRAS,,MR Discretion,31.1,35.7,4.6
+2026-12-31,PCAR,PACCAR INC,Industrials,Industrials,-24.1,37.5,61.6
+2026-12-31,PCG,PG&E ,Utilities,Utilities,-55.5,36.7,92.2
+2026-12-31,PEG,PUBLIC SERVICE ENTERPRISE GROUP INC.,Utilities,Utilities,-40.3,24.2,64.5
+2026-12-31,PEP,"PEPSICO, INC.",Consumer Staples,Consumer Staples,-17.7,53.4,71.1
+2026-12-31,PFE,PFIZER INC.,Health Care,Health Care,-2.5,9.7,12.2
+2026-12-31,PFF,ISHARES:PREF AND INC SEC,,Bonds,-8.5,37.5,46.0
+2026-12-31,PFG,"PRINCIPAL FINANCIAL GROUP, INC.",Financials,Financials,-9.8,14.9,24.7
+2026-12-31,PG,THE PROCTER & GAMBLE COMPANY,Consumer Staples,Consumer Staples,-64.9,22.4,87.3
+2026-12-31,PGR,THE PROGRESSIVE ,Financials,Financials,5.8,54.6,48.8
+2026-12-31,PH,PARKER-HANNIFIN ,Industrials,Industrials,-18.4,30.4,48.8
+2026-12-31,PHM,"PULTEGROUP, INC.",Consumer Discretionary,Consumer Discretionary,-56.6,5.0,61.6
+2026-12-31,PKG,PACKAGING  OF AMERICA,Materials,Materials,-22.1,5.4,27.5
+2026-12-31,PLD,"PROLOGIS, INC.",Real Estate,Real Estate,11.4,53.8,42.4
+2026-12-31,PLTR,PALANTIR TECHNOLOGIES INC.,Information Technology,Information Technology,58.0,89.5,31.5
+2026-12-31,PM,PHILIP MORRIS INTERNATIONAL INC.,Consumer Staples,Consumer Staples,34.9,35.1,0.2
+2026-12-31,PNC,"THE PNC FINANCIAL SERVICES GROUP, INC.",Financials,Financials,-18.6,12.5,31.1
+2026-12-31,PNR,PENTAIR PUBLIC LIMITED COMPANY,Industrials,Industrials,-63.3,23.6,86.9
+2026-12-31,PNW,PINNACLE WEST CAPITAL ,Utilities,Utilities,-11.8,15.3,27.1
+2026-12-31,PODD,INSULET ,Health Care,Health Care,26.8,80.4,53.6
+2026-12-31,POWA,INVESCO BLOOMBERG PRICING POWER,,Sector & Style ETFs,-27.5,18.1,45.6
+2026-12-31,PPG,"PPG INDUSTRIES, INC.",Materials,Materials,-38.3,10.1,48.4
+2026-12-31,PPL,PPL ,Utilities,Utilities,-30.1,3.8,33.9
+2026-12-31,PPLT,ABRDN:PHYSICAL PLATINUM,,Commodities,59.2,83.1,23.9
+2026-12-31,PRU,"PRUDENTIAL FINANCIAL, INC.",Financials,Financials,-39.9,15.3,55.2
+2026-12-31,PSA,PUBLIC STORAGE.,Real Estate,Real Estate,-39.1,16.5,55.6
+2026-12-31,PSX,PHILLIPS 66,Energy,Energy,32.7,36.1,3.4
+2026-12-31,PTC,PTC INC.,Information Technology,Information Technology,-12.6,46.2,58.8
+2026-12-31,PWR,"QUANTA SERVICES, INC.",Industrials,Industrials,-5.7,31.9,37.6
+2026-12-31,PYPL,"PAYPAL HOLDINGS, INC.",Financials,Financials,-42.7,17.7,60.4
+2026-12-31,Q,"QNITY ELECTRONICS, INC.",Information Technology,Information Technology,-23.1,14.9,38.0
+2026-12-31,QAT,ISHARES:MSCI QATAR,,Foreign,-23.8,73.6,97.4
+2026-12-31,QCOM,QUALCOMM INC.,Information Technology,Information Technology,-11.7,51.4,63.1
+2026-12-31,QQQ,INVESCO QQQ TRUST 1,,Sector & Style ETFs,15.1,49.8,34.7
+2026-12-31,QUAL,ISHARES:MSCI USA QF,,Sector & Style ETFs,-2.9,20.4,23.3
+2026-12-31,RCL,ROYAL CARIBBEAN CRUISES LTD.,Consumer Discretionary,Consumer Discretionary,-36.7,15.3,52.0
+2026-12-31,RDDT,"REDDIT, INC.",Communication Services,Communication Services,26.3,87.1,60.8
+2026-12-31,REG,REGENCY CENTERS ,Real Estate,Real Estate,-25.5,15.7,41.2
+2026-12-31,REGN,"REGENERON PHARMACEUTICALS, INC.",Health Care,Health Care,4.1,58.1,54.0
+2026-12-31,RF,REGIONS FINANCIAL ,Financials,Financials,-23.7,4.2,27.9
+2026-12-31,RIG,TRANSOCEAN LTD,,MR Discretion,26.2,31.2,5.0
+2026-12-31,RJF,"RAYMOND JAMES FINANCIAL, INC.",Financials,Financials,-53.5,8.1,61.6
+2026-12-31,RKT,ROCKET COMPANIES INC.,Financials,Financials,-53.7,28.4,82.1
+2026-12-31,RL,RALPH LAUREN ,Consumer Discretionary,Consumer Discretionary,-47.9,7.7,55.6
+2026-12-31,RMD,RESMED INC.,Health Care,Health Care,-10.2,56.3,66.5
+2026-12-31,ROK,"ROCKWELL AUTOMATION, INC.",Industrials,Industrials,9.8,35.3,25.5
+2026-12-31,ROL,"ROLLINS, INC.",Industrials,Industrials,-10.1,71.6,81.7
+2026-12-31,ROP,"ROPER TECHNOLOGIES, INC.",Information Technology,Information Technology,-43.9,16.9,60.8
+2026-12-31,ROST,"ROSS STORES, INC.",Consumer Discretionary,Consumer Discretionary,-5.0,14.9,19.9
+2026-12-31,RSG,"REPUBLIC SERVICES, INC.",Industrials,Industrials,-18.3,47.4,65.7
+2026-12-31,RSP,INVESCO S&P500 EWGHT,,Sector & Style ETFs,-7.4,17.7,25.1
+2026-12-31,RTX,RTX ,Industrials,Industrials,11.4,51.0,39.6
+2026-12-31,RUT,RUSSELL 2000 INDEX,,Indices,-21.4,11.3,32.7
+2026-12-31,RVTY,"REVVITY, INC.",Health Care,Health Care,5.7,30.4,24.7
+2026-12-31,SBAC,SBA COMMUNICATIONS ,Real Estate,Real Estate,33.2,70.8,37.6
+2026-12-31,SBLK,STAR BULK CARRIERS CORP.,,MR Discretion,33.7,68.8,35.1
+2026-12-31,SBUX,STARBUCKS ,Consumer Discretionary,Consumer Discretionary,-41.2,20.0,61.2
+2026-12-31,SCHP,SCHWAB STR:US TIPS,,Bonds,-8.3,23.2,31.5
+2026-12-31,SCHW,THE CHARLES SCHWAB ,Financials,Financials,-26.3,51.0,77.3
+2026-12-31,SD,"SANDRIDGE ENERGY, INC.",,MR Discretion,15.5,18.5,3.0
+2026-12-31,SDY,SPDR S&P DIVIDEND,,Sector & Style ETFs,-24.7,16.1,40.8
+2026-12-31,SHW,THE SHERWIN-WILLIAMS COMPANY,Materials,Materials,-58.0,15.3,73.3
+2026-12-31,SHY,ISHARES:1-3 TRS BD ETF,Bonds,Bonds,-17.1,34.3,51.4
+2026-12-31,SILJ,ETFMG PRIME JR SILVR MNR,,Commodities,-20.6,25.2,45.8
+2026-12-31,SJM,THE J. M. SMUCKER COMPANY,Consumer Staples,Consumer Staples,-14.5,21.0,35.5
+2026-12-31,SKYD,PARAMOUNT SKYDANCE ,Communication Services,Communication Services,62.0,86.3,24.3
+2026-12-31,SLB,SCHLUMBERGER N.V.,Energy,Energy,5.7,22.8,17.1
+2026-12-31,SLV,ISHARES:SILVER TRUST,,Commodities,19.9,46.6,26.7
+2026-12-31,SM,SM ENERGY COMPANY,,MR Discretion,29.7,32.3,2.6
+2026-12-31,SMCI,"SUPER MICRO COMPUTER, INC.",Information Technology,Information Technology,37.5,50.2,12.7
+2026-12-31,SMH,VANECK:SEMICONDUCTOR,,Sector & Style ETFs,11.3,31.2,19.9
+2026-12-31,SN,SHARKNINJA INC.,Consumer Discretionary,Consumer Discretionary,-44.3,14.5,58.8
+2026-12-31,SNA,SNAP-ON INC.,Industrials,Industrials,-20.0,26.0,46.0
+2026-12-31,SNDK,SANDISK CORPORATION,Information Technology,Information Technology,14.5,27.6,13.1
+2026-12-31,SNPS,"SYNOPSYS, INC.",Information Technology,Information Technology,13.5,44.2,30.7
+2026-12-31,SO,THE SOUTHERN COMPANY,Utilities,Utilities,-42.3,14.9,57.2
+2026-12-31,SOLV,SOLVENTUM ,Health Care,Health Care,10.7,76.0,65.3
+2026-12-31,SOYB,TEUCRIUM:SOYBEAN,,Commodities,-16.1,33.9,50.0
+2026-12-31,SPCX,SPACE EXPLORATION TECH CORP.,,MR Discretion,28.2,83.8,55.6
+2026-12-31,SPG,"SIMON PROPERTY GROUP, INC.",Real Estate,Real Estate,-66.8,13.7,80.5
+2026-12-31,SPGI,S&P GLOBAL INC.,Financials,Financials,4.6,45.8,41.2
+2026-12-31,SPHB,INVESCO S&P500 HI BE,,Sector & Style ETFs,5.6,33.5,27.9
+2026-12-31,SPLV,INVESCO S&P500 LOWVL,,Sector & Style ETFs,-41.1,14.9,56.0
+2026-12-31,SPX,S&P 500 INDEX,,Indices,3.3,30.0,26.7
+2026-12-31,SPY,SPDR S&P 500 ETF,,Sector & Style ETFs,-0.3,26.0,26.3
+2026-12-31,SRE,SEMPRA,Utilities,Utilities,14.2,22.0,7.8
+2026-12-31,STE,STERIS PUBLIC LIMITED COMPANY,Health Care,Health Care,-71.7,17.7,89.4
+2026-12-31,STIP,ISHARES:0-5 TIPS BD ETF,Bonds,Bonds,7.4,19.2,11.8
+2026-12-31,STLA,STELLANTIS NV,,MR Discretion,16.8,31.5,14.7
+2026-12-31,STLD,"STEEL DYNAMICS, INC.",Materials,Materials,34.8,45.4,10.6
+2026-12-31,STNG,SCORPIO TANKERS INC.,,MR Discretion,46.7,56.9,10.2
+2026-12-31,STT,STATE STREET ,Financials,Financials,-15.8,8.9,24.7
+2026-12-31,STX,SEAGATE TECHNOLOGY HOLDINGS,Information Technology,Information Technology,22.7,47.4,24.7
+2026-12-31,STZ,"CONSTELLATION BRANDS, INC.",Consumer Staples,Consumer Staples,-59.9,3.0,62.9
+2026-12-31,SW,SMURFIT WESTROCK PUBLIC LIMITED COMPANY,Materials,Materials,-28.7,14.5,43.2
+2026-12-31,SWK,"STANLEY BLACK & DECKER, INC.",Industrials,Industrials,-29.9,9.3,39.2
+2026-12-31,SWKS,"SKYWORKS SOLUTIONS, INC.",Information Technology,Information Technology,3.8,43.8,40.0
+2026-12-31,SYF,SYNCHRONY FINANCIAL,Financials,Financials,13.5,14.5,1.0
+2026-12-31,SYK,STRYKER ,Health Care,Health Care,-73.2,12.5,85.7
+2026-12-31,SYY,SYSCO ,Consumer Staples,Consumer Staples,-27.5,14.9,42.4
+2026-12-31,T,AT&T INC.,Communication Services,Communication Services,-16.6,73.2,89.8
+2026-12-31,TAGS,TEUCRIUM:AGRICULTURAL,,Commodities,-23.5,17.3,40.8
+2026-12-31,TAP,MOLSON COORS BEVERAGE COMPANY,Consumer Staples,Consumer Staples,-31.1,10.5,41.6
+2026-12-31,TDG,TRANSDIGM GROUP INC.,Industrials,Industrials,8.7,73.6,64.9
+2026-12-31,TDW,TIDEWATER INC.,,MR Discretion,-9.5,20.4,29.9
+2026-12-31,TDY,TELEDYNE TECHNOLOGIES INC.,Information Technology,Information Technology,-10.5,24.6,35.1
+2026-12-31,TECK,TECK RESOURCES LIMITED,,MR Discretion,-12.2,11.3,23.5
+2026-12-31,TEL,TE CONNECTIVITY LTD,Information Technology,Information Technology,-11.4,46.2,57.6
+2026-12-31,TER,"TERADYNE, INC.",Information Technology,Information Technology,-0.7,22.4,23.1
+2026-12-31,TFC,TRUIST FINANCIAL ,Financials,Financials,-31.8,5.8,37.6
+2026-12-31,TGT,TARGET ,Consumer Staples,Consumer Staples,-67.5,0.2,67.7
+2026-12-31,THD,ISHARES:MSCI THAI,,Foreign,19.6,41.1,21.5
+2026-12-31,TIP,ISHARES:TIPS BD ETF,Bonds,Bonds,3.6,38.7,35.1
+2026-12-31,TJX,"THE TJX COMPANIES, INC.",Consumer Discretionary,Consumer Discretionary,18.1,62.9,44.8
+2026-12-31,TKO,"TKO GROUP HOLDINGS, INC.",Communication Services,Communication Services,1.8,83.9,82.1
+2026-12-31,TLT,ISHARES:20+ TRS BD ETF,Bonds,Bonds,-43.3,20.4,63.7
+2026-12-31,TMO,THERMO FISHER SCIENTIFIC INC.,Health Care,Health Care,11.3,44.8,33.5
+2026-12-31,TMUS,"T-MOBILE US, INC.",Communication Services,Communication Services,-42.8,46.2,89.0
+2026-12-31,TNX,10 Y TSY YLD NDX,Yields,Yields,31.4,60.5,29.1
+2026-12-31,TPL,TEXAS PACIFIC LAND ,Energy,Energy,52.7,62.1,9.4
+2026-12-31,TPR,"TAPESTRY, INC.",Consumer Discretionary,Consumer Discretionary,-20.3,51.4,71.7
+2026-12-31,TRGP,TARGA RESOURCES CORP.,Energy,Energy,28.1,35.1,7.0
+2026-12-31,TRMB,TRIMBLE INC.,Information Technology,Information Technology,44.3,70.2,25.9
+2026-12-31,TROW,"T. ROWE PRICE GROUP, INC.",Financials,Financials,-50.6,0.2,50.8
+2026-12-31,TRV,"THE TRAVELERS COMPANIES, INC.",Financials,Financials,-43.9,8.1,52.0
+2026-12-31,TS,TENARIS SA,,MR Discretion,44.6,60.9,16.3
+2026-12-31,TSCO,TRACTOR SUPPLY COMPANY,Consumer Discretionary,Consumer Discretionary,-56.7,36.7,93.4
+2026-12-31,TSLA,"TESLA, INC.",Consumer Discretionary,Consumer Discretionary,-37.7,25.2,62.9
+2026-12-31,TSN,"TYSON FOODS, INC.",Consumer Staples,Consumer Staples,-15.2,59.3,74.5
+2026-12-31,TT,TRANE TECHNOLOGIES PLC,Industrials,Industrials,-54.4,4.2,58.6
+2026-12-31,TTD,"THE TRADE DESK, INC.",Communication Services,Communication Services,-29.3,65.3,94.6
+2026-12-31,TTWO,"TAKE-TWO INTERACTIVE SOFTWARE, INC.",Communication Services,Communication Services,-79.3,14.1,93.4
+2026-12-31,TUR,ISHARES:MSCI TURKEY,,Foreign,1.2,49.8,48.6
+2026-12-31,TWLO,TWILIO INC. ,Information Technology,Information Technology,-11.8,17.3,29.1
+2026-12-31,TXN,TEXAS INSTRUMENTS INC.,Information Technology,Information Technology,11.4,42.3,30.9
+2026-12-31,TXT,TEXTRON INC.,Industrials,Industrials,-3.1,27.6,30.7
+2026-12-31,TYL,"TYLER TECHNOLOGIES, INC.",Information Technology,Information Technology,-34.2,43.5,77.7
+2026-12-31,TYX,30 Y TSY YLD NDX,Yields,Yields,47.9,74.6,26.7
+2026-12-31,UAL,"UNITED AIRLINES HOLDINGS, INC.",Industrials,Industrials,-9.9,42.1,52.0
+2026-12-31,UBER,"UBER TECHNOLOGIES, INC.",Industrials,Industrials,-62.8,6.5,69.3
+2026-12-31,UDR,"UDR, INC.",Real Estate,Real Estate,0.5,57.5,57.0
+2026-12-31,UHS,"UNIVERSAL HEALTH SERVICES, INC.",Health Care,Health Care,31.3,99.8,68.5
+2026-12-31,ULTA,"ULTA BEAUTY, INC.",Consumer Discretionary,Consumer Discretionary,-29.9,14.1,44.0
+2026-12-31,UNG,UNITED STATES NAT GAS,Energy Complex,Commodities,-38.1,29.6,67.7
+2026-12-31,UNH,UNITEDHEALTH GROUP INC.,Health Care,Health Care,25.2,37.9,12.7
+2026-12-31,UNP,UNION PACIFIC ,Industrials,Industrials,-18.6,13.3,31.9
+2026-12-31,UPS,"UNITED PARCEL SERVICE, INC.",Industrials,Industrials,-26.0,26.8,52.8
+2026-12-31,URA,GLBL X URANIUM ETF,,Commodities,15.9,51.8,35.9
+2026-12-31,URI,"UNITED RENTALS, INC.",Industrials,Industrials,10.0,32.3,22.3
+2026-12-31,URNM,SPROTT URANIUM MINERS,,MR Discretion,9.2,42.7,33.5
+2026-12-31,USB,U.S. BANCORP,Financials,Financials,-34.5,1.8,36.3
+2026-12-31,USO,UNITED STATES OIL FUND,Energy Complex,Commodities,10.7,18.1,7.4
+2026-12-31,UUP,INVESCO DB USD IDX BL,,Currencies,-44.8,44.6,89.4
+2026-12-31,V,VISA INC.,Financials,Financials,-18.1,37.1,55.2
+2026-12-31,VEEV,VEEVA SYSTEMS INC.,Health Care,Health Care,48.7,58.1,9.4
+2026-12-31,VICI,VICI PROPERTIES INC.,Real Estate,Real Estate,-46.8,17.3,64.1
+2026-12-31,VIX,CBOE MKT VOLATILITY IDX,,Volatility,-16.9,41.9,58.8
+2026-12-31,VLO,VALERO ENERGY ,Energy,Energy,41.6,47.8,6.2
+2026-12-31,VLTO,VERALTO ,Industrials,Industrials,-59.6,17.7,77.3
+2026-12-31,VMC,VULCAN MATERIALS COMPANY,Materials,Materials,-25.3,37.1,62.4
+2026-12-31,VMRK,VIVMARK RESIDENTIAL,Real Estate,Real Estate,-28.7,56.2,84.9
+2026-12-31,VNM,VANECK:VIETNAM,,Foreign,-20.3,18.5,38.8
+2026-12-31,VRSK,"VERISK ANALYTICS, INC.",Industrials,Industrials,2.7,69.2,66.5
+2026-12-31,VRSN,"VERISIGN, INC.",Information Technology,Information Technology,-23.1,53.4,76.5
+2026-12-31,VRT,VERTIV HOLDINGS CO,Industrials,Industrials,-3.0,11.7,14.7
+2026-12-31,VRTX,VERTEX PHARMACEUTICALS INC.,Health Care,Health Care,-0.9,11.3,12.2
+2026-12-31,VST,VISTRA CORP.,Utilities,Utilities,37.3,72.0,34.7
+2026-12-31,VTR,"VENTAS, INC.",Real Estate,Real Estate,-13.6,56.9,70.5
+2026-12-31,VTRS,VIATRIS INC.,Health Care,Health Care,-30.0,18.8,48.8
+2026-12-31,VXN,CBOE NASDAQ MKT VOL NDX,,Volatility,-24.0,27.6,51.6
+2026-12-31,VZ,VERIZON COMMUNICATIONS INC.,Communication Services,Communication Services,-4.9,78.4,83.3
+2026-12-31,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES ,Industrials,Industrials,-41.9,8.1,50.0
+2026-12-31,WAT,WATERS ,Health Care,Health Care,-15.2,24.0,39.2
+2026-12-31,WDAY,"WORKDAY, INC.",Information Technology,Information Technology,15.2,33.5,18.3
+2026-12-31,WDC,WESTERN DIGITAL ,Information Technology,Information Technology,23.5,53.0,29.5
+2026-12-31,WEAT,TEUCRIUM:WHEAT,,Commodities,-19.4,14.9,34.3
+2026-12-31,WEC,"WEC ENERGY GROUP, INC.",Utilities,Utilities,-41.6,20.0,61.6
+2026-12-31,WELL,WELLTOWER INC.,Real Estate,Real Estate,2.3,76.0,73.7
+2026-12-31,WFC,WELLS FARGO & COMPANY,Financials,Financials,-11.1,25.6,36.7
+2026-12-31,WM,"WASTE MANAGEMENT, INC.",Industrials,Industrials,-48.5,30.8,79.3
+2026-12-31,WMB,"THE WILLIAMS COMPANIES, INC.",Energy,Energy,37.2,48.6,11.4
+2026-12-31,WMT,WALMART INC.,Consumer Staples,Consumer Staples,-48.4,17.7,66.1
+2026-12-31,WRB,W. R. BERKLEY ,Financials,Financials,-69.6,16.5,86.1
+2026-12-31,WSM,"WILLIAMS-SONOMA, INC.",Consumer Discretionary,Consumer Discretionary,-3.0,11.7,14.7
+2026-12-31,WST,"WEST PHARMACEUTICAL SERVICES, INC.",Health Care,Health Care,44.4,49.0,4.6
+2026-12-31,WTW,WILLIS TOWERS WATSON,Financials,Financials,-44.2,39.9,84.1
+2026-12-31,WY,WEYERHAEUSER COMPANY,Real Estate,Real Estate,-39.1,18.5,57.6
+2026-12-31,WYNN,"WYNN RESORTS, LIMITED",Consumer Discretionary,Consumer Discretionary,-52.8,44.6,97.4
+2026-12-31,XEL,XCEL ENERGY INC.,Utilities,Utilities,-44.5,16.7,61.2
+2026-12-31,XES,SPDR S&P OIL&GAS E&S,,MR Discretion,21.1,33.1,12.0
+2026-12-31,XLB,SEL SECTOR:MATRLS SPDR,,Sector & Style ETFs,-16.2,13.7,29.9
+2026-12-31,XLC,SEL SECTOR:COMM SVC SPDR,,Sector & Style ETFs,-13.1,81.5,94.6
+2026-12-31,XLE,SEL SECTOR:ENERGY SPDR,,Sector & Style ETFs,23.8,28.0,4.2
+2026-12-31,XLF,SEL SECTOR:FINL S SPDR,,Sector & Style ETFs,-26.4,18.8,45.2
+2026-12-31,XLI,SEL SECTOR:INDUST SPDR,,Sector & Style ETFs,-19.6,21.6,41.2
+2026-12-31,XLK,SEL SECTOR:TECH SPDR,,Sector & Style ETFs,31.1,49.4,18.3
+2026-12-31,XLP,SEL SECTOR:C STP SPDR,,Sector & Style ETFs,-42.3,11.7,54.0
+2026-12-31,XLRE,SEL SECTOR:RL EST SPDR,,Sector & Style ETFs,-16.3,39.1,55.4
+2026-12-31,XLU,SEL SECTOR:UTIL SPDR,,Sector & Style ETFs,-38.7,16.5,55.2
+2026-12-31,XLV,SEL SECTOR:H CARE SPDR,,Sector & Style ETFs,-15.4,14.9,30.3
+2026-12-31,XLY,SEL SECTOR:C DSC SPDR,,Sector & Style ETFs,-52.3,20.8,73.1
+2026-12-31,XOM,EXXON MOBIL ,Energy,Energy,37.9,39.3,1.4
+2026-12-31,XOP,SPDR S&P OIL&GAS EXP,,MR Discretion,19.8,21.6,1.8
+2026-12-31,XYL,XYLEM INC.,Industrials,Industrials,-33.1,48.6,81.7
+2026-12-31,XYZ,"BLOCK, INC.",Financials,Financials,-38.2,3.0,41.2
+2026-12-31,YUM,"YUM! BRANDS, INC.",Consumer Discretionary,Consumer Discretionary,-43.0,33.5,76.5
+2026-12-31,ZBH,"ZIMMER BIOMET HOLDINGS, INC.",Health Care,Health Care,-47.4,31.5,78.9
+2026-12-31,ZBRA,ZEBRA TECHNOLOGIES ,Information Technology,Information Technology,16.8,38.7,21.9
+2026-12-31,ZTS,ZOETIS INC.,Health Care,Health Care,21.4,85.5,64.1
